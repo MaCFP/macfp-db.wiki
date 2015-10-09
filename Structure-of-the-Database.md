@@ -30,3 +30,9 @@ This directory should have a one to two page abstract of the experimental setup 
 Ideally, the documents will be provided as LaTeX source files stored in the **LaTeX_Source** directory.  Here put any images (.png, .pdf, etc.) that are required to build the pdf for the documentation.
 
 IMPORTANT: Put BibTeX references to any papers in the /macfp-db/Utilities/macfp_refs.bib file (discussed below).  This will make life easy for those who wish to cite the work done by this workshop.
+
+##### Experimental_Data
+
+This is the life blood of the database, your experimental data.  This needs to be stored in simple comma-delimited, ascii text files.  Use one or two lines for column headers.  Make column labels short but descriptive and unique.  The same with names of the data files.
+
+DO NOT dump your raw 1000 channel LabView file.  Files should be no more than 10-20 columns.  If the data is not clear from the filenames and column headers, provide a README.txt file in the Experimental_Data folder to help the modelers understand what it meant by the data.  Ultimately, we want to be able to run the processing scripts provided to plot the experimental data (even without computational results).  So, the simpler you make the data files, the easier it will be to write the processing scripts.  Think in terms of being able to regenerate all the plots you put in a paper, for example.
