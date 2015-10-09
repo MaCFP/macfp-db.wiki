@@ -41,13 +41,13 @@ DO NOT dump your raw 1000 channel LabView file.  Files should be no more than 10
 
 ##### Plots
 
-Like Computational_Results, this is an empty folder used by the processing scripts.
+Like Computational_Results, this is an empty folder used by the processing scripts.  After you run the processing scripts, look here for the plots.
 
 ##### Processing_Scripts
 
-Here put Matlab or Python scripts that can be used to read the experimental data (at least) and generate the target plots you envision the modelers to use to compare their results.  The UMD_Line_Burner we have also uploaded a set of preliminary computational data (to the Computational_Results folder) and added lines in the processing scripts that other modelers can copy to plot their own results.
+Here put Matlab or Python scripts that can be used to read the experimental data and generate the target plots you envision the modelers to use to compare their results.  The UMD_Line_Burner we have also uploaded a set of preliminary computational data (to the Computational_Results folder) and added lines in the processing scripts that other modelers can copy to plot their own results.
 
-For consistency in formatting the plots, it is suggested that you add the script Utilities/plot_style to the top of your Matlab scripts.  Additionally, Utilities/loose_inset.m sets the correct paper size for pdf plots using Matlab.
+For consistency in formatting the plots, it is suggested that you add the script Utilities/plot_style. to the top of your Matlab scripts.  Additionally, Utilities/loose_inset.m sets the correct paper size for pdf plots using Matlab.
 
 ##### Utilities
 
