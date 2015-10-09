@@ -46,3 +46,9 @@ Like Computational_Results, this is an empty folder used by the processing scrip
 ##### Processing_Scripts
 
 Here put Matlab or Python scripts that can be used to read the experimental data (at least) and generate the target plots you envision the modelers to use to compare their results.  The UMD_Line_Burner we have also uploaded a set of preliminary computational data (to the Computational_Results folder) and added lines in the processing scripts that other modelers can copy to plot their own results.
+
+For consistency in formatting the plots, it is suggested that you add the script Utilities/plot_style to the top of your Matlab scripts.  Additionally, Utilities/loose_inset.m sets the correct paper size for pdf plots using Matlab.
+
+#### Utilities
+
+This folder lives at the root level because it holds files that may be needed by all the benchmark cases in the database.  In particular, the macfp_refs.bib file will grow to hold all papers and other references related to this project and will therefore be extremely handy for those who want to reference this work in publications.
