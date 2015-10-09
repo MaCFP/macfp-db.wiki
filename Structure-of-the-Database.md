@@ -4,13 +4,13 @@ The MaCFP database is organized around specific phenomena or unit problems in fi
 .
   Buoyant_Plumes
   Extinction
-   UMD_Line_Burner
-    Computational_Results
-    Documentation
-     LaTeX_Source
-    Experimental_Data
-    Plots
-    Processing_Scripts
+     UMD_Line_Burner
+        Computational_Results
+        Documentation
+           LaTeX_Source
+        Experimental_Data
+        Plots
+        Processing_Scripts
   Gaseous_Pool_Fires
   Liquid_Pool_Fires
   Utilities
