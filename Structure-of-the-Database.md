@@ -29,4 +29,4 @@ This directory should have a one to two page abstract of the experimental setup 
 
 Ideally, the documents will be provided as LaTeX source files stored in the **LaTeX_Source** directory.  Here put any images (.png, .pdf, etc.) that are required to build the pdf for the documentation.
 
-IMPORTANT: Put BibTeX references to any papers in the /macfp-db/Utilities/macfp_refs.bib file (discussed below).  This will make life easy for those who wish to cite the work done by this workshop.
+**IMPORTANT:** Put BibTeX references to any papers in the /macfp-db/Utilities/macfp_refs.bib file (discussed below).  This will make life easy for those who wish to cite the work done by this workshop.
