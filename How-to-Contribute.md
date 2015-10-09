@@ -11,3 +11,5 @@ The easy way is simply to email [Randy McDermott](mailto:randall.mcdermott@nist.
 * Clone the repo to your local machine
 * Add and push your files to your forked repo
 * Send a pull request to MaCFP/macfp-db
+
+In lieu of spelling out the details here, the reader is pointed to the FDS-SMV wiki on [Git User Workflow](https://github.com/firemodels/fds-smv/wiki/Git-User-Workflow).
