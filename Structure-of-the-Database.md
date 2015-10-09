@@ -20,3 +20,6 @@ The MaCFP database is organized around specific phenomena or unit problems in fi
 Under a unit problem we have directories for each experiment.  Let's look at the UMD_Line_Burner experiment.
 
 ##### Computational_Results
+
+This is an empty directory that will be used to store submissions for computational results locally.  The processing scripts (discussed below) will have relative paths already set up to look in this directory for computational results.
+
