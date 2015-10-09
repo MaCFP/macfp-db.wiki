@@ -1,0 +1,13 @@
+If you have experimental or computational data you wish to contribute to this project, there are basically two ways to get going.
+
+#### Option 1
+
+The easy way is simply to email [Randy McDermott](mailto:randall.mcdermott@nist.gov) with your files.
+
+#### Option 2
+
+* Set up a GitHub account
+* Fork the macfp-db repo
+* Clone the repo to your local machine
+* Add and push your files to your forked repo
+* Send a pull request to MaCFP/macfp-db
