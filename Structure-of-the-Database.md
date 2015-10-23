@@ -27,7 +27,7 @@ This is an empty directory that will be used to store submissions for computatio
 
 ##### Documentation
 
-This directory should have a one to two page abstract of the experimental setup and computational targets for the experiment.  Did you measure gas temperature or thermocouple temperature?  If thermocouples were used, give details of the measurements (material, size, emissivity, etc.).  Put yourself in the modelers shoes, what information would you need to model this experiment.  Make sure this information is in the documentation.
+This directory should have a one to two page abstract of the experimental setup and computational targets for the experiment.  Did you measure gas temperature or thermocouple temperature?  If thermocouples were used, give details of the measurements (material, size, emissivity, etc.).  Put yourself in the modelers' shoes, what information would you need to model this experiment.  Make sure this information is in the documentation.
 
 Ideally, the documents will be provided as LaTeX source files stored in the **LaTeX_Source** directory.  Here put any images (.png, .pdf, etc.) that are required to build the pdf for the documentation.
 
