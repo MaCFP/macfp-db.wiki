@@ -9,7 +9,6 @@ The MaCFP database is organized around specific phenomena or unit problems in fi
 |   +---UMD_Line_Burner
 |       +---Computational_Results
 |       +---Documentation
-|       |   +---LaTeX_Source
 |       +---Experimental_Data
 |       +---Plots
 |       +---Processing_Scripts
