@@ -28,7 +28,7 @@ This is an empty directory that will be used to store submissions for computatio
 
 This directory should have a one to two page abstract of the experimental setup and computational targets for the experiment.  Did you measure gas temperature or thermocouple temperature?  If thermocouples were used, give details of the measurements (material, size, emissivity, etc.).  Put yourself in the modelers' shoes; what information would you need to model this experiment?  Make sure this information is in the documentation.
 
-Ideally, the documents will be provided as LaTeX source files stored in the **LaTeX_Source** directory.  Here put any images (.png, .pdf, etc.) that are required to build the pdf for the documentation.
+The easiest way to add the documentation is with a `README.md` file.  This is a basic text file that can be formatted with [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) syntax.  The advantage of using the name "README.md" for the file is that GitHub recognizes that this is important information for you as a website visitor and displays the Markdown automatically when you are in this directory. 
 
 IMPORTANT: Put BibTeX references to any papers in the /macfp-db/Utilities/macfp_refs.bib file (discussed below).  This will make life easy for those who wish to cite the work done by this workshop.
 
