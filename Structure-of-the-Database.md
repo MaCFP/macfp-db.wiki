@@ -11,7 +11,7 @@ The MaCFP database is organized around specific phenomena or unit problems in fi
 |       +---Documentation
 |       +---Experimental_Data
 |       +---Plots
-|       +---Processing_Scripts
+|       +---Scripts
 +---Gaseous_Pool_Fires
 +---Liquid_Pool_Fires
 +---Utilities
