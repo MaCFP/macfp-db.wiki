@@ -34,23 +34,23 @@ Feel free to submit *institute*_README.txt files with further explanation of fil
 For the time being it is best to simply email your results to the team responsible for that set of unit problems.  Team leaders and emails are listed below.  Please copy both team leaders on your submission.  The team will review your submission and may ask for changes if required before the results are merged into the MaCFP database.
 
 * Buoyant Plumes
-  * Alex Brown
-  * Michael Gollner
+  * Alex Brown [albrown@sandia.gov](albrown@sandia.gov)
+  * Michael Gollner [mgollner@umd.edu](mgollner@umd.edu)
 
 * Extinction
-  * Andre Marshall
-  * Randy McDermott
+  * Andre Marshall [awmarsh@umd.edu](awmarsh@umd.edu)
+  * Randy McDermott [randall.mcdermott@nist.gov](randall.mcdermott@nist.gov)
 
 * Gaseous Pool Fires
-  * John Hewson
-  * Bart Merci
+  * John Hewson [jchewso@sandia.gov](jchewso@sandia.gov)
+  * Bart Merci [bart.merci@ugent.be](bart.merci@ugent.be) 
 
 * Liquid Pool Fires
-  * Beth Weckman
-  * Arnaud Trouv&#233;
+  * Beth Weckman [beth.weckman@uwaterloo.ca](beth.weckman@uwaterloo.ca)
+  * Arnaud Trouv&#233; [atrouve@umd.edu](atrouve@umd.edu)
 
 * Wall Fires
-  * Jose Torero
-  * Yi Want
+  * Jose Torero [j.torero@uq.edu.au](j.torero@uq.edu.au)
+  * Yi Wang [yi.wang@fmglobal.com](yi.wang@fmglobal.com)
 
 
