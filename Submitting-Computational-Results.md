@@ -29,3 +29,18 @@ This may seem like a minor issue, but obviously we must plot the results from al
 
 Feel free to submit *institute*_README.txt files with further explanation of file naming conventions or other information about your results.  Again, make sure you tag your filename with the name of your institute.
 
+### How to Submit Your Results
+
+For the time being it is best to simply email your results to the team responsible for that set of unit problems.  Team leaders and emails are listed below.  Please copy both team leaders on your submission.  The team will review your submission and may ask for changes if required before the results are merged into the MaCFP database.
+
+* Buoyant Plumes
+
+* Extinction
+
+* Gaseous Pool Fires
+
+* Liquid Pool Fires
+
+* Wall Fires
+
+
