@@ -50,5 +50,7 @@ For the time being it is best to simply email your results to the team responsib
   * Arnaud Trouv&#233;
 
 * Wall Fires
+  * Jose Torero
+  * Yi Want
 
 
