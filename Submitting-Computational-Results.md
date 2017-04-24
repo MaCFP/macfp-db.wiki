@@ -31,10 +31,10 @@ Feel free to submit *institute*_README.txt files with further explanation of fil
 
 ### Checklist
 
-* Model Questionnaire
-* Institution tagged to all data files
-* Files are ASCII comma-delimited, two-column with clear header names
-* Units are the same as Experimental_Data
+* Model Questionnaire completed?
+* Institution tagged to all data files?
+* Files are ASCII comma-delimited, two-column with clear header names?
+* Units are the same as Experimental_Data?
 
 You are ready to submit!
 
