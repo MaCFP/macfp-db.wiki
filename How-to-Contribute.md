@@ -13,3 +13,5 @@ The easy way is simply to email [Randy McDermott](mailto:randall.mcdermott@nist.
 * Send a pull request to MaCFP/macfp-db
 
 In lieu of spelling out the details for Option 2 here, the reader is pointed to the FDS-SMV wiki on [Git Notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
+
+This link provides a detailed set of instructions for [submitting computational results]().
