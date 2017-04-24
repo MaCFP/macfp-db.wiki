@@ -1,5 +1,7 @@
 This page provides instructions for MaCFP participants to submit their computational results.  Following the guidelines below will help the organizers collect and organize data from a broad community in a timely manner.  We appreciate your help in this effort.
 
+IMPORTANT: Please do not submit any specially formatted files.  This includes Word documents and Excel spreadsheets.
+
 ### Model Questionnaire
 
 Please fill out the [model questionnaire](https://github.com/MaCFP/macfp-db/wiki/Model-Questionnaire) and submit along with your computational results.
