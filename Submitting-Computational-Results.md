@@ -2,27 +2,7 @@ This page provides instructions for MaCFP participants to submit their computati
 
 ### Model Questionnaire
 
-Please submit a one page text file with the following information:
-
-Institution:
-
-Name of Model and Version Number:
-
-Type of Model (RANS,URANS,LES,DNS):
-
-Formulation (Compressible,Incompressible,Low-Mach):
-
-Time Integration (Order,Explicit,Implicit):
-
-Space Discretization (Order,Flux Limiter):
-
-Turbulence Model:
-
-Combustion Model:
-
-Radiation Model:
-
-Other Notes:
+Please fill out the [model questionnaire](https://github.com/MaCFP/macfp-db/wiki/Model-Questionnaire) and submit along with your computational results.
 
 ### File Format
 
