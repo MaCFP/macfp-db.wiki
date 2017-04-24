@@ -35,22 +35,22 @@ For the time being it is best to simply email your results to the team responsib
 
 * Buoyant Plumes
   * Alex Brown <[albrown@sandia.gov](albrown@sandia.gov)>
-  * Michael Gollner, [mgollner@umd.edu](mgollner@umd.edu)
+  * Michael Gollner <[mgollner@umd.edu](mgollner@umd.edu)>
 
 * Extinction
-  * Andre Marshall [awmarsh@umd.edu](awmarsh@umd.edu)
-  * Randy McDermott [randall.mcdermott@nist.gov](randall.mcdermott@nist.gov)
+  * Andre Marshall <[awmarsh@umd.edu](awmarsh@umd.edu)>
+  * Randy McDermott <[randall.mcdermott@nist.gov](randall.mcdermott@nist.gov)>
 
 * Gaseous Pool Fires
-  * John Hewson [jchewso@sandia.gov](jchewso@sandia.gov)
-  * Bart Merci [bart.merci@ugent.be](bart.merci@ugent.be) 
+  * John Hewson <[jchewso@sandia.gov](jchewso@sandia.gov)>
+  * Bart Merci <[bart.merci@ugent.be](bart.merci@ugent.be)>
 
 * Liquid Pool Fires
-  * Beth Weckman [beth.weckman@uwaterloo.ca](beth.weckman@uwaterloo.ca)
-  * Arnaud Trouv&#233; [atrouve@umd.edu](atrouve@umd.edu)
+  * Beth Weckman <[beth.weckman@uwaterloo.ca](beth.weckman@uwaterloo.ca)>
+  * Arnaud Trouv&#233; <[atrouve@umd.edu](atrouve@umd.edu)>
 
 * Wall Fires
-  * Jose Torero [j.torero@uq.edu.au](j.torero@uq.edu.au)
-  * Yi Wang [yi.wang@fmglobal.com](yi.wang@fmglobal.com)
+  * Jose Torero <[j.torero@uq.edu.au](j.torero@uq.edu.au)>
+  * Yi Wang <[yi.wang@fmglobal.com](yi.wang@fmglobal.com)>
 
 
