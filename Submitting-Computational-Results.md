@@ -1,5 +1,29 @@
 This page provides instructions for MaCFP participants to submit their computational results.  Following the guidelines below will help the organizers collect and organize data from a broad community in a timely manner.  We appreciate your help in this effort.
 
+### Model Questionnaire
+
+Please submit a one page text file with the following information:
+
+Institution:
+
+Name of Model and Version Number:
+
+Type of Model (RANS,URANS,LES,DNS):
+
+Formulation (Compressible,Incompressible,Low-Mach):
+
+Time Integration (Order,Explicit,Implicit):
+
+Space Discretization (Order,Flux Limiter):
+
+Turbulence Model:
+
+Combustion Model:
+
+Radiation Model:
+
+Other Notes:
+
 ### File Format
 
 The results should be organized in simple ASCII comma-delimited files with clear header names.  Almost all the results can be presented in simple X (independent variable) Y (dependent variable) plots.  Please submit computational results for each X Y line plot in a *separate file*.  If you have questions about how this, please follow the instructions for generating a [simple line plot in Matlab](https://www.mathworks.com/help/matlab/ref/plot.html).
