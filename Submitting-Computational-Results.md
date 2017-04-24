@@ -47,7 +47,7 @@ For the time being it is best to simply email your results to the team responsib
 
 * Liquid Pool Fires
   * Beth Weckman
-  * Arnaud Trouv\'e
+  * Arnaud Trouv&#233;
 
 * Wall Fires
 
