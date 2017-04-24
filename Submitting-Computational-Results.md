@@ -14,6 +14,6 @@ This may seem like a minor issue, but obviously we must plot the results from al
 
 ### File Names
 
-* Please make sure you tab your files with your institution or group name.  For example, `ugent_casename_1.csv`, etc.
+* Please make sure you tag your files with your institution or group name.  For example, `ugent_casename_1.csv`, etc.
 * Do not include spaces or special characters in your filenames.  Use an underscore or hyphen to represent a space.
 * Do not start your filenames with numbers.
