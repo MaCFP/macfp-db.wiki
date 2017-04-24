@@ -34,8 +34,8 @@ Feel free to submit *institute*_README.txt files with further explanation of fil
 For the time being it is best to simply email your results to the team responsible for that set of unit problems.  Team leaders and emails are listed below.  Please copy both team leaders on your submission.  The team will review your submission and may ask for changes if required before the results are merged into the MaCFP database.
 
 * Buoyant Plumes
-  ** Alex Brown
-  ** Michael Gollner
+  * Alex Brown
+  * Michael Gollner
 
 * Extinction
 
