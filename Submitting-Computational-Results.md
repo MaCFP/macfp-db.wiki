@@ -3,3 +3,7 @@ This page provides instructions for MaCFP participants to submit their computati
 ### File Format
 
 The results should be organized in simple ASCII comma-delimited files with clear header names.  Almost all the results can be presented in simple Y (dependent variable) vs. X (independent variable) plots.  Please submit computational results for each X Y line plot in a *separate file*.  Examples of these simple files are provided in the [Extinction/UMD_Line_Burner/Computational_Results](https://github.com/MaCFP/macfp-db/tree/master/Extinction/UMD_Line_Burner/Computational_Results) directory.
+
+### Units
+
+This may seem like a minor issue, but obviously we must plot the results from all groups in the same units.  The units we will use are those given by the `Experimental_Data` files for the given problem.  If your computational results are not submitted in those units, they will be returned and you will be asked to resubmit.
