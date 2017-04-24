@@ -2,7 +2,7 @@ This page provides instructions for MaCFP participants to submit their computati
 
 ### File Format
 
-The results should be organized in simple ASCII comma-delimited files with clear header names.  Almost all the results can be presented in simple Y (dependent variable) vs. X (independent variable) plots.  Please submit computational results for each X Y line plot in a *separate file*.  Examples of these simple files are provided in the [Extinction/UMD_Line_Burner/Computational_Results](https://github.com/MaCFP/macfp-db/tree/master/Extinction/UMD_Line_Burner/Computational_Results) directory.
+The results should be organized in simple ASCII comma-delimited files with clear header names.  Almost all the results can be presented in simple X (independent variable) vs. Y (dependent variable) plots.  Please submit computational results for each X Y line plot in a *separate file*.  Examples of these simple files are provided in the [Extinction/UMD_Line_Burner/Computational_Results](https://github.com/MaCFP/macfp-db/tree/master/Extinction/UMD_Line_Burner/Computational_Results) directory.
 
 The reason we ask for separate files for each line is that routines which process spreadsheet files must handle blank cells if the columns are different lengths.  This is possible to do, but often requires special handling of the files.  It is easier to simply assume the files are all independent X Y lines.
 
