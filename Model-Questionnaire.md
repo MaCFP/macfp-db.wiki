@@ -1,4 +1,4 @@
-Please copy the text below submit and submit the answers along with your computational results in a file called `*institute*_model_questionnaire.txt`.
+Please copy the text below submit and submit the answers along with your computational results in a file called *institute*_model_questionnaire.txt.  (Replace institute with your institute name.)
 
 Institution:
 
