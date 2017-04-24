@@ -38,10 +38,16 @@ For the time being it is best to simply email your results to the team responsib
   * Michael Gollner
 
 * Extinction
+  * Andre Marshall
+  * Randy McDermott
 
 * Gaseous Pool Fires
+  * John Hewson
+  * Bart Merci
 
 * Liquid Pool Fires
+  * Beth Weckman
+  * Arnaud Trouv\'e
 
 * Wall Fires
 
