@@ -22,3 +22,8 @@ This may seem like a minor issue, but obviously we must plot the results from al
 * Do not include spaces or special characters in your filenames.  Use an underscore or hyphen to represent a space.
 * Do not start your filenames with numbers.
 * If you submit multiple grid resolutions for the same case, please be sure to tag the file names with a reference for the grid resolution.
+
+### README Files
+
+Feel free to submit *institute*_README.txt files with further explanation of file naming conventions or other information about your results.  Again, make sure you tag your filename with the name of your institute.
+
