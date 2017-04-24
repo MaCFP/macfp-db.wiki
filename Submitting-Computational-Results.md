@@ -1,6 +1,6 @@
 This page provides instructions for MaCFP participants to submit their computational results.  Following the guidelines below will help the organizers collect and organize data from a broad community in a timely manner.  We appreciate your help in this effort.
 
-IMPORTANT: Please do not submit any specially formatted files.  This includes Word documents and Excel spreadsheets.
+IMPORTANT: Please do not submit any specially formatted files.  This includes Word documents, Excel spreadsheets, or Matlab (*.mat) workbooks.
 
 ### Model Questionnaire
 
