@@ -4,7 +4,7 @@ IMPORTANT: Please do *not* submit any specially formatted files.  This includes 
 
 ### Model Questionnaire
 
-Please fill out the [model questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/institute_model_questionnaire.md) and submit along with your computational results.  Paste the raw Markdown file into a plain text editor (Sublime, Notepad) and save the file to `yourinstitute_casename_model_questionnaire.md` and submit along with your simulation results.
+Please fill out the [model questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/institute_model_questionnaire.md) and submit along with your computational results.  Paste the raw Markdown file into a plain text editor ([Sublime](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/)) and save the file to `yourinstitute_casename_model_questionnaire.md` and submit along with your simulation results.
 
 ### File Format
 
