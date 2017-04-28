@@ -20,8 +20,9 @@ The reason we ask for separate files for each line is that routines which proces
 
 This may seem like a minor issue, but obviously we must plot the results from all groups in the same units.  The units we will use are those given by the `Experimental_Data` files for the given problem.  See, for example, the units spelled out in the [Extinction/UMD_Line_Burner/Experimental_Data](https://github.com/MaCFP/macfp-db/tree/master/Extinction/UMD_Line_Burner/Experimental_Data) readme page.  If there is ambiguity in the units or you otherwise have questions along these lines, please submit an [Issue](https://github.com/MaCFP/macfp-db/issues).
 
-### File Names
+### File Names and Location
 
+* Files will be stored, for a given problem, in `Computational_Results/YEAR/INSTITUTION/`.  If you are working within Git and plan to submit a pull request, please add your INSTITUTION as a separate directory under the YEAR for the workshop, put all your *.csv files there, and submit a pull request.  If you are submitting files via email, you do not need to consider this step---the team leaders will handle the subdirectory for you.
 * Please make sure you tag your files with your institution or group name.  For example, `ugent_casename_1.csv`, etc.
 * Do not include spaces or special characters in your filenames.  Use an underscore or hyphen to represent a space.
 * Do not start your filenames with numbers.
