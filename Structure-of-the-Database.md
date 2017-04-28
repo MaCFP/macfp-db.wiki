@@ -25,7 +25,7 @@ Under a unit problem we have directories for each experiment.  Let's look at the
 
 ### Computational_Results
 
-This is an empty directory that will be used to store submissions for computational results locally.  The processing scripts (discussed below) will have relative paths already set up to look in this directory for computational results.
+This is an empty directory that will be used to store submissions for computational results locally.  The processing scripts (discussed below) will have relative paths already set up to look in this directory for computational results.  Under Computational_Results are subdirectories for each year of the workshop and under each year are the contributions from each institution.
 
 ### Documentation
 
