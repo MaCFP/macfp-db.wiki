@@ -45,7 +45,7 @@ You are ready to submit!
 
 ### How to Submit Your Results
 
-For the time being it is best to simply email your results to the team responsible for that set of unit problems.  Team leaders and emails are listed below.  Please copy both team leaders on your submission.  The team will review your submission and may ask for changes if required before the results are merged into the MaCFP database.
+For the time being it is best to simply email your results to the team responsible for that set of unit problems.  For simplicity, please collect your files in a single folder with your INSTITUTE name and ZIP the folder to create a single file called `INSTITUTE.zip` and email this file to both team leaders.  Team leaders and emails are listed below.  The team will review your submission and may ask for changes if required before the results are merged into the MaCFP database.
 
 * Buoyant Plumes
   * Alex Brown <[albrown@sandia.gov](albrown@sandia.gov)>
