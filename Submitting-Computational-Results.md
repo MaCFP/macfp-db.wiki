@@ -2,6 +2,8 @@ This page provides instructions for MaCFP participants to submit their computati
 
 IMPORTANT: Please do *not* submit any specially formatted files.  This includes Word documents (.doc), Excel spreadsheets (.xls), or Matlab (.mat) workbooks.
 
+If you plan to submit a pull request, please make sure you start from an up-to-date version of the repository.  You work likely cannot be merged into the current repo if your repository is out-of-date.
+
 ### Model Questionnaire
 
 Please fill out the [model questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/institute_model_questionnaire.md) and submit along with your computational results.  Paste the raw Markdown file into a plain text editor ([Sublime](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/)) and save the file to `yourinstitute_casename_model_questionnaire.md` and submit along with your simulation results.
