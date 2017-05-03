@@ -36,10 +36,11 @@ This may seem like a minor issue, but obviously we must plot the results from al
 
 ### Checklist
 
-* Model Questionnaire completed?
+* Model Questionnaire completed and renamed to README.md?
 * Institution tagged to all data files?
 * Files are ASCII comma-delimited, two-column with clear header names?
 * Units are the same as Experimental_Data?
+* Created *institute*_dataplot_inputs.csv?
 
 You are ready to submit!
 
