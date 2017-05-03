@@ -34,7 +34,7 @@ This may seem like a minor issue, but obviously we must plot the results from al
 ### File Names and Location
 
 * Files will be stored, for a given problem, in `Computational_Results/YEAR/INSTITUTION/`.  If you are working within Git and plan to submit a pull request, please add your **INSTITUTION** as a separate directory under the **YEAR** for the workshop, put all your *.csv files there, and submit a pull request.  If you are submitting files via email, you do not need to consider this step---the team leaders will handle the subdirectory for you.
-* Please make sure you tag your files with your institution or group name.  For example, `ugent_casename_1.csv`, etc.  While the subdirectory structure handles the tag, in theory, adding the tag to the files is an added safeguard in case your files get misplaced.
+* Please make sure you tag your files with your institution or group name.  For example, `ugent_casename_1.csv`, etc.  While the subdirectory structure handles the tag, in theory, adding the tag to the files is an added safeguard in case your files get misplaced.  As mentioned above, make sure you add the data file names to your *institute*_dataplot_inputs.csv file so that your data can be linked to the correct experimental data file.
 * Do not include spaces or special characters in your filenames.  Use an underscore or hyphen to represent a space.
 * Do not start your filenames with numbers.
 * If you submit multiple grid resolutions for the same case, please be sure to tag the file names with a reference for the grid resolution.
