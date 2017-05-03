@@ -20,7 +20,7 @@ The reason we ask for separate files for each line is that routines which proces
 
 ### Dataplot Inputs
 
-Since the experimental and computational filenames may not be perfectly aligned, we need you to create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with headings "Exp_Filename" and "Cmp_Filename".  Save this to *institute*_dataplot_inputs.csv and include it with your .zip file.  An example may be found [here]().
+Since the experimental and computational filenames may not be perfectly aligned, we need you to create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with headings "Exp_Filename" and "Cmp_Filename".  Save this to *institute*_dataplot_inputs.csv and include it with your .zip file.  An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Gaseous_Pool_Fires/Sandia_Flames/Computational_Results/2017/UGent/UGent_dataplot_inputs.csv).
 
 ### Units
 
