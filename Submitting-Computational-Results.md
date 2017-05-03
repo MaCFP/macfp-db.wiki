@@ -25,7 +25,7 @@ Since the experimental and computational filenames may not be perfectly aligned,
 |Exp_Filename|Exp_x_Col_Name|Exp_y_Col_Name|Cmp_Filename|Cmp_x_Col_Name|Cmp_y_Col_Name|Plot_Style|
 |------------|--------------|--------------|------------|--------------|--------------|----------|
 
-Save this to *institute*_dataplot_inputs.csv and include it with your .zip file.  An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Gaseous_Pool_Fires/Sandia_Flames/Computational_Results/2017/UGent/UGent_dataplot_inputs.csv).
+Save this to *institute*_dataplot_inputs.csv and include it with your .zip file.  An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Gaseous_Pool_Fires/Sandia_Flames/Computational_Results/2017/UGent/UGent_dataplot_inputs.csv). It is fine if the Exp and Cmp column names are identical, but if not then this file allows some flexibility.
 
 ### Units
 
