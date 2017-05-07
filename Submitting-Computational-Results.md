@@ -6,7 +6,7 @@ If you plan to submit a pull request, please make sure you start from an up-to-d
 
 ### Model Questionnaire
 
-Please fill out the [model questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/model_questionnaire.md) and submit along with your computational results.  Paste the raw Markdown file into a plain text editor ([Sublime](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/)) and save the file to `README.md` and submit along with your simulation results.
+Please fill out the [model questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/model_questionnaire.md) and submit along with your computational results.  Paste the raw Markdown file into a plain text editor (e.g., TextEdit, Notepad, [Sublime](https://www.sublimetext.com/), [Notepad++](https://notepad-plus-plus.org/)) and save the file to `README.md` and submit along with your simulation results.
 
 To see the raw Markdown file, click the "Raw" button at the upper-right of the questionnaire.  Cut and paste the contents of this file to your plain text editor, fill out the form, and save it to be submitted with your computational results.
 
