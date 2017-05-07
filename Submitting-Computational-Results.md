@@ -24,7 +24,7 @@ Exceptions: It is now possible to add multiple Y columns to a single computation
 
 ### Dataplot Inputs
 
-Since the experimental and computational filenames may not be perfectly aligned, we ask that you create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with headings the following headings:
+Since the experimental and computational filenames may not be perfectly aligned, we ask that you create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with the following headings:
 
 |Exp_Filename|Exp_x_Col_Name|Exp_y_Col_Name|Cmp_Filename|Cmp_x_Col_Name|Cmp_y_Col_Name|Plot_Style|
 |------------|--------------|--------------|------------|--------------|--------------|----------|
