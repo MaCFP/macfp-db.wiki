@@ -18,6 +18,8 @@ Examples of these simple files are provided [here](https://github.com/MaCFP/macf
 
 The reason we ask for separate files for each line is that routines which process spreadsheet files must handle blank cells if the columns are different lengths.  This is possible to do, but often requires special handling of the files.  It is easier to simply assume the files are all independent X Y lines.
 
+Exceptions: It is now possible to add multiple Y columns to a single computational data file.  As discussed below, this can be done using a configuration file that must be submitted along with your results (see Dataplot Inputs).
+
 ### Dataplot Inputs
 
 Since the experimental and computational filenames may not be perfectly aligned, we ask that you create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with headings the following headings:
