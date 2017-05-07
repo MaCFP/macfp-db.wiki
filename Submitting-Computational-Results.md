@@ -12,7 +12,7 @@ To see the raw Markdown file, click the "Raw" button at the upper-right of the q
 
 ### File Format
 
-The results should be organized in simple ASCII comma-delimited files (*.csv files) with clear header names.  Almost all the results can be presented in simple X (independent variable) Y (dependent variable) plots.  Please submit computational results for each X Y line plot in a *separate file*.  If you have questions about how this, please follow the instructions for generating a [simple line plot in Matlab](https://www.mathworks.com/help/matlab/ref/plot.html).
+The results should be organized in simple ASCII comma-delimited files (*.csv files) with clear header names.  Almost all the results can be presented in simple X (independent variable) Y (dependent variable) plots.  Please submit computational results for each X Y line plot in a *separate file*.  If you have questions about how to do this, please follow the instructions for generating a [simple line plot in Matlab](https://www.mathworks.com/help/matlab/ref/plot.html).
 
 Examples of these simple files are provided [here](https://github.com/MaCFP/macfp-db/tree/master/Extinction/UMD_Line_Burner/Computational_Results/Example/).
 
