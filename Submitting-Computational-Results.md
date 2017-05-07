@@ -2,7 +2,7 @@ This page provides instructions for MaCFP participants to submit their computati
 
 IMPORTANT: Please do *not* submit any specially formatted files.  This includes Word documents (.doc), Excel spreadsheets (.xls), or Matlab (.mat) workbooks.
 
-If you plan to submit a pull request, please make sure you start from an up-to-date version of the repository.  You work likely cannot be merged into the current repo if your repository is out-of-date.
+If you plan to submit a pull request, please make sure you start from an up-to-date version of the repository.  Your work likely cannot be merged into the current repo if your repository is out-of-date.
 
 ### Model Questionnaire
 
