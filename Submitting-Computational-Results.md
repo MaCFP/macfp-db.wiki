@@ -10,7 +10,7 @@ Please fill out the [model questionnaire](https://github.com/MaCFP/macfp-db/blob
 
 To see the raw Markdown file, click the "Raw" button at the upper-right of the questionnaire.  Cut and paste the contents of this file to your plain text editor, fill out the form, and save it to be submitted with your computational results.
 
-An example, courtesy of Georgios M. at Ghent University, may be found [here]().
+An example, courtesy of Georgios Maragkos at Ghent University, may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Gaseous_Pool_Fires/Sandia_Flames/Computational_Results/2017/UGent/README.md).
 
 ### File Format
 
