@@ -12,6 +12,10 @@ To see the raw Markdown file, click the "Raw" button at the upper-right of the q
 
 An example, courtesy of Georgios Maragkos at Ghent University, may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Gaseous_Pool_Fires/Sandia_Flames/Computational_Results/2017/UGent/README.md).
 
+### Model Setup Visual Image
+
+Please also submit one slide or image that visually describes your mesh setup and boundary conditions.  Please **do not** include this in your pull request.  Simply email the slide or images to the team leaders for the case.
+
 ### File Format
 
 The results should be organized in simple ASCII comma-delimited files (*.csv files) with clear header names.  Almost all the results can be presented in simple X (independent variable) Y (dependent variable) plots.  Please submit computational results for each X Y line plot in a *separate file*.  If you have questions about how to do this, please follow the instructions for generating a [simple line plot in Matlab](https://www.mathworks.com/help/matlab/ref/plot.html).
@@ -46,6 +50,7 @@ This may seem like a minor issue, but obviously we must plot the results from al
 ### Checklist
 
 * Model Questionnaire completed and renamed to `README.md`?
+* Slide or image of mesh and computational domain (email only)?
 * Institution tagged to all data files?
 * Files are ASCII comma-delimited, two-column with clear header names?
 * Units are the same as Experimental_Data?
