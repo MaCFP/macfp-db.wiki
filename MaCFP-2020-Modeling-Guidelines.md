@@ -112,7 +112,7 @@ Groups interested in simulating Cases 5 are invited to predict the changes in fl
 
 Suggested grid resolution: $\Delta x$ from 0.5 cm to 2 cm.
 
-Suggested angular resolution: $$N_\Omega$$ >= 50 angles.
+Suggested angular resolution: $N_\Omega$ >= 50 angles.
 
 Plots of interest include:
 
