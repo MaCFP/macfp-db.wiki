@@ -42,7 +42,8 @@ Furthermore, we encourage modeling groups to consider performing fine-grained si
 
 Groups interested in simulating Case 1 are invited to consult the presentation made at the first MaCFP workshop (https://iafss.org/wp-content/uploads/MaCFP-Case1.pdf) as well as the presentation published in the Proceedings (https://doi.org/10.1016/j.firesaf.2018.08.009).
 
-Suggested grid resolution: $\Delta x$ from 1 cm to 20 cm.
+Suggested grid resolution: <a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;x" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\Delta&space;x" title="\Delta x" /></a>
+ from 1 cm to 20 cm.
 
 Plots of interest include:
 
@@ -70,9 +71,11 @@ Similarly, groups interested in simulating Cases 3a and 3b are invited to focus 
 
 Groups interested in simulating Case 3 are invited to consult the presentation made at the first MaCFP workshop (https://iafss.org/wp-content/uploads/MaCFP-Case3.pdf) as well as the presentation published in the Proceedings (https://doi.org/10.1016/j.firesaf.2018.08.009).
 
-Suggested grid resolution (30 cm pool): $\Delta x$ from 0.5 cm to 6 cm.
+Suggested grid resolution (30 cm pool): <a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;x" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\Delta&space;x" title="\Delta x" /></a>
+ from 0.5 cm to 6 cm.
 
-Suggested grid resolution (100 cm pool): $\Delta x$ from 1 cm to 20 cm.
+Suggested grid resolution (100 cm pool): <a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;x" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\Delta&space;x" title="\Delta x" /></a>
+ from 1 cm to 20 cm.
 
 Suggested angular resolution: $N_\Omega$ = 50 angles, 100 angles, 200 angles. Plots of interest include:
 
@@ -110,7 +113,8 @@ Case 5 corresponds to a 13.7 cm diameter, controlled co-flow (a mixture of air a
 
 Groups interested in simulating Cases 5 are invited to predict the changes in flame radiation. Simulations with a prescribed radiant fraction (taken as the measured averaged value) are acceptable as well.
 
-Suggested grid resolution: $\Delta x$ from 0.5 cm to 2 cm.
+Suggested grid resolution: <a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;x" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\Delta&space;x" title="\Delta x" /></a>
+ from 0.5 cm to 2 cm.
 
 Suggested angular resolution: $N_\Omega$ >= 50 angles.
 
