@@ -77,7 +77,7 @@ Suggested grid resolution (30 cm pool): <a href="https://www.codecogs.com/eqnedi
 Suggested grid resolution (100 cm pool): <a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;x" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\Delta&space;x" title="\Delta x" /></a>
  from 1 cm to 20 cm.
 
-Suggested angular resolution: $N_\Omega$ = 50 angles, 100 angles, 200 angles. Plots of interest include:
+Suggested angular resolution: <a href="https://www.codecogs.com/eqnedit.php?latex=N_\Omega" target="_blank"><img src="https://latex.codecogs.com/svg.latex?N_\Omega" title="N_\Omega" /></a> = 50 angles, 100 angles, 200 angles. Plots of interest include:
 
 * The mean temperature as a function of radial position r, for different elevations z; the rms temperature as a function of radial position r, for different elevations z;
 
@@ -116,7 +116,7 @@ Groups interested in simulating Cases 5 are invited to predict the changes in fl
 Suggested grid resolution: <a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;x" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\Delta&space;x" title="\Delta x" /></a>
  from 0.5 cm to 2 cm.
 
-Suggested angular resolution: $N_\Omega$ >= 50 angles.
+Suggested angular resolution: <a href="https://www.codecogs.com/eqnedit.php?latex=N_\Omega" target="_blank"><img src="https://latex.codecogs.com/svg.latex?N_\Omega" title="N_\Omega" /></a> >= 50 angles.
 
 Plots of interest include:
 
