@@ -30,7 +30,7 @@ An important new feature in the second MaCFP workshop is the following series of
 
 * We ask that for each simulated target experiment, the submission includes a grid convergence study in which the effect of changing spatial resolution in the flow and combustion solver (as opposed to the radiation solver, discussed next) is quantified;
 
-* Similarly, we ask that for certain simulated target experiments (Case 3 in the workshop), the submission includes an angular convergence study in which the effect of changing angular resolution in the radiation solver is quantified;
+* Similarly, we ask that for certain simulated target experiments (Case 3 in the 2020 workshop), the submission includes an angular convergence study in which the effect of changing angular resolution in the radiation solver is quantified;
 
 * We ask that modeling groups explain their modeling choices for the treatment of the turbulent flow, combustion and radiation transport; we encourage modeling groups to define a baseline model and apply that model to all simulated cases considered by the group; we ask that variations in modeling choices be justified.
 
