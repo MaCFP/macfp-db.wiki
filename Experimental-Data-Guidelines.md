@@ -14,14 +14,14 @@ The MaCFP repository stores both experimental data and computational results.  T
 |   0      | 300   | 300   | 300   |  300  |
 |   1      | 310   | 320   | 330   |  350  |
 
-Instead, do this:
+ Instead, do this:
 
-|     s    |   K    |  K     |  K     |   K    |
-|:--------:|:------:|:------:|:------:|:------:|
-| Time     | 1D_p15 | 2D_p15 | 1D_p21 | 2D_p21 |
-|   0      | 300    | 300    | 300    |  300   |
-|   1      | 310    | 320    | 330    |  350   |
+ |     s    |   K    |  K     |  K     |   K    |
+ |:--------:|:------:|:------:|:------:|:------:|
+ | Time     | 1D_p15 | 2D_p15 | 1D_p21 | 2D_p21 |
+ |   0      | 300    | 300    | 300    |  300   |
+ |   1      | 310    | 320    | 330    |  350   |
 
-It is fine for units to have their own row, but other information needs to be compressed into a single unique header name. The file should be labeled to identify the data, "temperature" in this case.  It is also fine to break the data up into multiple files, so long as the column headers are unique in each file.
+ It is fine for units to have their own row, but other information needs to be compressed into a single unique header name. The file should be labeled to identify the data, "temperature" in this case.  It is also fine to break the data up into multiple files, so long as the column headers are unique in each file.
 
 3. Be reasonable with the precision of the data that you submit.  If the data are time series, for example, what frequency do you need?  Minimize as much as possible without compromising the utility of the data.
