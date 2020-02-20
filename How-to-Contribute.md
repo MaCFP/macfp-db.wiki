@@ -4,6 +4,8 @@ If you have experimental or computational data you wish to contribute to this pr
 
 The easy way is simply to email [Randy McDermott](mailto:randall.mcdermott@nist.gov) with your files.
 
+Experimentalists, please read the [Experimental Data Guideline](https://github.com/MaCFP/macfp-db/wiki/Experimental-Data-Guidelines).
+
 #### Option 2
 
 * Set up a GitHub account
