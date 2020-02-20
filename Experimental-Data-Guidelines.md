@@ -6,13 +6,13 @@ The MaCFP repository stores both experimental data and computational results.  T
 
 2. Use unique header names.  For example, the following may seem well organized in an Excel spreadsheet, but it is problematic for script processing.  Please do *not* do this:
 
-|          |  T (K)|  T(K) | T(K)  |  T(K) |
-|:--------:|:-----:|:-----:|:-----:|:-----:|
-| ht (m)   |  1D   |   2D  |  1D   |   2D  |
-| X O2     |  0.15 |  0.15 |  0.21 |  0.21 |
-| Time (s) |       |       |       |       |
-|   0      | 300   | 300   | 300   |  300  |
-|   1      | 310   | 320   | 330   |  350  |
+ |          |  T (K)|  T(K) | T(K)  |  T(K) |
+ |:--------:|:-----:|:-----:|:-----:|:-----:|
+ | ht (m)   |  1D   |   2D  |  1D   |   2D  |
+ | X O2     |  0.15 |  0.15 |  0.21 |  0.21 |
+ | Time (s) |       |       |       |       |
+ |   0      | 300   | 300   | 300   |  300  |
+ |   1      | 310   | 320   | 330   |  350  |
 
  Instead, do this:
 
