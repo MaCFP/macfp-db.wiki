@@ -4,7 +4,9 @@ The MaCFP repository stores both experimental data and computational results.  T
 
 1. Submit all data is ASCII comma-delimited column format (.csv files).
 
-2. Use unique header names.  For example, the following may seem well organized in an Excel spreadsheet, but it is problematic for script processing.  Please do *not* do this:
+2. Include a README.md (Markdown format) to briefly describe the files in a given directory.  This file will be automatically interpreted by GitHub as Markdown text and serve as a website for your data.
+
+3. Use unique header names.  For example, the following may seem well organized in an Excel spreadsheet, but it is problematic for script processing.  Please do *not* do this:
 
    |          |  T (K)|  T(K) | T(K)  |  T(K) |
    |:--------:|:-----:|:-----:|:-----:|:-----:|
@@ -24,4 +26,4 @@ The MaCFP repository stores both experimental data and computational results.  T
 
    It is fine for units to have their own row, but other information needs to be compressed into a single unique header name. The file should be labeled to identify the data, "temperature" in this case.  It is also fine to break the data up into multiple files, so long as the column headers are unique in each file.
 
-3. Be reasonable with the precision of the data that you submit.  If the data are time series, for example, what frequency do you need?  Minimize as much as possible without compromising the utility of the data.
+4. Be reasonable with the precision of the data that you submit.  If the data are time series, for example, what frequency do you need?  Minimize as much as possible without compromising the utility of the data.
