@@ -1,12 +1,12 @@
 ## Guidelines for experimental data files
 
-The MaCFP repository stores both experimental data and computational results.  There are many files to be processed and compared.  In order to make the processing scripts as simple as possible, we ask that experimentalists follow some rules for submitting data.
+The MaCFP repository stores both experimental data and computational results.  There are many files to be processed and compared.  In order to make the processing scripts as simple as possible, here are some simple rules for submitting data.
 
-1. Submit all data is ASCII comma-delimited column format (.csv files).
+1. Submit all data as ASCII comma-delimited column format (.csv files).
 
 2. Do put spaces in the filenames.  Use underscore `_` or hyphen `-`.
 
-3. Include a README.md (Markdown format) to briefly describe the files in a given directory.  This file will be automatically interpreted by GitHub as Markdown text and serve as a website for your data.
+3. Include a README.md ([Markdown](https://www.markdownguide.org/cheat-sheet/) format) to briefly describe the files in a given directory.  This file will be automatically interpreted by GitHub as Markdown text and serve as a website for your data.
 
 4. Use unique header names.  For example, the following may seem well organized in an Excel spreadsheet, but it is problematic for script processing.  Please do *not* do this:
 
