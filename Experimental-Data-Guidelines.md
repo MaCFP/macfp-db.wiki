@@ -28,7 +28,7 @@ The MaCFP repository stores both experimental data and computational results.  T
 
    It is fine for units to have their own row, but other information needs to be compressed into a single unique header name. The file should be labeled to identify the data, "temperature" in this case.  It is also fine to break the data up into multiple files, so long as the column headers are unique in each file.
 
-5. Please do not use commas as part of a column header name, even if contained inside quotes.  Excel may be fine with this, but most other parsers are not.  So, something like `"Radius 1 cm, Height 1 m"` will look like two columns to Python, for example (unless more complicated scripts are written).  Other characters that may need to be escaped in a parser should also be avoided: quotation marks, apostrophes, ampersands, etc., should be avoided.  Keep it simple.  `"Radius 1 cm Height 1 m"` is fine.
+5. Please do not use commas as part of a column header name, even if contained inside quotes.  Excel may be fine with this, but most other parsers are not.  So, something like `"Radius 1 cm, Height 1 m"` will look like two columns to Python, for example (unless more complicated scripts are written).  Other characters that may need to be escaped in a parser should also be avoided: quotation marks, apostrophes, ampersands, etc., should be avoided.  Keep it simple.  `"Radius 1 cm Height 1 m"` is fine.  Parentheses and hyphens are also fine, for example, `"Temp (K)-Z=1 m"`.
 
 5. Be reasonable with the precision of the data that you submit.  If the data are time series, for example, what frequency do you need?  Minimize as much as possible without compromising the utility of the data.
 
