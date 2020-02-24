@@ -118,7 +118,7 @@ Suggested grid resolution: <a href="https://www.codecogs.com/eqnedit.php?latex=\
 
 Suggested angular resolution: <a href="https://www.codecogs.com/eqnedit.php?latex=N_\Omega" target="_blank"><img src="https://latex.codecogs.com/svg.latex?N_\Omega" title="N_\Omega" /></a> >= 50 angles.
 
-Plots of interest include:
+Plots of interest include (for coflow oxygen 20.9%, 16.8%, and 15.2%):
 
 * The mean temperature as a function of radial position r, for different elevations z; the rms temperature as a function of radial position r, for different elevations z; the probability density function (PDF) of temperature for different radial positions r and elevations z;
 
