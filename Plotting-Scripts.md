@@ -30,7 +30,7 @@ IPython 7.8.0 -- An enhanced Interactive Python. Type '?' for help.
 
 In [1]:
 ```
-This is very similar to the interactive mode of python, but I find running the scripts to be more intuitive from IPython.  To run the plotting script, again, `cd` to the working directory, then type `run` and the name of the script.
+This is very similar to the interactive mode of Python or Matlab, but I find running the scripts to be more intuitive from IPython.  To run the plotting script, again, `cd` to the working directory, then type `run` and the name of the script.
 ```
 $ cd ~/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/
 $ run NIST_plot_results.py
