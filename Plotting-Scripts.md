@@ -6,6 +6,12 @@ We have developed a set of functions to simplify the generation of plots, which 
 
 The first thing you will need is a functioning version of Python with Matplotlib.  Therefore, unless you otherwise have a preference, I recommend downloading and installing [Anaconda Python 3.7](https://www.anaconda.com/distribution/).
 
+Once installed you should have a working version of Python 3.7.  Confirm this by opening a [command shell] and typing:
+```
+$ python3 --version
+Python 3.7.4
+```
+
 ### dataplot(config_filename,**kwargs)
 
 The plotting package is broken up into different levels.  You may use any or all, depending on your comfort level with Python and on what level of flexibility you would like in the final product.  The top level function is called **dataplot()**.  This function reads a configuration file, which we will discuss below, to make a series of plots.
