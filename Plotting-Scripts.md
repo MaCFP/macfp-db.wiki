@@ -14,9 +14,9 @@ Python 3.7.4
 
 ## Running Python Scripts
 
-There are two easy ways to launch the plotting scripts that I will describe here (there is a third via interactive mode that I will not go into here).  The first method is simply to invoke Python from the shell command line as follows.  First, `cd` to the directory where the script lives.  This should be where your computational results are stored.  Then simply type `python3` followed by the name of your plotting script.  We will use `macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/` as an example.
+There are two easy ways to launch the plotting scripts that I will describe here (there is a third via interactive mode that I will not go into).  The first method is simply to invoke Python from the shell command line as follows.  First, `cd` to the directory where the script lives.  This should be where your computational results are stored.  Then simply type `python3` followed by the name of your plotting script.  We will use `macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/` as an example.
 ```
-$ cd ~/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/
+$ cd <path to macfp-db>/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/
 $ python3 NIST_plot_results.py
 ```
 We will go into more detail about writing the plotting script later.  The script will call a function that reads your configuration file and then generates the plots and saves them in the `Plots` directory for the case.
@@ -32,8 +32,11 @@ In [1]:
 ```
 This is very similar to the interactive mode of Python or Matlab, but I find running the scripts to be more intuitive from IPython.  To run the plotting script, again, `cd` to the working directory, then type `run` and the name of the script.
 ```
-$ cd ~/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/
-$ run NIST_plot_results.py
+In [2]: cd <path to macfp-db>/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST
+
+In [3]: run NIST_plot_results.py                                                     
+
+In [4]:  
 ```
 
 ### dataplot(config_filename,**kwargs)
