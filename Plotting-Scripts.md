@@ -11,6 +11,7 @@ Once installed you should have a working version of Python.  Confirm this by ope
 $ python3 --version
 Python 3.7.4
 ```
+Note that you may need to add or modify the path in your startup script (Linux, macOS).  Usually, Anaconda does this for you, but if there happens to be a conflict you may need to add `PATH=/Users/<username>/opt/anaconda3/bin:$PATH`.
 
 ## Running Python Scripts
 
