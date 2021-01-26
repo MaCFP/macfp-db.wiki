@@ -22,7 +22,7 @@ $ python3 NIST_plot_results.py
 ```
 We will go into more detail about writing the plotting script later.  The script will call a function that reads your configuration file and then generates the plots and saves them in the `Plots` directory for the case.
 
-The other option, which I used most of the time, is to run an IPython interactive shell.  To do this, simply type `ipython` at the command line.
+The other option, which I use most of the time, is to run an IPython interactive shell.  To do this, simply type `ipython` at the command line.
 ```
 $ipython
 Python 3.7.4 (default, Aug 13 2019, 15:17:50) 
