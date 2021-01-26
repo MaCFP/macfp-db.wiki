@@ -16,4 +16,4 @@ Experimentalists, please read the [Experimental Data Guideline](https://github.c
 
 In lieu of spelling out the details for Option 2 here, the reader is pointed to the FDS-SMV wiki on [Git Notes](https://github.com/firemodels/fds/wiki/Git-Notes-Getting-Started).
 
-This link provides a detailed set of instructions for [submitting computational results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results).
+These links provide instructions for [generating plots](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts) and [submitting computational results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results).
