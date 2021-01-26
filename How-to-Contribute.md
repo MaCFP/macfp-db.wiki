@@ -2,7 +2,7 @@ If you have experimental or computational data you wish to contribute to this pr
 
 #### Option 1
 
-The easy way is simply to email [Randy McDermott](mailto:randall.mcdermott@nist.gov) with your files.
+The easy way is simply to email [Randy McDermott](mailto:randy.mcdermott@gmail.com) with your files.
 
 Experimentalists, please read the [Experimental Data Guideline](https://github.com/MaCFP/macfp-db/wiki/Experimental-Data-Guidelines).
 
