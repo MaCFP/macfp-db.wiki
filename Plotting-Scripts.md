@@ -50,14 +50,14 @@ The top level function is called [dataplot](https://github.com/MaCFP/macfp-db/wi
 
 ```
 Wrapper script (make_plots.py)
-    |
-    |---> loads macfp module
-    |---> sets directory structure
-    |---> calls macfp.dataplot
-                        |
-                        |---> reads configuration file
-                        |---> calls plot_to_fig for experimental data
-                        |---> calls plot_to_fig for computational results
+   |
+   |---> loads macfp module
+   |---> sets directory structure
+   |---> calls macfp.dataplot
+                  |
+                  |---> reads configuration file
+                  |---> calls plot_to_fig for experimental data
+                  |---> calls plot_to_fig for computational results
 ```
 
 ### macfp.dataplot(config_filename,**kwargs)
