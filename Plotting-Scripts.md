@@ -17,7 +17,7 @@ Note that you may need to add or modify the path in your startup script (Linux, 
 
 There are two easy ways to launch the plotting scripts that I will describe here (there is a third via interactive mode that I will not go into).  The first method is simply to invoke Python from the shell command line as follows.  First, `cd` to the directory where the script lives.  This should be where your computational results are stored.  Then simply type `python3` followed by the name of your plotting script.  We will use `macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/` as an example.
 ```
-$ cd <path to macfp-db>/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/
+$ cd <path to macfp-db>/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/
 $ python3 NIST_plot_results.py
 ```
 We will go into more detail about writing the plotting script later.  The script will call a function that reads your configuration file and then generates the plots and saves them in the `Plots` directory for the case.
