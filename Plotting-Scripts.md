@@ -42,9 +42,11 @@ In [4]:
 
 ## Plot Utilities (UNDER CONSTRUCTION)
 
+The plotting package is broken up into different levels.  You may use any or all, depending on your comfort level with Python and on what level of flexibility you would like in the final product.  The top level function is called **dataplot()**.  This function reads a configuration file, which we will discuss below, to make a series of plots.  Generally, a user will write their own Python script to call dataplot.  A simple example is provided [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_plot_results.py).  This script uses dataplot to read the configuration file.  Then, dataplot uses the low-level function plot_to_fig to plot both the experimental data and computational results, as specified in the configuration file.
+
 ### macfp.dataplot(config_filename,**kwargs)
 
-The plotting package is broken up into different levels.  You may use any or all, depending on your comfort level with Python and on what level of flexibility you would like in the final product.  The top level function is called **dataplot()**.  This function reads a configuration file, which we will discuss below, to make a series of plots.
+
 
 | Parameter          | Type  | Description |
 | ------------------ | ----- | ----------- |
