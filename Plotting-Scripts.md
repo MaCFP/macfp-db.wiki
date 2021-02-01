@@ -85,7 +85,7 @@ macfp.dataplot(config_filename='NIST_macfp_config.csv',
 
 Here we give a description of each of the column headings of the configuration file.  These headings set the keyword arguments (**kwargs) for [plot_to_fig](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#plot_to_figx_datay_datakwargs) called by [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs) for both the experimental data and computational results.  An example configuration file may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).
 
-Note: quotes are not needed for strings within the configuration file.  For example, a data label will be give as `Exp`, instead of `"Exp"` or `'Exp'`.
+Note: quotes are not needed for strings (including filenames) within the configuration file.  For example, a data label will be give as `Exp`, instead of `"Exp"` or `'Exp'`.  Again, please reference the example [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv) if there is any confusion.
 
 | Column heading | Description |
 | -------------- | ----------- |
