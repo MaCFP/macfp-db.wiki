@@ -69,12 +69,20 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 
 | Parameter          | Type    | Description |
 | ------------------ | ------- | ----------- |
-| _x_data_           | numeric | (required) x data read from csv file |
-| _y_data_           | numeric | (required) y data (same size as x data) read from csv file |
+| _x_data_           | Numeric | (required) x data read from csv file using [pandas.read_csv()](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html) |
+| _y_data_           | Numeric | (required) y data (same size as x data) read from csv file |
 
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
-| _institute_  | String | (optional) \[none\] If present, this string is printed at the top-right of the plot axes |
-| _expdir_     | String | (optional) \[current directory\] Experimental data directory |
-| _cmpdir_     | String | (optional) \[current directory\] Computational results directory |
-| _pltdir_     | String | (optional) \[current directory\] Plots directory |
+| _data_markevery_   | Integer | (optional) \[none\]  |
+| _data_label_       | String  | (optional) \[none\]  |
+| _y_error_absolute_ | Numeric | (optional) \[0.\] Absolute error |
+| _y_error_relative_ | Numeric | (optional) \[0.\] Relative error, may be used in place of absolute error |
+| _data_label_       | String  | (optional) \[none\]  |
+| _data_label_       | String  | (optional) \[none\]  |
+| _data_label_       | String  | (optional) \[none\]  |
+| _data_label_       | String  | (optional) \[none\]  |
+
+
+
+
