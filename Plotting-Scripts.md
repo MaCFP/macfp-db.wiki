@@ -42,7 +42,7 @@ In [4]:
 
 ## Plot Utilities (UNDER CONSTRUCTION)
 
-_Note: You need not use the Python plotting utilities to submit computational results to MaCFP.  It is sufficient to submit the results in a comma-delimited (*.csv) ACII text file together with a configuration file listing the plots to be made (email them to [Randy McDermott](mailto:randy.mcdermott@gmail.com).  The main purpose behind using the plotting scripts is to test to make sure the results and configuration files are free from errors._
+_Note: You need not use the Python plotting utilities to submit computational results to MaCFP.  It is sufficient to submit the results in a **comma-delimited (*.csv) ACII text file** together with a **configuration file** (discussed below) listing the plots to be made (email them to [Randy McDermott](mailto:randy.mcdermott@gmail.com)).  The main purpose behind using the plotting scripts is to test to make sure the results and configuration files are free from errors._
 
 The plotting package is broken up into different levels.  You may use any or all, depending on your comfort level with Python and on what level of flexibility you would like in the final product.
 
