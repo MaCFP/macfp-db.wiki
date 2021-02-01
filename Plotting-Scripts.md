@@ -52,10 +52,10 @@ The plotting package is broken up into different levels.  You may use any or all
 
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
-| _institute_  | String | (optional) \[none\] If present, this string is printed at the top-right of the plot axes |
-| _expdir_     | String | (optional) \[current directory\] Experimental data directory |
-| _cmpdir_     | String | (optional) \[current directory\] Computational results directory |
-| _pltdir_     | String | (optional) \[current directory\] Plots directory |
+| _institute_  | String | (optional) [none] If present, this string is printed at the top-right of the plot axes |
+| _expdir_     | String | (optional) [current directory] Experimental data directory |
+| _cmpdir_     | String | (optional) [current directory] Computational results directory |
+| _pltdir_     | String | (optional) [current directory] Plots directory |
 
 Example:
 ```
@@ -67,7 +67,7 @@ macfp.dataplot(config_filename='NIST_macfp_config.csv',
 
 ### Configuration File Parameters
 
-Here we give a description of each of the column headings of the configuration file.  These headings essentially set the keyword arguments (**kwargs) for [plot_to_fig()] called by [dataplot] for both the experimental data and computational results.  An example configuration file may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).
+Here we give a description of each of the column headings of the configuration file.  These headings essentially set the keyword arguments (**kwargs) for **plot_to_fig()** called by **dataplot** for both the experimental data and computational results.  An example configuration file may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).
 
 | Column heading | Description |
 | -------------- | ----------- |
