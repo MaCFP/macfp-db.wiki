@@ -71,20 +71,20 @@ Here we give a description of each of the column headings of the configuration f
 
 | Column heading | Description |
 | -------------- | ----------- |
-| Exp_Filename   | Filename of the ASCII *.csv file for the experimental data (excluding path, if **expdir** is used as a kwarg in dataplot) |
-| Exp_Header_Row | Description |
-| Exp_x_Col_Name | Description |
-| Exp_y_Col_Name | Description |
-| Exp_Data_Markevery | Description |
-| Exp_Error_Absolute | Description |
-| Exp_Error_Relative | Description |
-| Exp_Data_Label | Description |
-| Exp_Marker_Style | Description |
-| Exp_Marker_Color | Description |
-| Exp_Marker_Size | Description |
-| Exp_Line_Style | Description |
-| Exp_Line_Color | Description |
-| Exp_Line_Width | Description |
+| Exp_Filename   | Filename of the ASCII *.csv file for the experimental data (excluding path, if **expdir** is used as a kwarg in dataplot, which is recommended to better organize the config file.) |
+| Exp_Header_Row | Integer value of the row used for column headers in the config file.  This may vary (usually 1 or 2) depending on the convention used for placement of units. |
+| Exp_x_Col_Name | Column header for experimental independent data (x axis). |
+| Exp_y_Col_Name | Column header for experimental dependent data (y axis). |
+| Exp_Data_Markevery | [1] If greater than 1, skip data to make plots more legible. |
+| Exp_Error_Absolute | [0.] Absolute data uncertainty range, drawn as transparent band. |
+| Exp_Error_Relative | [0.] Relative data uncertainty range, drawn as transparent band; supersedes **Exp_Error_Absolute**. |
+| Exp_Data_Label | Label used in legend for experimental data. |
+| Exp_Marker_Style | Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). |
+| Exp_Marker_Color | Experimental data marker color. |
+| Exp_Marker_Size | Experimental data marker size. |
+| Exp_Line_Style | Experimental data line style. |
+| Exp_Line_Color | Experimental data line color. |
+| Exp_Line_Width | Experimental data line width. |
 | Cmp_Filename | Description |
 | Cmp_Header_Row | Description |
 | Cmp_x_Col_Name | Description |
