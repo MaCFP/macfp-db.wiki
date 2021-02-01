@@ -51,9 +51,9 @@ The plotting package is broken up into different levels.  You may use any or all
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
 | _institute_  | String | (optional) \[none\] If present, this string is printed at the top-right of the plot axes |
-| _expdir_     | String | (optional) \[current directory\] |
-| _cmpdir_     | String | (optional) \[current directory\] |
-| _pltdir_     | String | (optional) \[current directory\] |
+| _expdir_     | String | (optional) \[current directory\] Experimental data directory |
+| _cmpdir_     | String | (optional) \[current directory\] Computational results directory |
+| _pltdir_     | String | (optional) \[current directory\] Plots directory |
 
 Example:
 ```
