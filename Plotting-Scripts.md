@@ -78,10 +78,32 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _data_label_       | String  | (optional) \[none\]  |
 | _y_error_absolute_ | Numeric | (optional) \[0.\] Absolute error |
 | _y_error_relative_ | Numeric | (optional) \[0.\] Relative error, may be used in place of absolute error |
-| _data_label_       | String  | (optional) \[none\]  |
-| _data_label_       | String  | (optional) \[none\]  |
-| _data_label_       | String  | (optional) \[none\]  |
-| _data_label_       | String  | (optional) \[none\]  |
+| _x_label_       | String  | (optional) \[none\]  |
+| _y_label_       | String  | (optional) \[none\]  |
+| _marker_style_       | String  | (optional) \[none\]  |
+| _marker_color_       | String  | (optional) \[none\]  |
+| _marker_size_       | String  | (optional) \[none\]  |
+| _line_style_       | String  | (optional) \[none\]  |
+| _line_color_       | String  | (optional) \[none\]  |
+| _line_width_       | String  | (optional) \[none\]  |
+| _x_min_       | String  | (optional) \[none\]  |
+| _x_max_       | String  | (optional) \[none\]  |
+| _n_xticks_       | String  | (optional) \[none\]  |
+| _y_min_       | String  | (optional) \[none\]  |
+| _y_max_       | String  | (optional) \[none\]  |
+| _n_yticks_       | String  | (optional) \[none\]  |
+| _show_legend_       | String  | (optional) \[none\]  |
+| _legend_location_       | String  | (optional) \[none\]  |
+| _ticklabel_fontsize_       | String  | (optional) \[none\]  |
+| _axeslabel_fontsize_       | String  | (optional) \[none\]  |
+| _title_fontsize_       | String  | (optional) \[none\]  |
+| _subtitle_fontsize_       | String  | (optional) \[none\]  |
+| _plot_title_       | String  | (optional) \[none\]  |
+| _plot_subtitle_       | String  | (optional) \[none\]  |
+| _institute_label_       | String  | (optional) \[none\]  |
+| _figure_size_       | Tuple  | (optional) \[(8,6)\]  |
+
+
 
 
 
