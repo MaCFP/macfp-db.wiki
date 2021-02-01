@@ -97,10 +97,10 @@ Note: quotes are not needed for strings (including filenames) within the configu
 | Exp_Error_Absolute | [0.] Absolute data uncertainty range, drawn as transparent band. |
 | Exp_Error_Relative | [0.] Relative data uncertainty range, drawn as transparent band; supersedes **Exp_Error_Absolute**. |
 | Exp_Data_Label | Label used in legend for experimental data (quotes not needed for strings). |
-| Exp_Marker_Style | Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). E.g.: `o`, `^`, `.`, `+`, `*`, etc. |
-| Exp_Marker_Color | Experimental data marker color. |
+| Exp_Marker_Style | Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: `None`, `o`, `^`, `.`, `+`, `*`, etc. |
+| Exp_Marker_Color | Experimental data marker color. Examples: `red`, `blue`, `green`, `black` |
 | Exp_Marker_Size | Experimental data marker size. |
-| Exp_Line_Style | Experimental data line style. One of: `None`, `-`, `--`, `-.`, `:` |
+| Exp_Line_Style | Experimental data line style. Examples: `None`, `-`, `--`, `-.`, `:` |
 | Exp_Line_Color | Experimental data line color. |
 | Exp_Line_Width | Experimental data line width. |
 | Cmp_Filename | Description |
