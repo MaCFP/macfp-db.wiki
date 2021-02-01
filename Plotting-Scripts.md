@@ -40,6 +40,8 @@ In [3]: run NIST_plot_results.py
 In [4]:  
 ```
 
+## Plot Utilities (UNDER CONSTRUCTION)
+
 ### macfp.dataplot(config_filename,**kwargs)
 
 The plotting package is broken up into different levels.  You may use any or all, depending on your comfort level with Python and on what level of flexibility you would like in the final product.  The top level function is called **dataplot()**.  This function reads a configuration file, which we will discuss below, to make a series of plots.
@@ -62,6 +64,54 @@ macfp.dataplot(config_filename='NIST_macfp_config.csv',
                expdir='../../../Experimental_Data/',
                pltdir='./Plots/')
 ```
+
+### Configuration File Parameters
+
+Here we give a description of each of the column headings of the configuration file.  These headings essentially set the keyword arguments (**kwargs) for the plot_to_fig method called in dataplot for both the experimental data and computational results.  An example configuration file may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).
+
+| Column heading | Description |
+| -------------- | ----------- |
+| Exp_Filename   | Description |
+| Exp_Header_Row | Description |
+| Exp_x_Col_Name | Description |
+| Exp_y_Col_Name | Description |
+| Exp_Data_Markevery | Description |
+| Exp_Error_Absolute | Description |
+| Exp_Error_Relative | Description |
+| Exp_Data_Label | Description |
+| Exp_Marker_Style | Description |
+| Exp_Marker_Color | Description |
+| Exp_Marker_Size | Description |
+| Exp_Line_Style | Description |
+| Exp_Line_Color | Description |
+| Exp_Line_Width | Description |
+| Cmp_Filename | Description |
+| Cmp_Header_Row | Description |
+| Cmp_x_Col_Name | Description |
+| Cmp_y_Col_Name | Description |
+| Cmp_Data_Markevery | Description |
+| Cmp_Data_Label | Description |
+| Cmp_Marker_Style | Description |
+| Cmp_Marker_Color | Description |
+| Cmp_Marker_Size | Description |
+| Cmp_Line_Style | Description |
+| Cmp_Line_Color | Description |
+| Cmp_Line_Width | Description |
+| Plot_Title | Description |
+| Plot_Subtitle | Description |
+| Plot_x_Label | Description |
+| Plot_y_Label | Description |
+| Plot_x_Min | Description |
+| Plot_x_Max | Description |
+| Plot_x_Tick | Description |
+| Plot_x_Nticks | Description |
+| Plot_y_Min | Description |
+| Plot_y_Max | Description |
+| Plot_y_Tick | Description |
+| Plot_y_Nticks | Description |
+| Plot_Show_Legend | Description |
+| Plot_Legend_Location | Description |
+| Plot_Filename | Description |
 
 ### plot_to_fig(x_data,y_data,**kwargs)
 
