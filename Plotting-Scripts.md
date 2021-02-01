@@ -100,7 +100,7 @@ Note: quotes are not needed for strings (including filenames) within the configu
 | Exp_Marker_Style | Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). |
 | Exp_Marker_Color | Experimental data marker color. |
 | Exp_Marker_Size | Experimental data marker size. |
-| Exp_Line_Style | Experimental data line style. |
+| Exp_Line_Style | Experimental data line style. One of: `None`, `-`, `--`, `-.`, `:` |
 | Exp_Line_Color | Experimental data line color. |
 | Exp_Line_Width | Experimental data line width. |
 | Cmp_Filename | Description |
