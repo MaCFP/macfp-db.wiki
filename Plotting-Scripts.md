@@ -51,7 +51,7 @@ The top level function is called [dataplot](https://github.com/MaCFP/macfp-db/wi
 ```
 Wrapper script (make_plots.py)
    |
-   |---> loads macfp module
+   |---> loads macfp, matplotlib modules
    |---> sets directory structure
    |---> calls macfp.dataplot
                   |
