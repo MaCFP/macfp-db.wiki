@@ -63,7 +63,18 @@ macfp.dataplot(config_filename='NIST_macfp_config.csv',
                pltdir='./Plots/')
 ```
 
-### plot_to_fig(x,y,**kwargs)
+### plot_to_fig(x_data,y_data,**kwargs)
 
 This function is a lower level function that uses [Matplotlib Pyplot](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.html) to generate a simple *x,y* plot and then returns the figure handle.  You can then use [plt.show()](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.show.html) to view the figure and/or [plt.save_fig()](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.savefig.html) to save the figure (this is done automatically by dataplot()).
 
+| Parameter          | Type    | Description |
+| ------------------ | ------- | ----------- |
+| _x_data_           | numeric | (required) x data read from csv file |
+| _y_data_           | numeric | (required) y data (same size as x data) read from csv file |
+
+| Keyword Arguments  | Type  | Description |
+| ------------------ | ----- | ----------- |
+| _institute_  | String | (optional) \[none\] If present, this string is printed at the top-right of the plot axes |
+| _expdir_     | String | (optional) \[current directory\] Experimental data directory |
+| _cmpdir_     | String | (optional) \[current directory\] Computational results directory |
+| _pltdir_     | String | (optional) \[current directory\] Plots directory |
