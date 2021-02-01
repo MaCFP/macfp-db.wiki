@@ -71,7 +71,7 @@ Here we give a description of each of the column headings of the configuration f
 
 | Column heading | Description |
 | -------------- | ----------- |
-| Exp_Filename   | Description |
+| Exp_Filename   | Filename of the ASCII *.csv file for the experimental data (excluding path, if **expdir** is used as a kwarg in dataplot) |
 | Exp_Header_Row | Description |
 | Exp_x_Col_Name | Description |
 | Exp_y_Col_Name | Description |
