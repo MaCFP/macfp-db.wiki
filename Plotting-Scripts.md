@@ -48,7 +48,7 @@ The plotting package is broken up into different levels.  You may use any or all
 
 | Parameter          | Type  | Description |
 | ------------------ | ----- | ----------- |
-| _config_filename_  | String | (required) comma-delimited ASCII text file with plot parameters; each row represents a separate line plot (x,y), see [plot_to_fig()](); to include more than one line on a single plot, give the same [plot_filename]() |
+| _config_filename_  | String | (required) comma-delimited ASCII text file with plot parameters; each row represents a separate line plot (x,y), see [Configuration File Parameters](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#configuration-file-parameters); to include more than one line on a single plot, give the same **Plot_Filename** |
 
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
@@ -67,7 +67,7 @@ macfp.dataplot(config_filename='NIST_macfp_config.csv',
 
 ### Configuration File Parameters
 
-Here we give a description of each of the column headings of the configuration file.  These headings essentially set the keyword arguments (**kwargs) for **plot_to_fig()** called by **dataplot** for both the experimental data and computational results.  An example configuration file may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).
+Here we give a description of each of the column headings of the configuration file.  These headings set the keyword arguments (**kwargs) for [plot_to_fig](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#plot_to_figx_datay_datakwargs) called by [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs) for both the experimental data and computational results.  An example configuration file may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).
 
 | Column heading | Description |
 | -------------- | ----------- |
