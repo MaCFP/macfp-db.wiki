@@ -48,6 +48,18 @@ The plotting package is broken up into different levels.  You may use any or all
 
 The top level function is called [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs).  This function reads a configuration file, which we will discuss below, to make a series of plots.  An example configuration file is given [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).  Generally, a user will write their own Python script to call [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs).  A simple example wrapper script is provided [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_plot_results.py).  This script uses [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs) to read the configuration file.  Then, [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs) uses the low-level function [plot_to_fig](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#plot_to_figx_datay_datakwargs) to plot both the experimental data and computational results, as specified in the configuration file.
 
+```
+Wrapper script (make_plots.py)
+    |
+    |---> loads macfp module
+    |---> sets directory structure
+    |---> calls macfp.dataplot
+                        |
+                        |---> reads configuration file
+                        |---> calls plot_to_fig for experimental data
+                        |---> calls plot_to_fig for computational results (perhaps multiple times for a given plot)
+```
+
 ### macfp.dataplot(config_filename,**kwargs)
 
 | Parameter          | Type  | Description |
