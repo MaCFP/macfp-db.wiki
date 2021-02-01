@@ -85,6 +85,8 @@ macfp.dataplot(config_filename='NIST_macfp_config.csv',
 
 Here we give a description of each of the column headings of the configuration file.  These headings set the keyword arguments (**kwargs) for [plot_to_fig](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#plot_to_figx_datay_datakwargs) called by [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs) for both the experimental data and computational results.  An example configuration file may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).
 
+Note: quotes are not needed for strings within the configuration file.  For example, a data label will be give as `Exp`, instead of `"Exp"` or `'Exp'`.
+
 | Column heading | Description |
 | -------------- | ----------- |
 | Exp_Filename   | Filename of the ASCII *.csv file for the experimental data (excluding path, if **expdir** is used as a kwarg in dataplot, which is recommended to better organize the config file.) |
@@ -94,7 +96,7 @@ Here we give a description of each of the column headings of the configuration f
 | Exp_Data_Markevery | [1] If greater than 1, skip data to make plots more legible. |
 | Exp_Error_Absolute | [0.] Absolute data uncertainty range, drawn as transparent band. |
 | Exp_Error_Relative | [0.] Relative data uncertainty range, drawn as transparent band; supersedes **Exp_Error_Absolute**. |
-| Exp_Data_Label | Label used in legend for experimental data. |
+| Exp_Data_Label | Label used in legend for experimental data (quotes not needed for strings). |
 | Exp_Marker_Style | Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). |
 | Exp_Marker_Color | Experimental data marker color. |
 | Exp_Marker_Size | Experimental data marker size. |
