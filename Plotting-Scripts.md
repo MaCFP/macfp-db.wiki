@@ -57,7 +57,7 @@ Wrapper script (make_plots.py)
                         |
                         |---> reads configuration file
                         |---> calls plot_to_fig for experimental data
-                        |---> calls plot_to_fig for computational results (perhaps multiple times for a given plot)
+                        |---> calls plot_to_fig for computational results
 ```
 
 ### macfp.dataplot(config_filename,**kwargs)
