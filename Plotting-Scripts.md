@@ -33,7 +33,7 @@ In [1]:
 ```
 This is very similar to the interactive mode of Python or Matlab, but I find running the scripts to be more intuitive from IPython.  To run the plotting script, again, `cd` to the working directory, then type `run` and the name of the script.
 ```
-In [2]: cd <path to macfp-db>/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST
+In [2]: cd <path to macfp-db>/macfp-db/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST
 
 In [3]: run NIST_plot_results.py                                                     
 
@@ -43,6 +43,25 @@ In [4]:
 ### dataplot(config_filename,**kwargs)
 
 The plotting package is broken up into different levels.  You may use any or all, depending on your comfort level with Python and on what level of flexibility you would like in the final product.  The top level function is called **dataplot()**.  This function reads a configuration file, which we will discuss below, to make a series of plots.
+
+| Parameter          | Description |
+| ------------------ | ----------- |
+| _config_filename_  | (required) comma-delimited ASCII text file with plot parameters; each row represents a separate line plot (x,y), see [plot_to_fig()](); to include more than one line on a single plot, give the same [plot_filename]() |
+
+| Keyword Arguments  | Description |
+| ------------------ | ----------- |
+| _institute_  | (optional) \[none\] If present, this string is printed at the top-right of the plot axes |
+| _expdir_     | (optional) \[current directory\] |
+| _cmpdir_     | (optional) \[current directory\] |
+| _pltdir_     | (optional) \[current directory\] |
+
+Example:
+```
+macfp.dataplot(config_filename='NIST_macfp_config.csv',
+               institute='NIST test',
+               expdir='../../../Experimental_Data/',
+               pltdir='./Plots/')
+```
 
 ### plot_to_fig(x,y,**kwargs)
 
