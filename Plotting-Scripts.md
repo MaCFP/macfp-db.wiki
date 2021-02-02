@@ -149,27 +149,27 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _x_label_       | String  | (optional) \[none\] Label for x axis  |
 | _y_label_       | String  | (optional) \[none\] Label for y axis |
 | _marker_style_       | String  | (optional) \[none\] Examples: `o`, `*`, `+`, `>`, `<`, `^`, `v`, `.`, `s` (square), [etc.](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers)  |
-| _marker_color_       | String  | (optional) \[none\]  |
-| _marker_size_       | String  | (optional) \[none\]  |
-| _line_style_       | String  | (optional) \[none\]  |
-| _line_color_       | String  | (optional) \[none\]  |
-| _line_width_       | String  | (optional) \[none\]  |
-| _x_min_       | String  | (optional) \[none\]  |
-| _x_max_       | String  | (optional) \[none\]  |
-| _n_xticks_       | String  | (optional) \[none\]  |
-| _y_min_       | String  | (optional) \[none\]  |
-| _y_max_       | String  | (optional) \[none\]  |
-| _n_yticks_       | String  | (optional) \[none\]  |
-| _show_legend_       | String  | (optional) \[none\]  |
-| _legend_location_       | String  | (optional) \[none\]  |
-| _ticklabel_fontsize_       | String  | (optional) \[none\]  |
-| _axeslabel_fontsize_       | String  | (optional) \[none\]  |
-| _title_fontsize_       | String  | (optional) \[none\]  |
-| _subtitle_fontsize_       | String  | (optional) \[none\]  |
-| _plot_title_       | String  | (optional) \[none\]  |
-| _plot_subtitle_       | String  | (optional) \[none\]  |
-| _institute_label_       | String  | (optional) \[none\]  |
-| _figure_size_       | Tuple  | (optional) \[(8,6)\]  |
+| _marker_color_       | String  | (optional) \[none\] Examples: `black`, `red`, `blue`, `green`  |
+| _marker_size_       | String  | (optional) \[none\] Integer: `0`, `1`, etc.  |
+| _line_style_       | String  | (optional) \[none\] Examples: `-`, `--`, `-.`, `:`  |
+| _line_color_       | String  | (optional) \[none\] Examples: `black`, `red`, `blue`, `green`  |
+| _line_width_       | String  | (optional) \[none\] Integer: `0`, `1`, etc. |
+| _x_min_       | String  | (optional) \[none\] Minimum value on x axis |
+| _x_max_       | String  | (optional) \[none\] Maximum value on x axis |
+| _n_xticks_       | String  | (optional) \[none\] Number of ticks on x axis |
+| _y_min_       | String  | (optional) \[none\] Minimum value on y axis |
+| _y_max_       | String  | (optional) \[none\] Maximum value on y axis |
+| _n_yticks_       | String  | (optional) \[none\] Number of ticks on y axis |
+| _show_legend_       | String  | (optional) \[none\] boolean: True or [False] |
+| _legend_location_       | String  | (optional) \[none\] Examples: `best`, `upper right`, `upper left` |
+| _ticklabel_fontsize_       | Numeric  | (optional) \[none\] [`16`], `24`, etc. |
+| _axeslabel_fontsize_       | String  | (optional) \[none\] [`18`], `24`, etc. |
+| _title_fontsize_       | String  | (optional) \[none\] [`18`], `24`, etc. |
+| _subtitle_fontsize_       | String  | (optional) \[none\] [`16`], `24`, etc. |
+| _plot_title_       | String  | (optional) \[none\] Plot title upper left |
+| _plot_subtitle_       | String  | (optional) \[none\] Plot subtitle below title |
+| _institute_label_       | String  | (optional) \[none\] Stamp upper left above axes |
+| _figure_size_       | Tuple  | (optional) \[(8,6)\] (Width, Height) in inches |
 
 
 
