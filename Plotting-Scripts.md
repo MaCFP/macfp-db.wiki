@@ -142,34 +142,34 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
-| _data_markevery_   | Integer | (optional) \[none\] Skip this number of points when plotting.  |
-| _data_label_       | String  | (optional) \[none\] Label for data in legend. |
-| _y_error_absolute_ | Numeric | (optional) \[0.\] Absolute error |
-| _y_error_relative_ | Numeric | (optional) \[0.\] Relative error, may be used in place of absolute error |
-| _x_label_       | String  | (optional) \[none\] Label for x axis  |
-| _y_label_       | String  | (optional) \[none\] Label for y axis |
-| _marker_style_       | String  | (optional) \[none\] Examples: `o`, `*`, `+`, `>`, `<`, `^`, `v`, `.`, `s` (square), [etc.](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers)  |
-| _marker_color_       | String  | (optional) \[none\] Examples: `black`, `red`, `blue`, `green`  |
-| _marker_size_       | String  | (optional) \[none\] Integer: `0`, `1`, etc.  |
-| _line_style_       | String  | (optional) \[none\] Examples: `-`, `--`, `-.`, `:`  |
-| _line_color_       | String  | (optional) \[none\] Examples: `black`, `red`, `blue`, `green`  |
-| _line_width_       | String  | (optional) \[none\] Integer: `0`, `1`, etc. |
-| _x_min_       | String  | (optional) \[none\] Minimum value on x axis |
-| _x_max_       | String  | (optional) \[none\] Maximum value on x axis |
-| _n_xticks_       | String  | (optional) \[none\] Number of ticks on x axis |
-| _y_min_       | String  | (optional) \[none\] Minimum value on y axis |
-| _y_max_       | String  | (optional) \[none\] Maximum value on y axis |
-| _n_yticks_       | String  | (optional) \[none\] Number of ticks on y axis |
-| _show_legend_       | String  | (optional) \[none\] boolean: True or [False] |
-| _legend_location_       | String  | (optional) \[none\] Examples: `best`, `upper right`, `upper left` |
-| _ticklabel_fontsize_       | Numeric  | (optional) \[none\] [`16`], `24`, etc. |
-| _axeslabel_fontsize_       | String  | (optional) \[none\] [`18`], `24`, etc. |
-| _title_fontsize_       | String  | (optional) \[none\] [`18`], `24`, etc. |
-| _subtitle_fontsize_       | String  | (optional) \[none\] [`16`], `24`, etc. |
-| _plot_title_       | String  | (optional) \[none\] Plot title upper left |
-| _plot_subtitle_       | String  | (optional) \[none\] Plot subtitle below title |
-| _institute_label_       | String  | (optional) \[none\] Stamp upper left above axes |
-| _figure_size_       | Tuple  | (optional) \[(8,6)\] (Width, Height) in inches |
+| _data_markevery_   | Integer | (optional) [`1`] Skip this number of points when plotting.  |
+| _data_label_       | String  | (optional) [None] Label for data in legend. |
+| _y_error_absolute_ | Numeric | (optional) [`0.`] Absolute error |
+| _y_error_relative_ | Numeric | (optional) [`0.`] Relative error, may be used in place of absolute error |
+| _x_label_       | String  | (optional) [None] Label for x axis  |
+| _y_label_       | String  | (optional) [None] Label for y axis |
+| _marker_style_       | String  | (optional) [None] Examples: `o`, `*`, `+`, `>`, `<`, `^`, `v`, `.`, `s` (square), [etc.](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers)  |
+| _marker_color_       | String  | (optional) [None] Examples: `black`, `red`, `blue`, `green`  |
+| _marker_size_       | Integer  | (optional) [`1`] `0`, `1`, etc.  |
+| _line_style_       | String  | (optional) [None] Examples: `-`, `--`, `-.`, `:`  |
+| _line_color_       | String  | (optional) [None] Examples: `black`, `red`, `blue`, `green`  |
+| _line_width_       | Integer | (optional) [`1`] `0`, `1`, etc. |
+| _x_min_       | Numeric  | (optional) [None] Minimum value on x axis |
+| _x_max_       | Numeric  | (optional) [None] Maximum value on x axis |
+| _n_xticks_       | Integer  | (optional) [None] Number of ticks on x axis |
+| _y_min_       | Numeric  | (optional) [None] Minimum value on y axis |
+| _y_max_       | Numeric  | (optional) [None] Maximum value on y axis |
+| _n_yticks_       | Integer  | (optional) [None] Number of ticks on y axis |
+| _show_legend_       | String  | (optional) [None] boolean: True or [False] |
+| _legend_location_       | String  | (optional) [None] Examples: `best`, `upper right`, `upper left` |
+| _ticklabel_fontsize_       | Integer  | (optional) [`16`], `24`, etc. |
+| _axeslabel_fontsize_       | Integer  | (optional) [`18`], `24`, etc. |
+| _title_fontsize_       | Integer  | (optional) [`18`], `24`, etc. |
+| _subtitle_fontsize_       | Integer  | (optional) [`16`], `24`, etc. |
+| _plot_title_       | String  | (optional) [None] Plot title upper left |
+| _plot_subtitle_       | String  | (optional) [None] Plot subtitle below title |
+| _institute_label_       | String  | (optional) [None] Stamp upper left above axes |
+| _figure_size_       | Numeric Tuple  | (optional) \[(8.,6.)\] (Width, Height) in inches |
 
 
 
