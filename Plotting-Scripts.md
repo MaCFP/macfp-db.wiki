@@ -93,9 +93,9 @@ Note: quotes are not needed for strings (including filenames) within the configu
 | Exp_Header_Row | Integer value of the row used for column headers in the experimental data file.  This may vary (usually 1 or 2) depending on the convention used for placement of units. |
 | Exp_x_Col_Name | Column header for experimental independent data (x axis). |
 | Exp_y_Col_Name | Column header for experimental dependent data (y axis). |
-| Exp_Data_Markevery | [1] If greater than 1, skip data to make plots more legible. |
-| Exp_Error_Absolute | [0.] Absolute data uncertainty range, drawn as transparent band. |
-| Exp_Error_Relative | [0.] Relative data uncertainty range, drawn as transparent band; supersedes **Exp_Error_Absolute**. |
+| Exp_Data_Markevery | [`1`] If greater than 1, skip data to make plots more legible. |
+| Exp_Error_Absolute | [`0.`] Absolute data uncertainty range, drawn as transparent band. |
+| Exp_Error_Relative | [`0.`] Relative data uncertainty range, drawn as transparent band; supersedes **Exp_Error_Absolute**. |
 | Exp_Data_Label | Label used in legend for experimental data (quotes not needed for strings). |
 | Exp_Marker_Style | Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: `None`, `o`, `^`, `.`, `+`, `*`, etc. |
 | Exp_Marker_Color | Experimental data marker color. Examples: `black`, `red`, `blue`, `green` |
@@ -107,7 +107,7 @@ Note: quotes are not needed for strings (including filenames) within the configu
 | Cmp_Header_Row | Integer value of the row used for column headers in the computational results file.  This may vary (usually 1 or 2) depending on the convention used for placement of units. |
 | Cmp_x_Col_Name | Column header for computational independent data (x axis). |
 | Cmp_y_Col_Name | Column header for computational dependent data (y axis). |
-| Cmp_Data_Markevery | [1] If greater than 1, skip data to make plots more legible. |
+| Cmp_Data_Markevery | [`1`] If greater than 1, skip data to make plots more legible. |
 | Cmp_Data_Label | Label used in legend for computational data (quotes not needed for strings). |
 | Cmp_Marker_Style | Computational data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: `None`, `o`, `^`, `.`, `+`, `*`, etc. |
 | Cmp_Marker_Color | Computational data marker color. Examples: `black`, `red`, `blue`, `green` |
@@ -127,7 +127,7 @@ Note: quotes are not needed for strings (including filenames) within the configu
 | Plot_y_Max | Maximum value on y axis |
 | Plot_y_Tick | Tick mark spacing on y axis |
 | Plot_y_Nticks | Number of ticks on y axis (instead of tick spacing) |
-| Plot_Show_Legend | boolean: [True] or False |
+| Plot_Show_Legend | boolean: [`True`] or `False` |
 | Plot_Legend_Location | See [matplotlib.pyplot.legend](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.legend.html).  Examples: `best`, `upper right`, `upper left`, `lower right`, `lower left`, `right`, `center left`, `center right`, `lower center`, `upper center`, `center` |
 | Plot_Filename | Plot filename (excluding path, if **pltdir** is used as a kwarg in dataplot, which is recommended to better organize the config file); equivalent to _fname_ in [matplotlib.pyplot.savefig](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.savefig.html); include filename extension. Examples: `myplot.pdf`, `myplot.png` |
 
