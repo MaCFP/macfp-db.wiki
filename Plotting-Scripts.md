@@ -142,13 +142,13 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
-| _data_markevery_   | Integer | (optional) \[none\]  |
-| _data_label_       | String  | (optional) \[none\]  |
+| _data_markevery_   | Integer | (optional) \[none\] Skip this number of points when plotting.  |
+| _data_label_       | String  | (optional) \[none\] Label for data in legend. |
 | _y_error_absolute_ | Numeric | (optional) \[0.\] Absolute error |
 | _y_error_relative_ | Numeric | (optional) \[0.\] Relative error, may be used in place of absolute error |
-| _x_label_       | String  | (optional) \[none\]  |
-| _y_label_       | String  | (optional) \[none\]  |
-| _marker_style_       | String  | (optional) \[none\]  |
+| _x_label_       | String  | (optional) \[none\] Label for x axis  |
+| _y_label_       | String  | (optional) \[none\] Label for y axis |
+| _marker_style_       | String  | (optional) \[none\] Examples: `o`, `*`, `+`, `>`, `<`, `^`, `v`, `.`, `s` (square), [etc.](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers)  |
 | _marker_color_       | String  | (optional) \[none\]  |
 | _marker_size_       | String  | (optional) \[none\]  |
 | _line_style_       | String  | (optional) \[none\]  |
