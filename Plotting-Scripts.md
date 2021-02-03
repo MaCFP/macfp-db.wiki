@@ -152,7 +152,8 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _x_label_       | String  | (optional) [None] Label for x axis  |
 | _y_label_       | String  | (optional) [None] Label for y axis |
 | _marker_style_       | String  | (optional) [None] Examples: `o`, `*`, `+`, `>`, `<`, `^`, `v`, `.`, `s` (square), [etc.](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers)  |
-| _marker_color_       | String  | (optional) [None] Examples: `black`, `red`, `blue`, `green`  |
+| _marker_edge_color_       | String  | (optional) [None] Examples: `black`, `red`, `blue`, `green`  |
+| _marker_fill_color_       | String  | (optional) [None] Examples: `black`, `red`, `blue`, `green`  |
 | _marker_size_       | Integer  | (optional) [`1`] `0`, `1`, etc.  |
 | _line_style_       | String  | (optional) [None] Examples: `-`, `--`, `-.`, `:`  |
 | _line_color_       | String  | (optional) [None] Examples: `black`, `red`, `blue`, `green`  |
