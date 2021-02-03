@@ -69,6 +69,7 @@ wrapper script (for example, plot_results.py)
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
 | _institute_  | String | (optional) [none] If present, this string is printed at the top-right of the plot axes |
+| _configdir_  | String | (optional) [current directory] Configuration file directory |
 | _expdir_     | String | (optional) [current directory] Experimental data directory |
 | _cmpdir_     | String | (optional) [current directory] Computational results directory |
 | _pltdir_     | String | (optional) [current directory] Plots directory |
