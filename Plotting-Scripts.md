@@ -120,8 +120,8 @@ Note: quotes are not needed for strings (including filenames) within the configu
 | Cmp_Line_Style | (optional) [`-`] Computational data line style. Examples: `None`, `-`, `--`, `-.`, `:` |
 | Cmp_Line_Color | (optional) [`black`] Computational data line color. Examples: `black`, `red`, `blue`, `green` |
 | Cmp_Line_Width | (optional) [`1`] Computational data line width; also controls marker edge thickness. Examples: `0`, `1`, ..., `10` |
-| Plot_Title | (optional) [``] Title of the plot, upper-left corner |
-| Plot_Subtitle | (optional) [``] Subtitle of the plot, below title |
+| Plot_Title | (optional) [` `] Title of the plot, upper-left corner |
+| Plot_Subtitle | (optional) [` `] Subtitle of the plot, below title |
 | Plot_x_Label | (optional) [`x`] x axis label |
 | Plot_y_Label | (optional) [`y`] y axis label |
 | Plot_x_Min | (required for now) Minimum value on x axis |
