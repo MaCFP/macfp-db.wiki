@@ -58,6 +58,7 @@ wrapper script (for example, plot_results.py)
                   |---> reads configuration file
                   |---> calls plot_to_fig for experimental data
                   |---> calls plot_to_fig for computational results
+                  |---> prints figure
 ```
 
 ### macfp.dataplot(config_filename,**kwargs)
