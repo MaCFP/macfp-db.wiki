@@ -73,6 +73,7 @@ wrapper script (for example, plot_results.py)
 | _expdir_     | String | (optional) [current directory] Experimental data directory |
 | _cmpdir_     | String | (optional) [current directory] Computational results directory |
 | _pltdir_     | String | (optional) [current directory] Plots directory |
+| _close_figs_ | Boolean | (optional) [False] Set to `True` will close `all` open figures after each plot is made.  This can be used to suppress the warning that Python gives for having more than 20 figures open at one time. |
 
 Example:
 ```
