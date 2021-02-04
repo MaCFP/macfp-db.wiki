@@ -68,12 +68,12 @@ wrapper script (for example, plot_results.py)
 
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
-| _institute_  | String | (optional) [none] If present, this string is printed at the top-left of the plot axes |
+| _institute_  | String | (optional) [`None`] If present, this string is printed at the top-left of the plot axes |
 | _configdir_  | String | (optional) [current directory] Configuration file directory |
 | _expdir_     | String | (optional) [current directory] Experimental data directory |
 | _cmpdir_     | String | (optional) [current directory] Computational results directory |
 | _pltdir_     | String | (optional) [current directory] Plots directory |
-| _close_figs_ | Boolean | (optional) [False] Set to `True` will close `all` open figures after each plot is made.  This can be used to suppress the warning that Python gives for having more than 20 figures open at one time. |
+| _close_figs_ | Boolean | (optional) [`False`] Set to `True` will close `all` open figures after each plot is made.  This can be used to suppress the warning that Python gives for having more than 20 figures open at one time. |
 
 Example:
 ```
