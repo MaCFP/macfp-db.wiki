@@ -64,7 +64,7 @@ wrapper script (for example, plot_results.py)
 
 | Parameter          | Type  | Description |
 | ------------------ | ----- | ----------- |
-| _config_filename_  | String | (required) comma-delimited ASCII text file with plot parameters; each row represents a separate line plot (x,y), see [Configuration File Parameters](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#configuration-file-parameters); to include more than one line on a single plot, give the same **Plot_Filename** |
+| _config_filename_  | String | (required) comma-delimited ASCII text file with plot parameters; each row represents a separate line plot (x,y), see [Configuration File Parameters](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#configuration-file-parameters); to include more than one line on a single plot, on consecutive rows give the same **Plot_Filename**. |
 
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
