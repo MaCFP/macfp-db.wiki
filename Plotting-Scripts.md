@@ -40,7 +40,7 @@ In [3]: run NIST_plot_results.py
 In [4]:  
 ```
 
-## Plot Utilities (UNDER CONSTRUCTION)
+## Plot Utilities
 
 _Note: You need not use the Python plotting utilities to submit computational results to MaCFP.  It is sufficient to submit the results in a **comma-delimited (*.csv) ACII text file** together with a [**configuration file**](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#configuration-file-parameters) (discussed below) listing the plots to be made (email them to [Randy McDermott](mailto:randy.mcdermott@gmail.com)).  The main purpose behind using the plotting scripts is to test to make sure the results and configuration files are free from errors._
 
