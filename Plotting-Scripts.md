@@ -73,7 +73,7 @@ wrapper script (for example, plot_results.py)
 | _configdir_  | String | (optional) [current directory] Configuration file directory |
 | _expdir_     | String | (optional) [current directory] Experimental data directory |
 | _cmpdir_     | String | (optional) [current directory] Computational results directory |
-| _pltdir_     | String | (optional) [current directory] Plots directory |
+| _pltdir_     | String | (optional) [current directory] Plots directory, created if does not exist |
 | _close_figs_ | Boolean | (optional) [`False`] Set to `True` will close `all` open figures after each plot is made.  This can be used to suppress the warning that Python gives for having more than 20 figures open at one time. |
 
 Example:
@@ -140,7 +140,7 @@ Note: quotes are not needed for strings (including filenames) within the configu
 
 ### plot_to_fig(x_data,y_data,**kwargs)
 
-This function is a lower level function that uses [Matplotlib Pyplot](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.html) to generate a simple *x,y* plot and then returns the figure handle.  You can then use [plt.show()](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.show.html) to view the figure and/or [plt.save_fig()](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.savefig.html) to save the figure (this is done automatically by dataplot()).
+This function is a lower level function that uses [Matplotlib Pyplot](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.html) to generate a simple *x,y* plot and then returns the figure handle.  You can then use [plt.show()](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.show.html) to view the figure and/or [plt.save_fig()](https://matplotlib.org/api/_as_gen/matplotlib.pyplot.savefig.html) to save the figure (this is done automatically by [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs)).
 
 | Parameter          | Type    | Description |
 | ------------------ | ------- | ----------- |
