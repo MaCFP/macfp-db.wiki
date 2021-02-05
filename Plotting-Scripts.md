@@ -75,6 +75,7 @@ wrapper script (for example, plot_results.py)
 | _cmpdir_     | String | (optional) [current directory] Computational results directory |
 | _pltdir_     | String | (optional) [current directory] Plots directory, created if does not exist |
 | _close_figs_ | Boolean | (optional) [`False`] Set to `True` will close `all` open figures after each plot is made.  This can be used to suppress the warning that Python gives for having more than 20 figures open at one time. |
+| _verbose_    | Boolean | (optional) [`False`] Set to `True` to print current **Plot_Filename** while processing. |
 
 Example:
 ```
