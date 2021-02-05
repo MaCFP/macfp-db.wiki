@@ -92,6 +92,8 @@ Note: some column headers are required, while others will take on default values
 
 Note: quotes are not needed for strings (including filenames) within the configuration file.  For example, a data label will be give as `Exp`, instead of `"Exp"` or `'Exp'`.  Again, please reference the example [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv) if there is any confusion.
 
+Note: you may **comment** out a line of the configuration file using a hashtag `#`.
+
 | Column heading | Description |
 | -------------- | ----------- |
 | Exp_Filename   | (required) Filename of the ASCII *.csv file for the experimental data (excluding path, if **expdir** is used as a kwarg in dataplot, which is recommended to better organize the config file.) |
