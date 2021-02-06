@@ -96,7 +96,7 @@ macfp.dataplot(config_filename='NIST_macfp_config.csv',
 
 Here we give a description of each of the column headings of the configuration file.  These headings set the keyword arguments (**kwargs) for [plot_to_fig](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#plot_to_figx_datay_datakwargs) called by [dataplot](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#macfpdataplotconfig_filenamekwargs) for both the experimental data and computational results.  An example configuration file may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).
 
-Note: some column headers are required, while others will take on default values if left out of the configuration file.  Err on the side of being explicit if you want to control the parameters of the plots.
+Note: some column headers are **required**, while others will take on default values if left out of the configuration file.  Err on the side of being explicit if you want to control the parameters of the plots.
 
 Note: quotes are not needed for strings (including filenames) within the configuration file.  For example, a data label will be give as `Exp`, instead of `"Exp"` or `'Exp'`.  Again, please reference the example [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv) if there is any confusion.
 
@@ -104,10 +104,10 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 
 | Column heading | Description |
 | -------------- | ----------- |
-| Exp_Filename   | (required) Filename of the ASCII *.csv file for the experimental data (excluding path, if **expdir** is used as a kwarg in dataplot, which is recommended to better organize the config file.) |
+| Exp_Filename   | (**required**) Filename of the ASCII *.csv file for the experimental data (excluding path, if **expdir** is used as a kwarg in dataplot, which is recommended to better organize the config file.) |
 | Exp_Header_Row | (optional) [`1`] Integer value of the row used for column headers in the experimental data file.  This may vary (usually 1 or 2) depending on the convention used for placement of units. |
-| Exp_x_Col_Name | (required) Column header for experimental independent data (x axis). |
-| Exp_y_Col_Name | (required) Column header for experimental dependent data (y axis). |
+| Exp_x_Col_Name | (**required**) Column header for experimental independent data (x axis). |
+| Exp_y_Col_Name | (**required**) Column header for experimental dependent data (y axis). |
 | Exp_Data_Markevery | (optional) [`1`] If greater than 1, skip data to make plots more legible. |
 | Exp_Error_Absolute | (optional) [`0.`] Absolute data uncertainty range, drawn as transparent band. |
 | Exp_Error_Relative | (optional) [`0.`] Relative data uncertainty range, drawn as transparent band; supersedes **Exp_Error_Absolute**. |
@@ -121,8 +121,8 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Exp_Line_Width | (optional) [`1`] Experimental data line width; also controls marker edge thickness. Examples: `0`, `1`, ..., `10`|
 | Cmp_Filename | (required) Filename of the ASCII *.csv file for the computational results |
 | Cmp_Header_Row | (optional) [`1`] Integer value of the row used for column headers in the computational results file.  This may vary (usually 1 or 2) depending on the convention used for placement of units. |
-| Cmp_x_Col_Name | (required) Column header for computational independent data (x axis). |
-| Cmp_y_Col_Name | (required) Column header for computational dependent data (y axis). |
+| Cmp_x_Col_Name | (**required**) Column header for computational independent data (x axis). |
+| Cmp_y_Col_Name | (**required**) Column header for computational dependent data (y axis). |
 | Cmp_Data_Markevery | (optional) [`1`] If greater than 1, skip data to make plots more legible. |
 | Cmp_Data_Label | (optional) [`Cmp`] Label used in legend for computational data (quotes not needed for strings). |
 | Cmp_Marker_Style | (optional) [`None`] Computational data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: [leave blank], `None`, `o`, `^`, `.`, `+`, `*`, etc. |
