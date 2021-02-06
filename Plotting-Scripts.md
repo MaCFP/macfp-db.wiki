@@ -119,7 +119,7 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Exp_Line_Style | (optional) [`None`] Experimental data line style. Examples: [leave blank], `None`, `-`, `--`, `-.`, `:` |
 | Exp_Line_Color | (optional) [`None`] Experimental data line color. Examples: `black`, `red`, `blue`, `green` |
 | Exp_Line_Width | (optional) [`1`] Experimental data line width; also controls marker edge thickness. Examples: `0`, `1`, ..., `10`|
-| Cmp_Filename | (required) Filename of the ASCII *.csv file for the computational results |
+| Cmp_Filename   | (**required**) Filename of the ASCII *.csv file for the computational results |
 | Cmp_Header_Row | (optional) [`1`] Integer value of the row used for column headers in the computational results file.  This may vary (usually 1 or 2) depending on the convention used for placement of units. |
 | Cmp_x_Col_Name | (**required**) Column header for computational independent data (x axis). |
 | Cmp_y_Col_Name | (**required**) Column header for computational dependent data (y axis). |
