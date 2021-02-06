@@ -61,6 +61,12 @@ wrapper script (for example, plot_results.py)
                   |---> prints figure to a file
 ```
 
+### Limitations
+
+* The [macfp.plot_to_fig](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#plot_to_fig(x_data,y_data,**kwargs)) utility, at present, only works for linear plots (log plots will be added shortly).
+
+* The general philosophy in setting up the scripts is that you will be comparing computational results against experimental data.  Thus, each line of a the configuration file is set to plot Exp vs. Cmp.  If you wish to include more than one set of experimental data on a given plot, this is possible, but you need to treat the extra sets of data like computational results. There is an example of this in the NIST_Pool_Fires case for plot _Methanol_30_cm_HF_radial2.pdf_.
+
 ### macfp.dataplot(config_filename,**kwargs)
 
 | Parameter          | Type  | Description |
