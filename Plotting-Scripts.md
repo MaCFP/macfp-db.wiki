@@ -65,7 +65,7 @@ wrapper script (for example, plot_results.py)
 
 * The [macfp.plot_to_fig](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts#plot_to_figx_datay_datakwargs) utility, at present, only works for linear plots (log plots will be added shortly).
 
-* The general philosophy in setting up the scripts is that you will be comparing computational results against experimental data.  Thus, each line of a the configuration file is set to plot Exp vs. Cmp.  If you wish to include more than one set of experimental data on a given plot, this is possible, but you need to treat the extra sets of data like computational results. That is, pick one data set to be Exp for all the lines of the configuration file (for that particular plot), then extra datasets can be added and customized as Cmp results.  There is an example of this in the NIST_Pool_Fires case for plot _Methanol_30_cm_HF_radial2.pdf_, which plots both the Klassen 1994 and Kim 2019 data on a single plot.
+* The general philosophy in setting up the scripts is that you will be comparing computational results against experimental data.  Thus, each line of a the configuration file is set to plot Exp vs. Cmp.  If you wish to include more than one set of experimental data on a given plot, this is possible, but you need to treat the extra sets of data like computational results. That is, pick one data set to be Exp for all the lines of the configuration file (for that particular plot), then extra datasets can be added and customized as Cmp results.  There is an example of this in NIST_Pool_Fires for _Methanol_30_cm_HF_radial2.pdf_, which plots both the Klassen 1994 and Kim 2019 data on a single plot.
 
 ### macfp.dataplot(config_filename,**kwargs)
 
