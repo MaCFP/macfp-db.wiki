@@ -112,11 +112,11 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Exp_Error_Absolute | (optional) [`0.`] Absolute data uncertainty range, drawn as transparent band. |
 | Exp_Error_Relative | (optional) [`0.`] Relative data uncertainty range, drawn as transparent band; supersedes **Exp_Error_Absolute**. |
 | Exp_Data_Label | (optional) [`Exp`] Label used in legend for experimental data (quotes not needed for strings). |
-| Exp_Marker_Style | (optional) [`o`] Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: `None`, `o`, `^`, `.`, `+`, `*`, etc. |
+| Exp_Marker_Style | (optional) [`o`] Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: [leave blank], `None`, `o`, `^`, `.`, `+`, `*`, etc. |
 | Exp_Marker_Edge_Color | (optional) [`black`] Experimental data marker edge color; thickness of edge controlled by Exp_Line_Width below. Examples: `black`, `red`, `blue`, `green` |
 | Exp_Marker_Fill_Color | (optional) [`black`] Experimental data marker fill color. Examples: `black`, `red`, `blue`, `green` |
 | Exp_Marker_Size | (optional) [`6`] Experimental data marker size. Examples: `0`, `1`, ..., `10` |
-| Exp_Line_Style | (optional) [`None`] Experimental data line style. Examples: `None`, `-`, `--`, `-.`, `:` |
+| Exp_Line_Style | (optional) [`None`] Experimental data line style. Examples: [leave blank], `None`, `-`, `--`, `-.`, `:` |
 | Exp_Line_Color | (optional) [`None`] Experimental data line color. Examples: `black`, `red`, `blue`, `green` |
 | Exp_Line_Width | (optional) [`1`] Experimental data line width; also controls marker edge thickness. Examples: `0`, `1`, ..., `10`|
 | Cmp_Filename | (required) Filename of the ASCII *.csv file for the computational results |
@@ -125,11 +125,11 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Cmp_y_Col_Name | (required) Column header for computational dependent data (y axis). |
 | Cmp_Data_Markevery | (optional) [`1`] If greater than 1, skip data to make plots more legible. |
 | Cmp_Data_Label | (optional) [`Cmp`] Label used in legend for computational data (quotes not needed for strings). |
-| Cmp_Marker_Style | (optional) [`None`] Computational data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: `None`, `o`, `^`, `.`, `+`, `*`, etc. |
+| Cmp_Marker_Style | (optional) [`None`] Computational data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: [leave blank], `None`, `o`, `^`, `.`, `+`, `*`, etc. |
 | Cmp_Marker_Edge_Color | (optional) [`None`] Computational data marker edge color; thickness of edge controlled by Cmp_Line_Width below. Examples: `black`, `red`, `blue`, `green` |
 | Cmp_Marker_Fill_Color | (optional) [`None`] Computational data fill marker color. Examples: `black`, `red`, `blue`, `green` |
 | Cmp_Marker_Size | (optional) [`0`] Computational data marker size. Examples: `0`, `1`, ..., `10` |
-| Cmp_Line_Style | (optional) [`-`] Computational data line style. Examples: `None`, `-`, `--`, `-.`, `:` |
+| Cmp_Line_Style | (optional) [`-`] Computational data line style. Examples: [leave blank], `None`, `-`, `--`, `-.`, `:` |
 | Cmp_Line_Color | (optional) [`black`] Computational data line color. Examples: `black`, `red`, `blue`, `green` |
 | Cmp_Line_Width | (optional) [`1`] Computational data line width; also controls marker edge thickness. Examples: `0`, `1`, ..., `10` |
 | Plot_Title | (optional) [` `] Title of the plot, upper-left corner |
