@@ -108,6 +108,7 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | -------------- | ----------- |
 | Exp_Filename   | (**required**) Filename of the ASCII *.csv file for the experimental data (excluding path, if **expdir** is used as a kwarg in dataplot, which is recommended to better organize the config file.) |
 | Exp_Header_Row | (optional) [`1`] Integer value of the row used for column headers in the experimental data file.  This may vary (usually 1 or 2) depending on the convention used for placement of units. |
+| Exp_Data_Row | (optional) [`Exp_Header_Row+1`] Integer value of the row used for start of experimental data values. |
 | Exp_x_Col_Name | (**required**) Column header for experimental independent data (x axis). |
 | Exp_y_Col_Name | (**required**) Column header for experimental dependent data (y axis). |
 | Exp_Data_Markevery | (optional) [`1`] If greater than 1, skip data to make plots more legible. |
@@ -123,6 +124,7 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Exp_Line_Width | (optional) [`1`] Experimental data line width; also controls marker edge thickness. Examples: `0`, `1`, ..., `10`|
 | Cmp_Filename   | (**required**) Filename of the ASCII *.csv file for the computational results |
 | Cmp_Header_Row | (optional) [`1`] Integer value of the row used for column headers in the computational results file.  This may vary (usually 1 or 2) depending on the convention used for placement of units. |
+| Cmp_Data_Row | (optional) [`Cmp_Header_Row+1`] Integer value of the row used for start of computational results values. |
 | Cmp_x_Col_Name | (**required**) Column header for computational independent data (x axis). |
 | Cmp_y_Col_Name | (**required**) Column header for computational dependent data (y axis). |
 | Cmp_Data_Markevery | (optional) [`1`] If greater than 1, skip data to make plots more legible. |
