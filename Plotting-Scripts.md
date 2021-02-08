@@ -69,6 +69,8 @@ wrapper script (for example, plot_results.py)
 
 * Note that the directories _expdir_, _cmpdir_, _pltdir_ may be omitted and the paths included in the filenames _Exp_Filename_ and _Cmp_Filename_. This will be necessary, for example, when we want to make comparisons between various results or experimental data series.
 
+* Please _do not_ use commas, `,`,  or quotation marks, `"` or `'`,  in your header labels or the values in the configuration file.  Given that we are reading a "comma delimited" spreadsheet file, this simplifies parsing of the file.
+
 ### macfp.dataplot(config_filename,**kwargs)
 
 | Parameter          | Type  | Description |
