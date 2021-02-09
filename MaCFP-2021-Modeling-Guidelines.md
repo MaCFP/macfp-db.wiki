@@ -34,6 +34,8 @@ An important new feature in MaCFP-2 is the following series of requirements in t
 
 * We ask that modeling groups explain their modeling choices for the treatment of the turbulent flow, combustion and radiation transport; we encourage modeling groups to define a baseline model and apply that model to all simulated cases considered by the group; we ask that variations in modeling choices be justified.
 
+* We encourage modelers to submit an image or their configuration with a README.md in their computational results directory.  In this way, those browsing the repository will have a visual reference when they land in the computational results directory.
+
 We believe that these requirements will improve the quality and depth of the comparisons between results obtained by different modeling groups.
 
 Furthermore, we encourage modeling groups to consider performing fine-grained simulations under the high-resolution conditions that are often the preferred choice made by CFD researchers, and also to consider performing coarse-grained simulations under the moderate-to- marginal resolution conditions (sometimes called VLES) that are more representative of the choices made by CFD practitioners.
