@@ -130,6 +130,8 @@ Plots of interest include (for coflow oxygen 20.9%, 16.8%, and 15.2%):
 
 * Representative plots showing the instantaneous flame shape (e.g., identified as the 200 kW/m3 iso-contour of the volumetric heat release rate, or using some other method to be specified);
 
+* A plot showing the time variations of the heat release rate;
+
 * A plot showing the combustion efficiency with the coflow oxygen mole fraction;
 
 * A plot showing the variations of the predicted global radiant fraction with the coflow oxygen mole fraction;
