@@ -153,7 +153,7 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Plot_Flip_Axis | (optional) boolean: `True` or [`False`]; set to `True` to transpose x and y axes data and labels |
 | Plot_Show_Legend | (optional) boolean: [`True`] or `False` |
 | Plot_Legend_Location | (optional) [`best`] See [matplotlib.pyplot.legend](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.legend.html).  Examples: `best`, `upper right`, `upper left`, `lower right`, `lower left`, `right`, `center left`, `center right`, `lower center`, `upper center`, `center` |
-| Plot_Filename | Plot filename (excluding path, if **pltdir** is used as a kwarg in dataplot, which is recommended to better organize the config file); equivalent to _fname_ in [matplotlib.pyplot.savefig](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.savefig.html); include filename extension. Examples: `myplot.pdf`, `myplot.png` |
+| Plot_Filename | (**required**) Plot filename (excluding path, if **pltdir** is used as a kwarg in dataplot, which is recommended to better organize the config file); equivalent to _fname_ in [matplotlib.pyplot.savefig](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.savefig.html); include filename extension. Examples: `myplot.pdf`, `myplot.png` |
 
 ### plot_to_fig(x_data,y_data,**kwargs)
 
