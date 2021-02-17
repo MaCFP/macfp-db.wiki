@@ -40,9 +40,7 @@ We believe that these requirements will improve the quality and depth of the com
 
 Furthermore, we encourage modeling groups to consider performing fine-grained simulations under the high-resolution conditions that are often the preferred choice made by CFD researchers, and also to consider performing coarse-grained simulations under the moderate-to- marginal resolution conditions (sometimes called VLES) that are more representative of the choices made by CFD practitioners.
 
->
-> Please gather the information above into a slide presentation in pdf format of approximately 10 pages.
->
+> Please gather the information above into a slide presentation in pdf format of approximately 10 slides to be submitted with your results files.
 
 ### Additional Guidelines for Case 1
 
