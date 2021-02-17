@@ -40,6 +40,10 @@ We believe that these requirements will improve the quality and depth of the com
 
 Furthermore, we encourage modeling groups to consider performing fine-grained simulations under the high-resolution conditions that are often the preferred choice made by CFD researchers, and also to consider performing coarse-grained simulations under the moderate-to- marginal resolution conditions (sometimes called VLES) that are more representative of the choices made by CFD practitioners.
 
+>
+> Please gather the information above into a slide presentation in pdf format of approximately 10 pages.
+>
+
 ### Additional Guidelines for Case 1
 
 Groups interested in simulating Case 1 are invited to consult the [presentation made at the first MaCFP workshop](https://iafss.org/wp-content/uploads/MaCFP-Case1.pdf) as well as the [presentation published in the Proceedings](https://doi.org/10.1016/j.firesaf.2018.08.009).
