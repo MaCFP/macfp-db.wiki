@@ -6,19 +6,19 @@ If you plan to submit a pull request, please make sure you start from an up-to-d
 
 ### Model Summary and Setup
 
-Please also submit one slide with a summary of your formulation (submodel choices, etc.) and one slide or image that visually describes your mesh setup and boundary conditions.  Please **do not** include this in your pull request.  Simply email the slide or images to the team leaders for the case.
+Please submit a presentation with a summary of your formulation (submodel choices, etc.) and a slide or image that visually describes your mesh setup and boundary conditions.  Please try to keep the presentation to about 10 slides.  Please **do not** include this in your pull request.  Simply email the slide or images to the team leaders for the case.
 
 ### File Format
 
-The results should be organized in simple ASCII comma-delimited files (*.csv files) with clear **unique** header names.  Almost all the results can be presented in simple X (independent variable) Y (dependent variable) plots.
+The results should be organized in simple ASCII comma-delimited files (*.csv files) with clear, **unique** header names.  Almost all the results can be presented in simple X (independent variable) Y (dependent variable) plots.
 
 An example is provided [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/Sandia_He_1m_dx10cm_line.csv).
 
-You may have multiple Y columns in a single computational data file.  As discussed below, this can be done using a configuration file that must be submitted along with your results (see Dataplot Inputs).
+You may have multiple Y columns in a single computational data file.  As discussed below, this can be done using a configuration file that must be submitted along with your results (see Dataplot Inputs Configuration File).
 
 ### Dataplot Inputs Configuration File
 
-Since the experimental and computational filenames may not be perfectly aligned, we ask that you create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with one row for each line plot to be made.  An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).  For multiple lines on the same plot, use the same plot filename (last column in the example configuration file).
+Since the experimental and computational filenames may not be perfectly aligned, we ask that you create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with one row for each line plot to be made.  An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).  For multiple lines on the same plot, use the same plot filename (last column in the example configuration file).  Further details are provided in [Plotting Scripts]().
 
 ### Units
 
