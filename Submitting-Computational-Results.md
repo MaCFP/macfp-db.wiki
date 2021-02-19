@@ -10,9 +10,9 @@ Please also submit one slide with a summary of your formulation (submodel choice
 
 ### File Format
 
-The results should be organized in simple ASCII comma-delimited files (*.csv files) with clear header names.  Almost all the results can be presented in simple X (independent variable) Y (dependent variable) plots.
+The results should be organized in simple ASCII comma-delimited files (*.csv files) with clear **unique** header names.  Almost all the results can be presented in simple X (independent variable) Y (dependent variable) plots.
 
-An example is provided [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2020/NIST/Sandia_He_1m_dx10cm_line.csv).
+An example is provided [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/Sandia_He_1m_dx10cm_line.csv).
 
 You may have multiple Y columns in a single computational data file.  As discussed below, this can be done using a configuration file that must be submitted along with your results (see Dataplot Inputs).
 
