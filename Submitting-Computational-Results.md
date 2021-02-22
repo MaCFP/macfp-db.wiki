@@ -4,7 +4,11 @@ IMPORTANT: Please do *not* submit any specially formatted files.  This includes 
 
 If you plan to submit a pull request, please make sure you start from an up-to-date version of the repository.  Your work likely cannot be merged into the current repo if your repository is out-of-date.
 
-### Model Summary and Setup
+### Model Questionnaire
+
+To help make reasonable comparisons between modeling results, we ask modelers to fill out the [modeling questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/model_questionnaire.md) for each case they run.  Please also include the requested information in the presentation (discussed below).  This will be helpful is someone views the presentation after the MaCFP workshop.
+
+### Model Summary and Setup Presentation
 
 Please submit a presentation with a summary of your formulation (submodel choices, etc.) and a slide or image that visually describes your mesh setup and boundary conditions.  Please try to keep the presentation to about 10 slides.  Please **do not** include this in your pull request.  Simply email the slide or images to the team leaders for the case.
 
