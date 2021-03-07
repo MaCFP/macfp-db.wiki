@@ -1,4 +1,4 @@
-Here is a link to the webinar presentation: [Submission of Computational Results](https://github.com/MaCFP/macfp-db/files/6049951/Submission_of_Computational_Results.pdf)
+Here is a link to the webinar presentation: [Submission of Computational Results](https://github.com/MaCFP/macfp-db/releases/download/macfp-2.0/Submission_of_Computational_Results.pdf)
 
 This page provides instructions for MaCFP participants to submit their computational results.  Following the guidelines below will help the organizers collect and organize data from a broad community in a timely manner.  We appreciate your help in this effort.
 
