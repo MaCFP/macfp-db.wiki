@@ -40,7 +40,10 @@ This may seem like a minor issue, but obviously we must plot the results from al
 
 ### Line Endings
 
-Line endings are a perennial problem with integrating text files from multiple sources.  Windows adds `^M` to the end of all lines (CRLF), whereas Unix does not.  Our standard for the MaCFP repo will be Unix.  Usually, a smart editor (Notepad++, Sublime Text, etc.) will allow you to set the line endings to Unix.  If you can do this, it would be helpful.  If not, we will deal with it.  Additional notes on handling line endings can be found [here](https://github.com/firemodels/fds/wiki/Git-Notes-Line-Endings).
+Line endings are a perennial problem with integrating text files from multiple sources.  Windows adds `^M` to the end of all lines (CRLF), whereas Unix does not.  Our standard for the MaCFP repo will be Unix.  Usually, a smart editor (Notepad++, Sublime Text, etc.) will allow you to set the line endings to Unix.  If you can do this, it would be helpful.  If not, we will deal with it.  Additional notes on handling line endings can be found [here](https://github.com/firemodels/fds/wiki/Git-Notes-Line-Endings).  The command used to handle line endings from the top level of the repository is:
+```
+for i in $(grep -IURl --color --exclude={"*.pdf","*.png","*.jpg","*.zip","*.ppt*",".DS_Store","*.mat","*.pyc"} --exclude-dir=".git" "^M" .); do echo $i; dos2unix -o $i; done
+```
 
 ### Checklist
 
