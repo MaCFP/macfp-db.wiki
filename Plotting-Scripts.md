@@ -195,6 +195,7 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _plot_subtitle_       | String  | (optional) [`None`] Plot subtitle below title |
 | _institute_label_       | String  | (optional) [`None`] Stamp upper left above axes |
 | _figure_size_       | Numeric Tuple  | (optional) [`(8,6)`] (Width, Height) in inches |
+| _figure_handle_       | Integer  | (optional) plot to a specific figure |
 
 
 
