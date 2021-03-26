@@ -197,6 +197,8 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _institute_label_       | String  | (optional) [`None`] Stamp upper left above axes |
 | _figure_size_       | Numeric Tuple  | (optional) [`(8,6)`] (Width, Height) in inches |
 | _figure_handle_       | Integer  | (optional) plot to a specific figure |
+| _figure_left_adjust_  | Numeric  | (optional) 0<x<0.95; use to adjust left if y axis or tick labels are cut off |
+| _figure_bottom_adjust_ | Numeric  | (optional) 0<x<0.95; use to adjust bottom if x axis or tick labels are cut off |
 
 
 
