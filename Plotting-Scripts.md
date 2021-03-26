@@ -150,6 +150,8 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Plot_y_Max | (optional) [max(y_data)+5%] Maximum value on y axis |
 | Plot_y_Tick | (optional) Tick mark spacing on y axis |
 | Plot_y_Nticks | (optional) Number of ticks on y axis (instead of **Plot_y_Tick**) |
+| Plot_Left_Adjust | (optional) Float between 0. and 0.95 used to adjust left side of plot if y axis or tick labels are cutoff; suggest about 0.15, if needed |
+| Plot_Bottom_Adjust | (optional) Float between 0. and 0.95 used to adjust bottom side of plot if x axis or tick labels are cutoff; suggest about 0.15, if needed |
 | Plot_Flip_Axis | (optional) boolean: `True` or [`False`]; set to `True` to transpose x and y axes data and labels |
 | Plot_Show_Legend | (optional) boolean: [`True`] or `False` |
 | Plot_Legend_Location | (optional) [`best`] See [matplotlib.pyplot.legend](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.legend.html).  Examples: `best`, `upper right`, `upper left`, `lower right`, `lower left`, `right`, `center left`, `center right`, `lower center`, `upper center`, `center` |
