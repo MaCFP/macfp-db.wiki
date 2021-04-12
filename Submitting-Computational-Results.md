@@ -12,7 +12,7 @@ To help make reasonable comparisons between modeling results, we ask modelers to
 
 ### Model Summary and Setup Presentation
 
-Please submit a presentation with a summary of your formulation (submodel choices, etc.) and a slide or image that visually describes your mesh setup and boundary conditions.  Please try to keep the presentation to about 10 slides.  Please **do not** include this in your pull request.  Simply email the slide or images to the team leaders for the case.
+Please submit a presentation with a summary of your formulation (submodel choices, etc.) and a slide or image that visually describes your mesh setup and boundary conditions.  Please try to keep the presentation to about 10 slides and _do not_ include movies.  Please **do not** include this in your pull request.  Simply email the slide or images to the team leaders for the case.
 
 ### File Format
 
@@ -47,7 +47,7 @@ for i in $(grep -IURl --color --exclude={"*.pdf","*.png","*.jpg","*.zip","*.ppt*
 
 ### Checklist
 
-* Slides of model summary and image of mesh and computational domain (email only)?
+* Slides of model summary and image of mesh and computational domain (email only, no movies)?
 * Institution tagged to all data files?
 * Files are ASCII comma-delimited, two-column with clear header names?
 * Units are the same as Experimental_Data?
