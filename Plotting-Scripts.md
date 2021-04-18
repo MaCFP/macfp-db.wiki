@@ -115,8 +115,8 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Exp_x_Col_Name | (**required**) Column header for experimental independent data (x axis). |
 | Exp_y_Col_Name | (**required**) Column header for experimental dependent data (y axis). |
 | Exp_Data_Markevery | (optional) [`1`] If greater than 1, skip data to make plots more legible. |
-| Exp_Error_Absolute | (optional) [`0.`] Absolute data uncertainty range, drawn as transparent band. |
-| Exp_Error_Relative | (optional) [`0.`] Relative data uncertainty range, drawn as transparent band; supersedes **Exp_Error_Absolute**. |
+| Exp_Error_Absolute | (optional) [`0.`] Absolute data uncertainty range, drawn as transparent band; may be combined with Exp_Error_Relative. `Error = y_data*(1+Exp_Error_Relative)+Exp_Error_Absolute`. |
+| Exp_Error_Relative | (optional) [`0.`] Relative data uncertainty range, drawn as transparent band; may be combined with Exp_Error_Absolute. `Error = y_data*(1+Exp_Error_Relative)+Exp_Error_Absolute`. |
 | Exp_Data_Label | (optional) [`Exp`] Label used in legend for experimental data (quotes not needed for strings). |
 | Exp_Marker_Style | (optional) [`o`] Experimental data [marker style](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers). Examples: [leave blank], `None`, `o`, `^`, `.`, `+`, `*`, etc.  Note: If you add the Exp_Marker_Style column to your configuration file, then the default will change to whatever you put in that column; a blank will be treated as `None`. |
 | Exp_Marker_Edge_Color | (optional) [`black`] Experimental data marker edge color; thickness of edge controlled by Exp_Line_Width below. Examples: `black`, `red`, `blue`, `green` |
