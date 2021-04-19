@@ -153,9 +153,9 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Plot_y_Nticks | (optional) Number of ticks on y axis (instead of **Plot_y_Tick**) |
 | Plot_Left_Adjust | (optional) Float between 0. and 0.95 used to adjust left side of plot if y axis or tick labels are cutoff; suggest about 0.15, if needed |
 | Plot_Bottom_Adjust | (optional) Float between 0. and 0.95 used to adjust bottom side of plot if x axis or tick labels are cutoff; suggest about 0.15, if needed |
-| Plot_Right_Adjust | (optional) Float between 0. and 0.95 used to adjust right side of plot if when needed for `outside` legend; suggest about 0.7, if needed |
+| Plot_Right_Adjust | (optional) Float between 0. and 0.95 used to adjust right side of plot if when needed for `outside` legend; suggest about 0.68, if needed |
 | Plot_Top_Adjust | (optional) Float between 0. and 0.95 used to adjust top side of plot if when needed |
-| Plot_Figure_Width | (optional) [`8`] Usually only needed for **Plot_Legend_Location** `outside`; suggest 11.5 if needed |
+| Plot_Figure_Width | (optional) [`8`] Usually only needed for **Plot_Legend_Location** `outside`; suggest 12 if needed |
 | Plot_Figure_Height | (optional) [`6`] |
 | Plot_Flip_Axis | (optional) boolean: `True` or [`False`]; set to `True` to transpose x and y axes data and labels |
 | Plot_Show_Legend | (optional) boolean: [`True`] or `False` |
