@@ -153,9 +153,13 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Plot_y_Nticks | (optional) Number of ticks on y axis (instead of **Plot_y_Tick**) |
 | Plot_Left_Adjust | (optional) Float between 0. and 0.95 used to adjust left side of plot if y axis or tick labels are cutoff; suggest about 0.15, if needed |
 | Plot_Bottom_Adjust | (optional) Float between 0. and 0.95 used to adjust bottom side of plot if x axis or tick labels are cutoff; suggest about 0.15, if needed |
+| Plot_Right_Adjust | (optional) Float between 0. and 0.95 used to adjust right side of plot if when needed for outside legend; suggest about 0.7, if needed |
+| Plot_Top_Adjust | (optional) Float between 0. and 0.95 used to adjust top side of plot if when needed |
+| Plot_Figure_Width | (optional) Float [8.] Usually only needed for Plot_Legend_Location='outside'; suggest 11.5 if needed |
+| Plot_Figure_Height | (optional) Float [6.] |
 | Plot_Flip_Axis | (optional) boolean: `True` or [`False`]; set to `True` to transpose x and y axes data and labels |
 | Plot_Show_Legend | (optional) boolean: [`True`] or `False` |
-| Plot_Legend_Location | (optional) [`best`] See [matplotlib.pyplot.legend](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.legend.html).  Examples: `best`, `upper right`, `upper left`, `lower right`, `lower left`, `right`, `center left`, `center right`, `lower center`, `upper center`, `center` |
+| Plot_Legend_Location | (optional) [`best`] See [matplotlib.pyplot.legend](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.legend.html).  Examples: `best`, `upper right`, `upper left`, `lower right`, `lower left`, `right`, `center left`, `center right`, `lower center`, `upper center`, `center`,`outside`. Note: when using `outside` see Plot_Right_Adjust and Plot_Figure_Width |
 | Plot_Filename | (**required**) Plot filename (excluding path, if **pltdir** is used as a kwarg in dataplot, which is recommended to better organize the config file); equivalent to _fname_ in [matplotlib.pyplot.savefig](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.savefig.html); include filename extension. Examples: `myplot.pdf`, `myplot.png` |
 
 ### plot_to_fig(x_data,y_data,**kwargs)
@@ -189,7 +193,7 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _y_max_       | Numeric  | (optional) [`None`] Maximum value on y axis |
 | _n_yticks_       | Integer  | (optional) [`None`] Number of ticks on y axis |
 | _show_legend_       | String  | (optional) [`None`] boolean: True or [False] |
-| _legend_location_       | String  | (optional) [`None`] Examples: `best`, `upper right`, `upper left` |
+| _legend_location_       | String  | (optional) [`None`] Examples: `best`, `upper right`, `upper left`,`outside` (only outside right available; see _figure_right_adjust_) |
 | _legend_framealpha_       | Numeric  | (optional) [`0.8`] Alpha (opposite of transparency) of legend background. Change to 1.0 for no transpency. |
 | _ticklabel_fontsize_       | Integer  | (optional) [`16`], `24`, etc. |
 | _axeslabel_fontsize_       | Integer  | (optional) [`18`], `24`, etc. |
@@ -202,6 +206,8 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _figure_handle_       | Integer  | (optional) plot to a specific figure |
 | _figure_left_adjust_  | Numeric  | (optional) 0<x<0.95; use to adjust left if y axis or tick labels are cut off |
 | _figure_bottom_adjust_ | Numeric  | (optional) 0<x<0.95; use to adjust bottom if x axis or tick labels are cut off |
+| _figure_right_adjust_  | Numeric  | (optional) 0<x<0.95; use to adjust right with using `legend_location='outside'` |
+| _figure_top_adjust_   | Numeric  | (optional) 0<x<0.95; use to adjust top |
 
 
 
