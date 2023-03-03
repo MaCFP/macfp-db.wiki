@@ -25,10 +25,14 @@ The [MaCFP repository](https://github.com/MaCFP) hosted on GitHub contains all a
 MaCFP-3 will present detailed comparisons between experimental data and computational re- sults obtained by participating modeling groups with the intent to review progress, summarize accomplishments, identify knowledge gaps, and provide guidance with clear objectives for the next workshop. The spirit in which discussions will be conducted is collaborative and collegial.
 
 Interested modeling groups should inform the Gas Phase and Condensed Phase Phenomena subgroups of their plans to participate in MaCFP-3 by contacting the following Co-Chairs:
-• Morgan Bruns, mbruns@stmarytx.edu (Co-Chair of the Condensed Phase Phenomena subgroup) (Cases 3, 4, 5)
-• Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (Cases 3, 4, 5)
-• BartMerci,Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
-• ArnaudTrouve ́,atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
+
+* Morgan Bruns, mbruns@stmarytx.edu (Co-Chair of the Condensed Phase Phenomena subgroup) (Cases 3, 4, 5)
+
+* Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (Cases 3, 4, 5)
+
+* BartMerci,Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
+
+* ArnaudTrouve ́,atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
 
 We present below guidelines for submission of computational data by participating modeling groups.
 
