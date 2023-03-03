@@ -34,6 +34,8 @@ Interested modeling groups should inform the Gas Phase and Condensed Phase Pheno
 
 * Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
 
+Approximately 6 weeks before the Workshop (i.e., by the end of August 2023), participating modeling groups will be asked to submit an electronic copy of their computational results organized in simple comma-delimited ASCII files. All results will be uploaded on the MaCFP GitHub repository and detailed comparisons between experimental data and computational results will be compiled by the MaCFP organizers in collaboration with experimentalists and modelers.
+
 We present below guidelines for submission of computational data by participating modeling groups.
 
 ### General Guidelines
