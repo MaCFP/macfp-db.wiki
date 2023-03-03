@@ -12,7 +12,9 @@ As previously announced, the third MaCFP workshop will feature comparisons of ex
 
 * Case 1 [Liquid pool fire experiments](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires/Documentation) (30-cm and 100-cm diameter pool flames studied at NIST and featuring multiple fuels);
 
-* Case 3 (Turbulent pool fires with liquid fuel): the methanol pool fire experiments previously studied at the University of Waterloo (**Case 3a**, E.J. Weckman, A.B. Strong, Combust. Flame 105 (1996) 245-266) and also currently studied at the National Institute of Standards and Technology (**Case 3b**, S.C. Kim, K.Y. Lee, A. Hamins, Fire Safety J. 107 (2019) 44-53);
+* Case 2 [Controlled co-flow round diffusion flame experiments](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner/Documentation) (13.7-cm diameter ethylene diffusion flames studied at FM Global and featuring an oxygen-nitrogen oxidizer);
+
+* Case 3 [Benchmark gasification experiments of MaCFP PMMA](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data): bench-scale thermal degradation experiments conducted in the NIST gasification apparatus, providing validation data for PMMA pyrolysis models;
 
 * Case 5 (Flame extinction. Flame radiation): the controlled co-flow round ethylene diffusion flame experiment currently studied at FM Global (D. Zeng, P. Chatterjee, Y. Wang, Proc. Combust. Inst. 37 (2019) 825-832; N. Ren, D. Zeng, K. Meredith, Y. Wang, S. Dorofeev, Proc. Combust. Inst. 37 (2019) 3951-3958; G. Xiong, D. Zeng, P. Panda, Y. Wang, Proc. 11th US National Combustion Meeting, Pasadena CA, March 24-27, 2019, X. Ren, D. Zeng, Y. Wang, G. Xiong, G. Agarwal, M. Gollner, to appear in IAFSS 2020).
 
