@@ -20,9 +20,9 @@ As previously announced, the third MaCFP workshop will feature comparisons of ex
 
 * Case 5 [NIST parallel panel](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel/Documentation): Flame spread experiments in a 2.45 m parallel panel configuration studied at NIST with MaCFP PMMA.
 
-The [MaCFP repository](https://github.com/MaCFP) hosted on GitHub contains all available experimental data corresponding to these different configurations. Note that the repository is continuously updated, and users are expected to consult the repository regularly on possible additions and/or corrections. These data are available to computational groups for model validation. For MaCFP-3, Python-based post-processing tools are available [here](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts). However, contributors need only to submit comma-delimited (*.csv) files with their computational results together with another comma-delimited configuration file listing the plots to be made (see [Submitting Computation Results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results)). An example is provided in the wiki. Please contact [Randy McDermott](mailto:randall.mcdermott@nist.gov) if you have any questions regarding submission of results or post-processing.
+The [MaCFP repository](https://github.com/MaCFP) hosted on GitHub contains all available experimental data corresponding to these different configurations. Note that the repository is continuously updated, and users are expected to consult the repository regularly on possible additions and/or corrections. These data are available to computational groups for model validation. For MaCFP-3, Python-based post-processing tools are available [here](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts). However, contributors need only to submit comma-delimited (\*.csv) files with their computational results together with another comma-delimited configuration file listing the plots to be made (see [Submitting Computation Results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results)). An example is provided in the wiki. Please contact [Randy McDermott](mailto:randall.mcdermott@nist.gov) if you have any questions regarding submission of results or post-processing.
 
-MaCFP-3 will present detailed comparisons between experimental data and computational re- sults obtained by participating modeling groups with the intent to review progress, summarize accomplishments, identify knowledge gaps, and provide guidance with clear objectives for the next workshop. The spirit in which discussions will be conducted is collaborative and collegial.
+MaCFP-3 will present detailed comparisons between experimental data and computational results obtained by participating modeling groups with the intent to review progress, summarize accomplishments, identify knowledge gaps, and provide guidance with clear objectives for the next workshop. The spirit in which discussions will be conducted is collaborative and collegial.
 
 Interested modeling groups should inform the Gas Phase and Condensed Phase Phenomena subgroups of their plans to participate in MaCFP-3 by contacting the following Co-Chairs:
 
@@ -40,42 +40,47 @@ We present below guidelines for submission of computational data by participatin
 
 ### General Guidelines
 
-An important new feature in MaCFP-2 is the following series of requirements in the submission of computational results:
+Similar to MaCFP-2, we ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., Cases 1, 2, 4, 5) comply with the following series of requirements:
 
 * We ask that for each simulated target experiment, the submission includes a grid convergence study in which the effect of changing spatial resolution in the flow and combustion solver (as opposed to the radiation solver, discussed next) is quantified;
 
-* Similarly, we ask that for certain simulated target experiments (Case 3 in the 2021 workshop), the submission includes an angular convergence study in which the effect of changing angular resolution in the radiation solver is quantified;
+* Similarly, we ask that for certain simulated target experiments, the submission includes an angular convergence study in which the effect of changing angular resolution in the radiation solver is quantified;
 
 * We ask that modeling groups explain their modeling choices for the treatment of the turbulent flow, combustion and radiation transport; we encourage modeling groups to define a baseline model and apply that model to all simulated cases considered by the group; we ask that variations in modeling choices be justified.
-
-* We encourage modelers to submit an image of their configuration together with volume rendering of heat release rate and/or temperature/species contours with a README.md.  In this way, those browsing the repository will have a visual reference when they land in the computational results directory.
 
 We believe that these requirements will improve the quality and depth of the comparisons between results obtained by different modeling groups.
 
 Furthermore, we encourage modeling groups to consider performing fine-grained simulations under the high-resolution conditions that are often the preferred choice made by CFD researchers, and also to consider performing coarse-grained simulations under the moderate-to- marginal resolution conditions (sometimes called VLES) that are more representative of the choices made by CFD practitioners.
 
-> Please gather the information above into a slide presentation in pdf format of approximately 10 slides to be submitted with your results files.
+> __NEW__ Please gather the information above into a poster a poster presentation to be displayed at the workshop and submitted as pdf document for archival on the GitHub site.
 
 ### Additional Guidelines for Case 1
 
-Groups interested in simulating Case 1 are invited to consult the [presentation made at the first MaCFP workshop](https://iafss.org/wp-content/uploads/MaCFP-Case1.pdf) as well as the [presentation published in the Proceedings](https://doi.org/10.1016/j.firesaf.2018.08.009).
-
-Suggested grid resolution: <a href="https://www.codecogs.com/eqnedit.php?latex=\Delta&space;x" target="_blank"><img src="https://latex.codecogs.com/svg.latex?\Delta&space;x" title="\Delta x" /></a>
- from 1 cm to 20 cm.
-
+The NIST pool fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool and gaseous burner flames studied at NIST (see documentation provided [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_ Fires). The MaCFP experimental database also considers a 30-cm-diameter acetone pool fire, a 30-cm-diameter ethanol pool fire, a 37-cm diameter methane fire, and a 37-cm diameter propane fire. Groups interested in simulating several of these configurations are invited to focus on the 30-cm and 100-cm methanol cases first. Because of time constraints, discussions at MaCFP-3 may be limited to these methanol pool fire cases.
+Also, groups interested in simulating EXPT1 are invited to focus first on simulations with a prescribed liquid evaporation rate (taken as the measured averaged value). Simulations with an evaporation rate that is calculated as a function of the thermal feedback are welcome but should be considered as a second step.
+Similarly, groups interested in simulating EXPT1 are invited to focus first on simulations with a prescribed global radiant fraction (taken as the measured averaged value). Simulations that sim- ulate rather than prescribe the radiant fraction are welcome but should be considered as a second step.
+Suggested grid resolution (30 cm pool): ∆x from 0.5 cm to 6 cm. Suggested grid resolution (100 cm pool): ∆x from 1 cm to 20 cm. Suggested angular resolution: NΩ = 100 angles.
 Plots of interest include:
-
-* The mean Helium mass fraction as a function of radial position x, for different elevations z; the rms Helium mass fraction as a function of radial position x, for different elevations z;
-
-* The mean vertical velocity as a function of radial position x, for different elevations z; the rms vertical velocity as a function of radial position x, for different elevations z;
-
-* The mean radial velocity as a function of radial position x, for different elevations z; the rms radial velocity as a function of radial position x, for different elevations z.
-
-* A plot quantifying the puffing frequency of the Helium plume;
-
-* Plots showing the centerline variations of the mean Helium mass fraction, the rms Helium mass fraction, the mean vertical velocity, the rms vertical velocity, as a function of elevation z.
-
-The data required to generate these plots should be provided as ASCII files organized in simple comma-delimited format.
+• Plots showing the mean and rms centerline temperature as a function of elevation z;
+• Plots showing the mean and rms vertical velocity as a function of elevation z;
+• Plots showing the mean and rms temperature as a function of radial position r, for different
+elevations z;
+• Plots showing the mean and rms vertical velocity as a function of radial position r, for dif-
+ferent elevations z;
+• Plotsshowingthemeanandrmsradialvelocityasafunctionofradialpositionr,fordifferent
+elevations z;
+• Plots showing the mean centerline volume fractions of selected gas species as a function of elevation z.
+• A plot showing the time variations of the heat release rate;
+• Representative plots showing the instantaneous flame shape (e.g., identified as the 200-
+kW/m3 iso-contour of the volumetric heat release rate, or using some other method to be
+specified);
+• A plot quantifying the puffing frequency of the pool fire;
+• Plots showing the radial variations of the total heat flux for gauges oriented horizontally,
+facing upwards, and located near the plane defined by the burner rim;
+• Plots showing the vertical variations of the radiative heat flux for gauges oriented vertically,
+facing the centerline of the fire, and located at r = 60 cm and r = 207.5 cm.
+The data required to generate these plots should be provided as ASCII files organized in simple
+comma-delimited format.
 
 ### Additional Guidelines for Case 3a and Case 3b
 
