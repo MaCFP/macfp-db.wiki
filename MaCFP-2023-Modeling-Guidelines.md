@@ -12,9 +12,9 @@ As previously announced, the third MaCFP workshop will feature comparisons of ex
 
 * Case 1 [NIST Pool Fires](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires/Documentation): 30 cm, 37 cm, and 100 cm diameter liquid pool and gaseous burners studied at NIST and featuring multiple fuels;
 
-* Case 2 [FM Burner](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner/Documentation): 13.7-cm diameter ethylene diffusion flames studied at FM Global and featuring a controlled co-flow oxygen-nitrogen oxidizer;
+* Case 2 [FM Burner](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner/Documentation): 13.7 cm diameter ethylene diffusion flames studied at FM Global and featuring a controlled co-flow oxygen-nitrogen oxidizer;
 
-* Case 3 [Benchmark gasification experiments of MaCFP PMMA](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data): bench-scale thermal degradation experiments conducted in the NIST gasification apparatus, providing validation data for PMMA pyrolysis models;
+* Case 3 [PMMA Gasification](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data): bench-scale thermal degradation experiments conducted in the NIST gasification apparatus, providing validation data for PMMA pyrolysis models;
 
 * Case 5 (Flame extinction. Flame radiation): the controlled co-flow round ethylene diffusion flame experiment currently studied at FM Global (D. Zeng, P. Chatterjee, Y. Wang, Proc. Combust. Inst. 37 (2019) 825-832; N. Ren, D. Zeng, K. Meredith, Y. Wang, S. Dorofeev, Proc. Combust. Inst. 37 (2019) 3951-3958; G. Xiong, D. Zeng, P. Panda, Y. Wang, Proc. 11th US National Combustion Meeting, Pasadena CA, March 24-27, 2019, X. Ren, D. Zeng, Y. Wang, G. Xiong, G. Agarwal, M. Gollner, to appear in IAFSS 2020).
 
