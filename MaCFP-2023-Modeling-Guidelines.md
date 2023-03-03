@@ -10,9 +10,9 @@ MaCFP-3 will take place on October 22, 2023, as an (in-person) pre-event to the 
 
 As previously announced, the third MaCFP workshop will feature comparisons of experimental data and computational results obtained in separate, decoupled, condensed-phase and gas-phase fire configurations as well as in fully coupled cases corresponding to flame spread over a combustible solid. The Gas Phase and Condensed Phase Phenomena subgroups are planning to hold discussions corresponding to the following target experiments:
 
-* Case 1 [Liquid pool fire experiments](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires/Documentation) (30-cm and 100-cm diameter pool flames studied at NIST and featuring multiple fuels);
+* Case 1 [NIST Pool Fires](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires/Documentation): 30 cm, 37 cm, and 100 cm diameter liquid pool and gaseous burners studied at NIST and featuring multiple fuels;
 
-* Case 2 [Controlled co-flow round diffusion flame experiments](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner/Documentation) (13.7-cm diameter ethylene diffusion flames studied at FM Global and featuring an oxygen-nitrogen oxidizer);
+* Case 2 [FM Burner](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner/Documentation): 13.7-cm diameter ethylene diffusion flames studied at FM Global and featuring a controlled co-flow oxygen-nitrogen oxidizer;
 
 * Case 3 [Benchmark gasification experiments of MaCFP PMMA](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data): bench-scale thermal degradation experiments conducted in the NIST gasification apparatus, providing validation data for PMMA pyrolysis models;
 
