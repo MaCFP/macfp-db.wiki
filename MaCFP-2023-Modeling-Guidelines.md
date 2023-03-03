@@ -4,13 +4,13 @@
 
 The general objective of the “IAFSS Working Group on Measurement and Computation of Fire Phenomena” (abbreviated as the “MaCFP Working Group”) is to establish a structured effort in the fire research community to make significant and systematic progress in fire modeling, based on a fundamental understanding of fire phenomena. This is to be achieved as a joint effort between experimentalists and modelers, identifying key research topics of interest as well as knowledge gaps, and thereby establishing a common framework for fire modeling research. The MaCFP Working Group is intended as an open, community-wide, international collaboration between fire scientists. It is also intended to be a regular series of workshops. The first MaCFP workshop was held on June 10-11, 2017, as a pre-event to the 12th IAFSS Symposium in Lund, Sweden. The second MaCFP workshop was held on April 22-23, 2021, as a pre-event to the 13th IAFSS Symposium. Details on the content and outcomes of the first and second MaCFP workshops (called MaCFP- 1 and MaCFP-2) can be found on the [MaCFP website](https://iafss.org/macfp/) and [MaCFP repository](https://github.com/MaCFP).
 
-### Second MaCFP Workshop ("MaCFP-2")
+### Third MaCFP Workshop ("MaCFP-3")
 
-MaCFP-2 will take place on April 22-23, 2021, as a virtual pre-event to the [13th IAFSS Symposium](https://uwaterloo.ca/international-symposium-on-fire-safety-science/). The workshop will feature activities organized by both the Gas Phase Phenomena subgroup (on Thursday April 22, 2021) and the Condensed Phase Phenomena subgroup (on Friday April 23, 2021). We focus in the following on activities of the Gas Phase Phenomena subgroup.
+MaCFP-3 will take place on October 22, 2023, as an (in-person) pre-event to the [14th IAFSS Symposium](https://iafss2023.com) in Tsukuba, Japan. The workshop will feature activities organized by the Gas Phase Phenomena subgroup, the Condensed Phase Phenomena subgroup, as well as the recently created Radiative Heat Transfer Phenomena subgroup. We focus here on activities of the Gas Phase and Condensed Phase Phenomena subgroups.
 
-As previously advertised, the Gas Phase Phenomena subgroup is planning to hold discussions corresponding to the following target experiments:
+As previously announced, the third MaCFP workshop will feature comparisons of experimental data and computational results obtained in separate, decoupled, condensed-phase and gas-phase fire configurations as well as in fully coupled cases corresponding to flame spread over a combustible solid. The Gas Phase and Condensed Phase Phenomena subgroups are planning to hold discussions corresponding to the following target experiments:
 
-* Case 1 (Turbulent buoyant plumes): the Helium plume experiment previously studied at Sandia National Laboratories (T.J. O'Hern, E.J. Weckman, A.L. Gerhart, S.R. Tieszen, R.W. Schefer, J. Fluid Mech. 544 (2005) 143-171);
+* Case 1 [Liquid pool fire experiments](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires/Documentation) (30-cm and 100-cm diameter pool flames studied at NIST and featuring multiple fuels);
 
 * Case 3 (Turbulent pool fires with liquid fuel): the methanol pool fire experiments previously studied at the University of Waterloo (**Case 3a**, E.J. Weckman, A.B. Strong, Combust. Flame 105 (1996) 245-266) and also currently studied at the National Institute of Standards and Technology (**Case 3b**, S.C. Kim, K.Y. Lee, A. Hamins, Fire Safety J. 107 (2019) 44-53);
 
