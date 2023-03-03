@@ -30,9 +30,9 @@ Interested modeling groups should inform the Gas Phase and Condensed Phase Pheno
 
 * Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (Cases 3, 4, 5)
 
-* BartMerci,Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
+* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
 
-* ArnaudTrouve ́,atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
+* Arnaud Trouve, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
 
 We present below guidelines for submission of computational data by participating modeling groups.
 
