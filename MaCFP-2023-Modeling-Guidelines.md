@@ -171,16 +171,89 @@ Final submissions (Github pull request) of each new pyrolysis model (i.e., mater
    | α      | m<sup>-1</sup> or m<sup>2</sup> kg<sup>-1</sup>  | Absorption coefficient  |
    | ε      | [-]                                              | Emissivity              |
 
-### Points of contact
 
-* For questions on Case 3a, Beth Weckman [beth.weckman@uwaterloo.ca]
+### Additional Guidelines for Case 4
 
-* For questions on Case 3b, Anthony Hamins [anthony.hamins@nist.gov]
+UMD Single Burning Item corresponds to a flame spread experiment corresponding to two (50 cm × 146 cm) PMMA plates in a comer wall configuration currently studied at the University of Maryland (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI)). The PMMA material is the same material studied in Case 3. Case 4 includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates. Groups interested in simulating Case 4 are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
 
-* For questions on Case 5, Yi Wang [yi.wang@fmglobal.com]
+Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
 
-* For questions on the GitHub MaCFP repository, Randy McDermott [randy.mcdermott@gmail.com]
+Suggested angular resolution: N<sub>Ω</sub> = 100 angles.
 
-* For general questions, Bart Merci (Co-Chair,[bart.merci@ugent.be]) and Arnaud Trouvé (Co- Chair, [atrouve@umd.edu])
+Plots of interest include:
 
-Please cc Arnaud Trouvé, Bart Merci, and Randy McDermott with questions to help ensure prompt responses.  Thanks!
+* A plot showing the time variations of the heat release rate;
+
+* Representative plots showing the instantaneous flame shape (e.g., identified as the 200 kW/m<sup>3</sup> iso-contour of the volumetric heat release rate, or using some other method to be specified);
+
+* Plots showing the time variations of the total gauge heat flux (measured by a water cooled sensor) on the surface of one of the two PMMA plates, for different horizontal positions x, and for different elevations y;
+
+* Plots showing the time variations of the radiative heat flux measured at a (x,z) = (70 cm, 70 cm) horizontal distance from the corner of the two PMMA plates, in the horizontal direction facing the vertical corner, and for different elevations y;
+
+* Plots showing the vertical variations of the fuel mass loss rate, the surface temperature, the net surface heat flux, and the convective and radiative components of the net surface heat flux on the surface of one of the two PMMA plates, at horizontal distances (measured from the vertical corner) x = 5 and 22 cm, and at times t = 105, 145 and 185 s;
+
+* Plots showing the variations of the mean and rms gas temperature along the direction normal to one of the two PMMA plates, at horizontal distances (measured from the vertical corner) x = 5 and 22 cm, at vertical elevations y = 30 and 90 cm, and at times t = 105, 145 and 185 s;
+
+* Plots showing the variations of the mean and rms vertical flow velocity along the direction normal to one of the two PMMA plates, at horizontal distances (measured from the vertical corner) x = 5 and 22 cm, at vertical elevations y = 30 and 90 cm, and at times t = 105, 145 and 185 s.
+
+
+### Additional Guidelines for Case 5
+
+NIST parallel panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in Case 3. Case 5 includes heat flux measurements performed both on one of the two PMMA plates and at a distance
+from the two plates.
+
+Groups interested in simulating Case 5 are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
+
+Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
+
+Suggested angular resolution: N<sub>Ω</sub> = 100 angles.
+
+Groups are invited to first perform a simulation of the heat transfer induced by the propane burner flame without the PMMA plates. Plots of interest include:
+
+* A plot showing the time variations of the heat release rate;
+
+* Representative plots showing the instantaneous flame shape (e.g., identified as the 200 kW/m3 iso-contour of the volumetric heat release rate, or using some other method to be specified);
+
+* Plots showing the time variations of the total gauge heat flux (measured by a water cooled sensor) on the surface of one of the two marinite boards, at a central position y, and for different elevations z;
+
+* Plots showing the spatial variations of the total gauge heat flux (measured by a water cooled sensor) obtained at steady state on the surface of one of the two marinite boards, for different horizontal positions y, and for different elevations z.
+
+Groups are invited to then perform a simulation with the PMMA plates. Plots of interest include:
+
+* A plot showing the time variations of the heat release rate;
+
+* A plot showing the time variations of the total heat flux measured as a distant location (at x = -1 m, y = -3 m, and z = 0.9 m); (Question: what is the orientation of the HF gauge?)
+
+* Representative plots showing the instantaneous flame shape (e.g., identified as the 200 kW/m<sup>3</sup> iso-contour of the volumetric heat release rate, or using some other method to be specified);
+
+* Plots showing the time variations of the total gauge heat flux (measured by a water cooled sensor) on the surface of one of the two PMMA plates, at a central position y, and for different elevations z; (Question: is this assumed centerline position correct?)
+
+* Similarplotsshowingtheverticalvariationsofthetotalgaugeheatflux(measuredbyawater cooled sensor) on the surface of one of the two PMMA plates, at a central position y, and for different values of the heat release rate; (Question: is this assumed centerline position correct?)
+
+* Plots showing the vertical variations of the fuel mass loss rate, the surface temperature, the net surface heat flux, and the convective and radiative components of the net surface heat flux on the surface of one of the two PMMA plates, at a central position y, and at times corresponding to different values of the heat release rate, HRR = 120, 200, 300, 400, 510, 750, 990, 1500, 1980, 2800 kW.
+
+* Plots showing the variations of the mean and rms gas temperature along the direction normal to one of the two PMMA plates, at a central position y, at vertical elevations z = 50, 140 and 220 cm, and at times corresponding to different values of the heat release rate, HRR = 120, 300, 750, 1500, 2800 kW.
+
+* Plots showing the variations of the mean and rms vertical flow velocity along the direction normal to one of the two PMMA plates, at a central position y, at vertical elevations z = 50, 140 and 220 cm, and at times corresponding to different values of the heat release rate, HRR = 120, 300, 750, 1500, 2800 kW.
+
+## Contact Information
+
+A Google Discussion Group for the MaCFP Working Group can be accessed [here](https://groups.google.com/g/macfp-discussions/). The purpose of this forum is to help develop the network between fire researchers scientists, provide a community-wide forum for discussion and exchange of information, and to facilitate data sharing and model development to improve computational predictions of fire behavior.
+
+For questions, please use the following points of contact:
+
+* For questions on Case 1 (NIST Pool Fires), Anthony Hamins (anthony.hamins@nist.gov)
+
+* For questions on Case 2 (FM Burner), Yi Wang (yi.wang@fmglobal.com)
+
+* For questions on Case 3 (NIST Gasification Apparatus), Isaac Leventon (isaac.leventon@nist.gov)
+
+* For questions on Case 4 (UMD SBI), Stanislav Stoliarov (stolia@umd.edu)
+
+* For questions on Case 5 (NIST Parallel Panel), Isaac Leventon (isaac.leventon@nist.gov)
+
+* For questions on the GitHub MaCFP repository, Randy McDermott (randall.mcdermott@nist.gov)
+
+* For general questions, Bart Merci (Co-Chair,(bart.merci@ugent.be)) and Arnaud Trouvé (Co- Chair, (atrouve@umd.edu))
+
+Please cc Arnaud Trouvé, Bart Merci, Isaac Leventon and Randy McDermott with questions to help ensure prompt responses.  Thanks!
