@@ -222,13 +222,13 @@ Groups are invited to then perform a simulation with the PMMA plates. Plots of i
 
 * A plot showing the time variations of the heat release rate;
 
-* A plot showing the time variations of the total heat flux measured as a distant location (at x = -1 m, y = -3 m, and z = 0.9 m); (Question: what is the orientation of the HF gauge?)
+* A plot showing the time variations of the total heat flux measured as a distant location (at x = -1 m, y = -3 m, and z = 0.9 m); (note: this heat flux gauge is oriented horizontally, facing towards the gap between the two panels [i.e., pointing towards x = 0, y = -0.3 m, and z = 0.9 m])
 
 * Representative plots showing the instantaneous flame shape (e.g., identified as the 200 kW/m<sup>3</sup> iso-contour of the volumetric heat release rate, or using some other method to be specified);
 
-* Plots showing the time variations of the total gauge heat flux (measured by a water cooled sensor) on the surface of one of the two PMMA plates, at a central position y, and for different elevations z; (Question: is this assumed centerline position correct?)
+* Plots showing the time variations of the total gauge heat flux (measured by a water-cooled sensor) on the surface of one of the two PMMA plates, at a central position y = 0, and for different elevations z;
 
-* Similarplotsshowingtheverticalvariationsofthetotalgaugeheatflux(measuredbyawater cooled sensor) on the surface of one of the two PMMA plates, at a central position y, and for different values of the heat release rate; (Question: is this assumed centerline position correct?)
+* Similar plots showing the vertical variations of the total gauge heat flux (measured by a water-cooled sensor) on the surface of one of the two PMMA plates, at a central position y = 0, and for different values of the heat release rate, HRR = 120, 200, 300, 400, 510, 750, 990, 1500, 1980, 2800 kW;
 
 * Plots showing the vertical variations of the fuel mass loss rate, the surface temperature, the net surface heat flux, and the convective and radiative components of the net surface heat flux on the surface of one of the two PMMA plates, at a central position y, and at times corresponding to different values of the heat release rate, HRR = 120, 200, 300, 400, 510, 750, 990, 1500, 1980, 2800 kW.
 
