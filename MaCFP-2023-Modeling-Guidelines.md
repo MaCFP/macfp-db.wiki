@@ -1,4 +1,4 @@
-## Guidelines for Participation in the Third Workshop Organized by the MaCFP Working Group – 21 October 2023, Tsukuba, Japan
+## Guidelines for Participation in the Third Workshop Organized by the MaCFP Working Group – 22 October 2023, Tsukuba, Japan
 
 ### Introduction
 
