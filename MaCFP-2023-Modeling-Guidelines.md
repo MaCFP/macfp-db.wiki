@@ -254,6 +254,6 @@ For questions, please use the following points of contact:
 
 * For questions on the GitHub MaCFP repository, Randy McDermott (randall.mcdermott@nist.gov)
 
-* For general questions, Bart Merci (Co-Chair,(bart.merci@ugent.be)) and Arnaud Trouvé (Co- Chair, (atrouve@umd.edu))
+* For general questions, Bart Merci (bart.merci@ugent.be) and Arnaud Trouvé (atrouve@umd.edu)
 
 Please cc Arnaud Trouvé, Bart Merci, Isaac Leventon and Randy McDermott with questions to help ensure prompt responses.  Thanks!
