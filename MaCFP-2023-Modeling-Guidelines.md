@@ -40,7 +40,7 @@ We present below guidelines for submission of computational data by participatin
 
 ### General Guidelines
 
-Similar to MaCFP-2, we ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., Cases 1, 2, 4, 5) comply with the following series of requirements:
+We ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panels) comply with the following series of requirements:
 
 * We ask that for each simulated target experiment, the submission includes a grid convergence study in which the effect of changing spatial resolution in the flow and combustion solver (as opposed to the radiation solver, discussed next) is quantified;
 
@@ -54,9 +54,9 @@ Furthermore, we encourage modeling groups to consider performing fine-grained si
 
 > __NEW__ Please present the information above in a poster to be displayed at the workshop and submitted as a pdf document for archival on the GitHub site.
 
-### Additional Guidelines for Case 1
+### Additional Guidelines for NIST-Pool-Fires
 
-The NIST pool fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool and gaseous burner flames studied at NIST (see documentation provided [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)).  Evaporating liquid pool fires should be simulated with both prescribed and predicted mass loss rate.
+NIST-Pool-Fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool and gaseous burner flames studied at NIST (see documentation provided [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)).  Evaporating liquid pool fires should be simulated with both prescribed and predicted mass loss rate.
 
 Suggested grid resolution (30 cm pool, 37 cm burner): ∆x from 0.5 cm to 6 cm.
 
@@ -89,9 +89,9 @@ facing upwards, and located near the plane defined by the burner rim;
 
 * Plots showing the vertical variations of the radiative heat flux for gauges oriented vertically, facing the centerline of the fire, and located at r = 60 cm and r = 207.5 cm.
 
-### Additional Guidelines for Case 2
+### Additional Guidelines for FM-Burner
 
-The FM Burner corresponds to a 13.7 cm diameter, controlled coflow (a mixture of air and nitrogen), round ethylene diffusion flame experiment currently studied at FM Global (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner)). Case 2 includes global measurements at coflow oxygen mole fractions of 20.9%, 19%, 17% and 15%, and detailed measurements at coflow oxygen mole fraction of 20.9%, 16.8% and 15.2%. Groups interested in simulating Case 2 are invited to predict the changes in flame radiation. Simulations with a prescribed radiant fraction (taken as the measured averaged value) are acceptable as well.
+FM-Burner corresponds to a 13.7 cm diameter, controlled coflow (a mixture of air and nitrogen), round ethylene diffusion flame experiment currently studied at FM Global (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner)). Case 2 includes global measurements at coflow oxygen mole fractions of 20.9%, 19%, 17% and 15%, and detailed measurements at coflow oxygen mole fraction of 20.9%, 16.8% and 15.2%. Groups interested in simulating Case 2 are invited to predict the changes in flame radiation. Simulations with a prescribed radiant fraction (taken as the measured averaged value) are acceptable as well.
 
 The experimental database includes combustion efficiency as a function of coflow oxygen mole fraction for four different fuels: methane, ethylene, propylene, and propane.  Modelers are invited to predict the limiting oxygen concentration at extinction for each fuel and for a range of grid resolutions.
 
@@ -122,9 +122,9 @@ Plots of interest include (for all fuels):
 
 * A plot of combustion efficiency as a function of coflow oxygen mole fraction
 
-### Additional Guidelines for Case 3
+### Additional Guidelines for NIST-Gasification-Apparatus
 
-PMMA Gasification corresponds to bench-scale thermal degradation experiments of PMMA conducted at NIST (see validation data for PMMA [here](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data) and for the NIST gasification apparatus [here](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data/NIST_Gasification_Apparatus)). Case 3 includes measurements of sample mass and back surface temperature for two values of the radiant heating (25 kW/m<sup>2</sup> and 50 kW/m<sup>2</sup>) and in an anaerobic environment (nitrogen). Additional tests performed with inert materials (copper and Kaowool PM insulation) are also included; these test results may be used to validate the modeling choices made for material thermophysical properties and boundary conditions (e.g., convection
+NIST-Gasification-Apparatus corresponds to bench-scale thermal degradation experiments of PMMA conducted at NIST (see validation data for PMMA [here](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data) and for the NIST gasification apparatus [here](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data/NIST_Gasification_Apparatus)). Case 3 includes measurements of sample mass and back surface temperature for two values of the radiant heating (25 kW/m<sup>2</sup> and 50 kW/m<sup>2</sup>) and in an anaerobic environment (nitrogen). Additional tests performed with inert materials (copper and Kaowool PM insulation) are also included; these test results may be used to validate the modeling choices made for material thermophysical properties and boundary conditions (e.g., convection
 heat transfer).
 
 Participants who submitted pyrolysis models (i.e., material property sets for MaCFP PMMA) to the MaCFP-2 Workshop are asked to use their original model parameters to predict (without adjustment to material properties) the results of the Case 3 validation experiments. These blind predictions should be shared (Github Pull Request) as separate csv files containing time-resolved predictions of sample mass (file name:[Institution Name] Gasification q# Mass.csv) and back surface temperature (file name:[Institution Name] Gasification q# Temp.csv). Please follow the file formatting of template data provided on the Validation Data section of the MaCFP repository.
@@ -172,9 +172,9 @@ Final submissions (Github pull request) of each new pyrolysis model (i.e., mater
    | ε      | [-]                                              | Emissivity              |
 
 
-### Additional Guidelines for Case 4
+### Additional Guidelines for UMD-SBI
 
-UMD Single Burning Item corresponds to a flame spread experiment corresponding to two (50 cm × 146 cm) PMMA plates in a comer wall configuration currently studied at the University of Maryland (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI)). The PMMA material is the same material studied in Case 3. Case 4 includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates. Groups interested in simulating Case 4 are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
+UMD-SBI (Single Burning Item) corresponds to a flame spread experiment corresponding to two (50 cm × 146 cm) PMMA plates in a comer wall configuration currently studied at the University of Maryland (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI)). The PMMA material is the same material studied in Case 3. Case 4 includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates. Groups interested in simulating Case 4 are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
 
 Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
 
@@ -197,12 +197,12 @@ Plots of interest include:
 * Plots showing the variations of the mean and rms vertical flow velocity along the direction normal to one of the two PMMA plates, at horizontal distances (measured from the vertical corner) x = 5 and 22 cm, at vertical elevations y = 30 and 90 cm, and at times t = 105, 145 and 185 s.
 
 
-### Additional Guidelines for Case 5
+### Additional Guidelines for NIST-Parallel-Panels
 
-NIST parallel panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in Case 3. Case 5 includes heat flux measurements performed both on one of the two PMMA plates and at a distance
+NIST-Parallel-Panels corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in Case 3. Case 5 includes heat flux measurements performed both on one of the two PMMA plates and at a distance
 from the two plates.
 
-Groups interested in simulating Case 5 are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
+Groups interested in simulating NIST-Parallel-Panels are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
 
 Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
 
@@ -242,15 +242,15 @@ A Google Discussion Group for the MaCFP Working Group can be accessed [here](htt
 
 For questions, please use the following points of contact:
 
-* For questions on Case 1 (NIST Pool Fires), Anthony Hamins (anthony.hamins@nist.gov)
+* For questions on NIST-Pool-Fires, Anthony Hamins (anthony.hamins@nist.gov)
 
-* For questions on Case 2 (FM Burner), Yi Wang (yi.wang@fmglobal.com)
+* For questions on FM-Burner, Yi Wang (yi.wang@fmglobal.com)
 
-* For questions on Case 3 (NIST Gasification Apparatus), Isaac Leventon (isaac.leventon@nist.gov)
+* For questions on NIST-Gasification-Apparatus, Isaac Leventon (isaac.leventon@nist.gov)
 
-* For questions on Case 4 (UMD SBI), Stanislav Stoliarov (stolia@umd.edu)
+* For questions on UMD-SBI, Stanislav Stoliarov (stolia@umd.edu)
 
-* For questions on Case 5 (NIST Parallel Panel), Isaac Leventon (isaac.leventon@nist.gov)
+* For questions NIST-Parallel-Panels, Isaac Leventon (isaac.leventon@nist.gov)
 
 * For questions on the GitHub MaCFP repository, Randy McDermott (randall.mcdermott@nist.gov)
 
