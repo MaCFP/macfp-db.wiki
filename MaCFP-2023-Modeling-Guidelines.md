@@ -10,15 +10,15 @@ MaCFP-3 will take place on October 22, 2023, as an (in-person) pre-event to the 
 
 As previously announced, the third MaCFP workshop will feature comparisons of experimental data and computational results obtained in separate, decoupled, condensed-phase and gas-phase fire configurations as well as in fully coupled cases corresponding to flame spread over a combustible solid. The Gas Phase and Condensed Phase Phenomena subgroups are planning to hold discussions corresponding to the following target experiments:
 
-* Case 1 [NIST Pool Fires](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires/Documentation): 30 cm, 37 cm, and 100 cm diameter liquid pool and gaseous burners studied at NIST and featuring multiple fuels;
+* [NIST-Pool-Fires](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires/Documentation): 30 cm, 37 cm, and 100 cm diameter liquid pool and gaseous burners studied at NIST and featuring multiple fuels;
 
-* Case 2 [FM Burner](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner/Documentation): 13.7 cm diameter ethylene diffusion flames studied at FM Global and featuring a controlled co-flow oxygen-nitrogen oxidizer;
+* [FM-Burner](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner/Documentation): 13.7 cm diameter ethylene diffusion flames studied at FM Global and featuring a controlled co-flow oxygen-nitrogen oxidizer;
 
-* Case 3 [PMMA Gasification](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data): bench-scale thermal degradation experiments conducted in the NIST gasification apparatus, providing validation data for PMMA pyrolysis models;
+* [NIST-Gasification-Apparatus](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data): bench-scale thermal degradation experiments conducted in the NIST gasification apparatus, providing validation data for PMMA pyrolysis models;
 
-* Case 4 [UMD SBI](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI/Documentation): Flame spread experiments in a 1.5 m corner wall configuration (single burning item) studied at the University of Maryland with MaCFP PMMA;
+* [UMD-SBI](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI/Documentation): Flame spread experiments in a 1.5 m corner wall configuration (single burning item) studied at the University of Maryland with MaCFP PMMA;
 
-* Case 5 [NIST parallel panel](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel/Documentation): Flame spread experiments in a 2.45 m parallel panel configuration studied at NIST with MaCFP PMMA.
+* [NIST-Parallel-Panels](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel/Documentation): Flame spread experiments in a 2.45 m parallel panel configuration studied at NIST with MaCFP PMMA.
 
 The [MaCFP repository](https://github.com/MaCFP) hosted on GitHub contains all available experimental data corresponding to these different configurations. Note that the repository is continuously updated, and users are expected to consult the repository regularly on possible additions and/or corrections. These data are available to computational groups for model validation. For MaCFP-3, Python-based post-processing tools are available [here](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts). However, contributors need only to submit comma-delimited (\*.csv) files with their computational results together with another comma-delimited configuration file listing the plots to be made (see [Submitting Computation Results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results)). An example is provided in the wiki. Please contact [Randy McDermott](mailto:randall.mcdermott@nist.gov) if you have any questions regarding submission of results or post-processing.
 
@@ -26,13 +26,13 @@ MaCFP-3 will present detailed comparisons between experimental data and computat
 
 Interested modeling groups should inform the Gas Phase and Condensed Phase Phenomena subgroups of their plans to participate in MaCFP-3 by contacting the following Co-Chairs:
 
-* Morgan Bruns, mbruns@stmarytx.edu (Co-Chair of the Condensed Phase Phenomena subgroup) (Cases 3, 4, 5)
+* Morgan Bruns, mbruns@stmarytx.edu (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panels)
 
-* Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (Cases 3, 4, 5)
+* Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panels)
 
-* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
+* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panels)
 
-* Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (Cases 1, 2, 4, 5)
+* Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panels)
 
 Approximately 6 weeks before the Workshop (i.e., by the end of August 2023), participating modeling groups will be asked to submit an electronic copy of their computational results organized in simple comma-delimited ASCII files. All results will be uploaded on the MaCFP GitHub repository and detailed comparisons between experimental data and computational results will be compiled by the MaCFP organizers in collaboration with experimentalists and modelers.
 
