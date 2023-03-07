@@ -18,7 +18,7 @@ As previously announced, the third MaCFP workshop will feature comparisons of ex
 
 * [UMD-SBI](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI/Documentation): Flame spread experiments in a 1.5 m corner wall configuration (single burning item) studied at the University of Maryland with MaCFP PMMA;
 
-* [NIST-Parallel-Panels](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel/Documentation): Flame spread experiments in a 2.45 m parallel panel configuration studied at NIST with MaCFP PMMA.
+* [NIST-Parallel-Panel](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel/Documentation): Flame spread experiments in a 2.45 m parallel panel configuration studied at NIST with MaCFP PMMA.
 
 The [MaCFP repository](https://github.com/MaCFP) hosted on GitHub contains all available experimental data corresponding to these different configurations. Note that the repository is continuously updated, and users are expected to consult the repository regularly on possible additions and/or corrections. These data are available to computational groups for model validation. For MaCFP-3, Python-based post-processing tools are available [here](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts). However, contributors need only to submit comma-delimited (\*.csv) files with their computational results together with another comma-delimited configuration file listing the plots to be made (see [Submitting Computation Results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results)). An example is provided in the wiki. Please contact [Randy McDermott](mailto:randall.mcdermott@nist.gov) if you have any questions regarding submission of results or post-processing.
 
@@ -26,13 +26,13 @@ MaCFP-3 will present detailed comparisons between experimental data and computat
 
 Interested modeling groups should inform the Gas Phase and Condensed Phase Phenomena subgroups of their plans to participate in MaCFP-3 by contacting the following Co-Chairs:
 
-* Morgan Bruns, mbruns@stmarytx.edu (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panels)
+* Morgan Bruns, mbruns@stmarytx.edu (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panel)
 
-* Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panels)
+* Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panel)
 
-* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panels)
+* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel)
 
-* Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panels)
+* Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel)
 
 Approximately 6 weeks before the Workshop (i.e., by the end of August 2023), participating modeling groups will be asked to submit an electronic copy of their computational results organized in simple comma-delimited ASCII files. All results will be uploaded on the MaCFP GitHub repository and detailed comparisons between experimental data and computational results will be compiled by the MaCFP organizers in collaboration with experimentalists and modelers.
 
@@ -40,7 +40,7 @@ We present below guidelines for submission of computational data by participatin
 
 ### General Guidelines
 
-We ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panels) comply with the following series of requirements:
+We ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel) comply with the following series of requirements:
 
 * We ask that for each simulated target experiment, the submission includes a grid convergence study in which the effect of changing spatial resolution in the flow and combustion solver (as opposed to the radiation solver, discussed next) is quantified;
 
@@ -197,12 +197,12 @@ Plots of interest include:
 * Plots showing the variations of the mean and rms vertical flow velocity along the direction normal to one of the two PMMA plates, at horizontal distances (measured from the vertical corner) x = 5 and 22 cm, at vertical elevations y = 30 and 90 cm, and at times t = 105, 145 and 185 s.
 
 
-### Additional Guidelines for NIST-Parallel-Panels
+### Additional Guidelines for NIST-Parallel-Panel
 
-NIST-Parallel-Panels corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in Case 3. Case 5 includes heat flux measurements performed both on one of the two PMMA plates and at a distance
+NIST-Parallel-Panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in Case 3. Case 5 includes heat flux measurements performed both on one of the two PMMA plates and at a distance
 from the two plates.
 
-Groups interested in simulating NIST-Parallel-Panels are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
+Groups interested in simulating NIST-Parallel-Panel are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
 
 Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
 
@@ -250,7 +250,7 @@ For questions, please use the following points of contact:
 
 * For questions on UMD-SBI, Stanislav Stoliarov (stolia@umd.edu)
 
-* For questions NIST-Parallel-Panels, Isaac Leventon (isaac.leventon@nist.gov)
+* For questions NIST-Parallel-Panel, Isaac Leventon (isaac.leventon@nist.gov)
 
 * For questions on the GitHub MaCFP repository, Randy McDermott (randall.mcdermott@nist.gov)
 
