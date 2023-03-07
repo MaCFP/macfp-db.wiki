@@ -199,7 +199,7 @@ Plots of interest include:
 
 ### Additional Guidelines for NIST-Parallel-Panel
 
-NIST-Parallel-Panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in Case 3. Case 5 includes heat flux measurements performed both on one of the two PMMA plates and at a distance
+NIST-Parallel-Panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in NIST-Gasification-Apparatus. NIST-Parallel-Panel includes heat flux measurements performed both on one of the two PMMA plates and at a distance
 from the two plates.
 
 Groups interested in simulating NIST-Parallel-Panel are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
