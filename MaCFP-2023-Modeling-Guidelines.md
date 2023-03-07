@@ -91,7 +91,7 @@ facing upwards, and located near the plane defined by the burner rim;
 
 ### Additional Guidelines for FM-Burner
 
-FM-Burner corresponds to a 13.7 cm diameter, controlled coflow (a mixture of air and nitrogen), round ethylene diffusion flame experiment currently studied at FM Global (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner)). Case 2 includes global measurements at coflow oxygen mole fractions of 20.9%, 19%, 17% and 15%, and detailed measurements at coflow oxygen mole fraction of 20.9%, 16.8% and 15.2%. Groups interested in simulating Case 2 are invited to predict the changes in flame radiation. Simulations with a prescribed radiant fraction (taken as the measured averaged value) are acceptable as well.
+FM-Burner corresponds to a 13.7 cm diameter, controlled coflow (a mixture of air and nitrogen), round ethylene diffusion flame experiment currently studied at FM Global (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner)). FM-Burner includes global measurements at coflow oxygen mole fractions of 20.9%, 19%, 17% and 15%, and detailed measurements at coflow oxygen mole fraction of 20.9%, 16.8% and 15.2%. Groups interested in simulating FM-Burner are invited to predict the changes in flame radiation. Simulations with a prescribed radiant fraction (taken as the measured averaged value) are acceptable as well.
 
 The experimental database includes combustion efficiency as a function of coflow oxygen mole fraction for four different fuels: methane, ethylene, propylene, and propane.  Modelers are invited to predict the limiting oxygen concentration at extinction for each fuel and for a range of grid resolutions.
 
