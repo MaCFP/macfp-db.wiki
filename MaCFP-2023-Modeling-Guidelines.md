@@ -174,7 +174,7 @@ Final submissions (Github pull request) of each new pyrolysis model (i.e., mater
 
 ### Additional Guidelines for UMD-SBI
 
-UMD-SBI (Single Burning Item) corresponds to a flame spread experiment corresponding to two (50 cm × 146 cm) PMMA plates in a comer wall configuration currently studied at the University of Maryland (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI)). The PMMA material is the same material studied in NIST-Gasification-Apparatus. UMD-SBI includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates. Groups interested in simulating UMD-SBI are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
+UMD-SBI (Single Burning Item) corresponds to a flame spread experiment corresponding to two (50 cm × 146 cm) PMMA plates in a comer wall configuration currently studied at the University of Maryland (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI)). The PMMA material is the same material studied in NIST-Gasification-Apparatus. UMD-SBI includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates. The PMMA material is the same material studied in MaCFP-2 and in the NIST-Gasification-Apparatus and NIST-Parallel-Panel cases. Groups interested in simulating UMD-SBI are invited to prepare simulations using two pyrolysis models (i.e., two sets of material properties): the ``most average'' and ``most accurate'' models (as defined by the condensed-phase subgroup, see discussion above: Guidelines for NIST-Gasification-Apparatus). 
 
 Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
 
@@ -199,10 +199,9 @@ Plots of interest include:
 
 ### Additional Guidelines for NIST-Parallel-Panel
 
-NIST-Parallel-Panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in NIST-Gasification-Apparatus. NIST-Parallel-Panel includes heat flux measurements performed both on one of the two PMMA plates and at a distance
-from the two plates.
+NIST-Parallel-Panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in MaCFP-2 and in the NIST-Gasification-Apparatus and UMD-SBI cases. NIST-Parallel-Panel includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates.
 
-Groups interested in simulating NIST-Parallel-Panel are invited to select one (or several) of the pyrolysis model(s) proposed by the Condensed Phase Phenomena subgroup.
+Groups interested in simulating NIST-Parallel-Panel are invited to prepare simulations using two pyrolysis models (i.e., two sets of material properties): the ``most average'' and ``most accurate'' models (as defined by the condensed-phase subgroup, see discussion above: Guidelines for NIST-Gasification-Apparatus). 
 
 Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
 
