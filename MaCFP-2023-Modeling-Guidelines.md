@@ -74,7 +74,7 @@ Plots of interest include:
 
 * Plots showing the mean and rms vertical velocity as a function of radial position r, for different elevations z;
 
-* Plotsshowingthemeanandrmsradialvelocityasafunctionofradialpositionr,for different elevations z;
+* Plots showing the mean and rms radial velocity as a function of radial position r, for different elevations z;
 
 * Plots showing the mean centerline volume fractions of selected gas species as a function of elevation z.
 
