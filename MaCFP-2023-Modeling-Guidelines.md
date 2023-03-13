@@ -241,7 +241,7 @@ A Google Discussion Group for the MaCFP Working Group can be accessed [here](htt
 
 For questions, please use the following points of contact:
 
-* For questions on NIST-Pool-Fires, Anthony Hamins (anthony.hamins@nist.gov)
+* For questions on NIST-Waterloo-Pool-Fires, Anthony Hamins (anthony.hamins@nist.gov)
 
 * For questions on FM-Burner, Yi Wang (yi.wang@fmglobal.com)
 
