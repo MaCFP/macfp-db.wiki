@@ -56,7 +56,7 @@ Furthermore, we encourage modeling groups to consider performing fine-grained si
 
 ### Additional Guidelines for NIST-Pool-Fires
 
-NIST-Pool-Fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool and gaseous burner flames studied at NIST (see documentation provided [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)).  Evaporating liquid pool fires should be simulated with both prescribed and predicted mass loss rate.
+NIST-Waterloo-Pool-Fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool and gaseous burner flames studied at NIST (see documentation provided [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)).  Evaporating liquid pool fires should be simulated with both prescribed and predicted mass loss rate.
 
 Suggested grid resolution (30 cm pool, 37 cm burner): ∆x from 0.5 cm to 6 cm.
 
@@ -93,7 +93,7 @@ facing upwards, and located near the plane defined by the burner rim;
 
 FM-Burner corresponds to a 13.7 cm diameter, controlled coflow (a mixture of air and nitrogen), round ethylene diffusion flame experiment currently studied at FM Global (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Extinction/FM_Burner)). FM-Burner includes global measurements at coflow oxygen mole fractions of 20.9%, 19%, 17% and 15%, and detailed measurements at coflow oxygen mole fraction of 20.9%, 16.8% and 15.2%. Groups interested in simulating FM-Burner are invited to predict the changes in flame radiation. Simulations with a prescribed radiant fraction (taken as the measured averaged value) are acceptable as well.
 
-The experimental database includes combustion efficiency as a function of coflow oxygen mole fraction for four different fuels: methane, ethylene, propylene, and propane.  Modelers are invited to predict the limiting oxygen concentration at extinction for each fuel and for a range of grid resolutions.
+The experimental database includes combustion efficiency as a function of coflow oxygen mole fraction for four different fuels: methane, ethylene, propylene, and propane.  Modelers are encouraged to predict the limiting oxygen concentration at extinction for each fuel and for a range of grid resolutions, as local extinction may have a significant effect on radiative emission, and these global extinction comparisons may provide insight about grid dependence of the combustion model.
 
 
 Suggested grid resolution: ∆x from 0.5 cm to 2 cm.
