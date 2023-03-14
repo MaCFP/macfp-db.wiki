@@ -30,9 +30,9 @@ Interested modeling groups should inform the Gas Phase and Condensed Phase Pheno
 
 * Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panel)
 
-* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel)
+* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Waterloo-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel)
 
-* Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel)
+* Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Waterloo-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel)
 
 Approximately 6 weeks before the Workshop (i.e., by the end of August 2023), participating modeling groups will be asked to submit an electronic copy of their computational results organized in simple comma-delimited ASCII files. All results will be uploaded on the MaCFP GitHub repository and detailed comparisons between experimental data and computational results will be compiled by the MaCFP organizers in collaboration with experimentalists and modelers.
 
@@ -40,7 +40,7 @@ We present below guidelines for submission of computational data by participatin
 
 ### General Guidelines
 
-We ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., NIST-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel) comply with the following series of requirements:
+We ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., NIST-Waterloo-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel) comply with the following series of requirements:
 
 * We ask that for each simulated target experiment, the submission includes a grid convergence study in which the effect of changing spatial resolution in the flow and combustion solver (as opposed to the radiation solver, discussed next) is quantified;
 
@@ -54,7 +54,7 @@ Furthermore, we encourage modeling groups to consider performing fine-grained si
 
 > __NEW__ Please present the information above in a poster to be displayed at the workshop and submitted as a pdf document for archival on the GitHub site.
 
-### Additional Guidelines for NIST-Pool-Fires
+### Additional Guidelines for NIST-Waterloo-Pool-Fires
 
 NIST-Waterloo-Pool-Fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool and gaseous burner flames studied at NIST (see documentation provided [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)) and the University of Waterloo (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/Waterloo_Methanol)).  Evaporating liquid pool fires should be simulated with both prescribed and predicted mass loss rate.
 
