@@ -63,7 +63,17 @@ Furthermore, we encourage modeling groups to consider performing fine-grained si
 
 ### Additional Guidelines for NIST-Waterloo-Pool-Fires
 
-NIST-Waterloo-Pool-Fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool and gaseous burner flames studied at NIST (see documentation provided [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)) and the University of Waterloo (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/Waterloo_Methanol)).  Evaporating liquid pool fires should be simulated with both prescribed and predicted mass loss rate.
+NIST-Waterloo-Pool-Fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool and gaseous burner flames studied at NIST (see documentation provided [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)) and the University of Waterloo (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/Waterloo_Methanol)) including:
+
+1. 30 cm Methanol Liquid Pool Fire [[Waterloo](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/Waterloo_Methanol) and [NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
+2. 30 cm Acetone Liquid Pool Fire [[Waterloo](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/Waterloo_Methanol) and [NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
+3. 100 cm Methanol Liquid Pool Fire [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
+4. 37 cm Methane Gaseous Pool Fire (34 kW) [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
+5. 37 cm Propane Gaseous Pool Fire (50 kW) [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
+
+
+
+Evaporating liquid pool fires should be simulated with both prescribed and predicted mass loss rate.
 
 Suggested grid resolution (30 cm pool, 37 cm burner): ∆x from 0.5 cm to 6 cm.
 
@@ -72,29 +82,28 @@ Suggested grid resolution (100 cm pool): ∆x from 1 cm to 20 cm.
 Suggested angular resolution: N<sub>Ω</sub> = 100 angles.
 
 Plots of interest include:
-
-* Plots showing the mean and rms centerline temperature as a function of elevation z;
-
-* Plots showing the mean and rms vertical velocity as a function of elevation z;
-
-* Plots showing the mean and rms temperature as a function of radial position r, for different elevations z;
-
-* Plots showing the mean and rms vertical velocity as a function of radial position r, for different elevations z;
-
-* Plots showing the mean and rms radial velocity as a function of radial position r, for different elevations z;
-
-* Plots showing the mean centerline volume fractions of selected gas species as a function of elevation z.
-
-* A plot showing the time variations of the heat release rate;
-
-* Representative plots showing the instantaneous flame shape (e.g., identified as the 200 kW/m3 iso-contour of the volumetric heat release rate, or using some other method to be specified);
-
-* A plot quantifying the puffing frequency of the pool fire;
-
+* Plots showing the mean and rms centerline temperature as a function of elevation z (pool
+fires #1 - #5);
+* Plots showing the mean and rms vertical velocity as a function of elevation z (pool fires #1 -
+#5);
+* Plots showing the mean and rms temperature as a function of radial position r, for different
+elevations z (pool fires #1 - #3);
+* Plots showing the mean and rms vertical velocity as a function of radial position r, for different elevations z (pool fires #1 and #2);
+* Plots showing the mean and rms radial velocity as a function of radial position r, for different
+elevations z (pool fires #1 and #2);
+* Plots showing the mean centerline volume fractions of selected gas species as a function of
+elevation z (pool fires #1, #2, #4, and #5);
+* A plot showing the time variations of the heat release rate (pool fires #1 - #5);
+* Representative plots showing the instantaneous flame shape (e.g., identified as the 200-
+kW/m3 iso-contour of the volumetric heat release rate, or using some other method to be
+specified) (pool fires #1 - #5);
+* A plot quantifying the puffing frequency of the pool fire (pool fires #1 - #5);
 * Plots showing the radial variations of the total heat flux for gauges oriented horizontally,
-facing upwards, and located near the plane defined by the burner rim;
-
-* Plots showing the vertical variations of the radiative heat flux for gauges oriented vertically, facing the centerline of the fire, and located at r = 60 cm and r = 207.5 cm.
+facing upwards, and located on the plane defined by the burner rim, within and beyond the
+pool burner (pool fires #1 - #3);
+* Plots showing the vertical variations of the radiative heat flux for gauges oriented vertically,
+facing the centerline of the fire, and located at r = 60 cm (pool fires #1, #2) and r = 207.5 cm
+(pool fire #3).
 
 ### Additional Guidelines for FM-Burner
 
