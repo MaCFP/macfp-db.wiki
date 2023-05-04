@@ -4,13 +4,6 @@
 
 The general objective of the “IAFSS Working Group on Measurement and Computation of Fire Phenomena” (abbreviated as the “MaCFP Working Group”) is to establish a structured effort in the fire research community to make significant and systematic progress in fire modeling, based on a fundamental understanding of fire phenomena. This is to be achieved as a joint effort between experimentalists and modelers, identifying key research topics of interest as well as knowledge gaps, and thereby establishing a common framework for fire modeling research. The MaCFP Working Group is intended as an open, community-wide, international collaboration between fire scientists. It is also intended to be a regular series of workshops. The first MaCFP workshop was held on June 10-11, 2017, as a pre-event to the 12th IAFSS Symposium in Lund, Sweden. The second MaCFP workshop was held on April 22-23, 2021, as a pre-event to the 13th IAFSS Symposium. Details on the content and outcomes of the first and second MaCFP workshops (called MaCFP- 1 and MaCFP-2) can be found on the [MaCFP website](https://iafss.org/macfp/) and [MaCFP repository](https://github.com/MaCFP).
 
-#### Virtual Meeting: Presentation of MaCFP-3 Target Experiments and Modeling Guidelines
-On Thursday March 23, 2023 (12:30 PM Eastern Standard Time) the MaCFP Organizing Committee will present an overview of the experimental results and modeling targets to be considered at the MaCFP-3 Workshop. This virtual presentation will include details on how to participate in the MaCFP-3 Workshop by submitting modeling results. 
-
-To attend the March virtual presentation, please click the link below to register. After your registration information is submitted, you will receive a confirmation email message that contains the meeting password and instructions for joining the meeting. 
-
-Register: <https://nist-secure.webex.com/weblink/register/r96109dcbbfb73ef42f620eb6cfccad8b>
-
 ### Third MaCFP Workshop ("MaCFP-3")
 
 MaCFP-3 will take place on October 22, 2023, as an (in-person) pre-event to the [14th IAFSS Symposium](https://iafss2023.com) in Tsukuba, Japan. The workshop will feature activities organized by the Gas Phase Phenomena subgroup, the Condensed Phase Phenomena subgroup, as well as the recently created Radiative Heat Transfer Phenomena subgroup. We focus here on activities of the Gas Phase and Condensed Phase Phenomena subgroups.
