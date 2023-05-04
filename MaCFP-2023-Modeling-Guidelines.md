@@ -42,10 +42,10 @@ We present below guidelines for submission of computational data by participatin
 
 All participants who wish to participate in MaCFP-3 by submitting modeling results are asked to prepare a poster summarizing their work for display at the Workshop. One-page poster abstracts should be electronically submitted by June 30, 2023: [Submit MaCFP Poster Abstract](https://iafss2023.com/03_callforpaper_papersubmission.php).
 
-* **June 1**– Deadline to submit modeling results for the MaCFP PMMA pyrolysis modeling validation exercise. Details summarized below and on the [link: MaCFP Github Repository Release]
-* **June 20**- MaCFP-3 Virtual Seminar (Tuesday, 12:00 pm EST): “Presentation of pyrolysis models (i.e., material property sets) for use in the MaCFP-3 Workshop (UMD-SBI and NIST-Parallel-Panel Tests)”. [Register here](https://nist-secure.webex.com/weblink/register/r8e8b28e459315d227587a23b235b66e4) to receive a confirmation email message that contains the meeting password and instructions for joining the meeting
-* **June 30**– Poster abstract submission deadline (abstract of modeling submissions for the MaCFP-3 Workshop)
-* **August 31**- Deadline to submit modeling results (pool fires, gaseous burners, fire growth cases)
+* **June 1**: Deadline to submit modeling results for the MaCFP PMMA pyrolysis modeling validation exercise. Details summarized below and on the [link: MaCFP Github Repository Release]
+* **June 20**: MaCFP-3 Virtual Seminar (Tuesday, 12:00 pm EST): “Presentation of pyrolysis models (i.e., material property sets) for use in the MaCFP-3 Workshop (UMD-SBI and NIST-Parallel-Panel Tests)”. [Register here](https://nist-secure.webex.com/weblink/register/r8e8b28e459315d227587a23b235b66e4) to receive a confirmation email message that contains the meeting password and instructions for joining the meeting
+* **June 30**: Poster abstract submission deadline (abstract of modeling submissions for the MaCFP-3 Workshop)
+* **August 31**: Deadline to submit modeling results (pool fires, gaseous burners, fire growth cases)
 
 ### General Guidelines
 
