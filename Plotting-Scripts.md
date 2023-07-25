@@ -80,6 +80,7 @@ wrapper script (for example, plot_results.py)
 | Keyword Arguments  | Type  | Description |
 | ------------------ | ----- | ----------- |
 | _institute_  | String | (optional) [`None`] If present, this string is printed at the top-left of the plot axes |
+| _revision_   | String | (optional) [`None`] If present, this string is printed at the top-right of the plot axes |
 | _configdir_  | String | (optional) [current directory] Configuration file directory |
 | _expdir_     | String | (optional) [current directory] Experimental data directory |
 | _cmpdir_     | String | (optional) [current directory] Computational results directory |
@@ -93,6 +94,7 @@ Example:
 ```
 macfp.dataplot(config_filename='NIST_macfp_config.csv',
                institute='NIST test',
+               revision='MaCFP-3, Tsukuba, 2023',
                expdir='../../../Experimental_Data/',
                pltdir='./Plots/')
 ```
