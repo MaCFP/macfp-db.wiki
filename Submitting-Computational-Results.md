@@ -88,7 +88,7 @@ macfp.dataplot(config_filename='NIST_Pool_Fires_cmp_config.csv',
 
 ### Adding your scripts to GitHub Actions
 
-In an effort to build some long-term maintenance into the repository, we have implemented [GitHub Actions](https://docs.github.com/en/actions), which is the GitHub continuous integration feature.  All you need to do is append your scripts to the current Actions [workflow files](https://github.com/MaCFP/macfp-db/tree/master/.github/workflows).  You can simply cut and paste from the example and rename the obvious path and script names.
+In an effort to build some long-term maintenance into the repository, we have implemented [GitHub Actions](https://docs.github.com/en/actions), which is the GitHub continuous integration feature.  All you need to do is append your scripts to the current Actions [workflow files](https://github.com/MaCFP/macfp-db/tree/master/.github/workflows).  You can simply cut and paste from the example and rename the obvious path and script names.  Note that this Actions file addendum will be required for acceptance of your PR.
 
 ### Checklist
 
