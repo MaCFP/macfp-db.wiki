@@ -95,7 +95,7 @@ In an effort to build some long-term maintenance into the repository, we have im
 * Institution tagged to all data files?
 * Files are ASCII comma-delimited (.csv) with clear header names?
 * Units are the same as Experimental_Data?
-* Convert line endings to Unix?
+* [Convert line endings](https://github.com/firemodels/fds/wiki/Git-Notes-Line-Endings) to Unix?
 * Create python script to generate plots?
 * Add your INSTITUTE to GitHub Actions workflow?
 
