@@ -13,7 +13,7 @@ Below we will go over how to generate the scripts and Actions entries.
 
 IMPORTANT: Please do *not* submit any specially formatted files.  This includes Word documents (.doc), Excel spreadsheets (.xls), or Matlab (.mat) workbooks.
 
-Contributions must be made via pull request (more on this below), please make sure you start from an up-to-date version of the repository.  Your work likely cannot be merged into the current repo if your repository is out-of-date.
+Contributions must be made via pull request (more on this below), please make sure you start from an up-to-date version of the repository.  Your work cannot be merged into the current repo if your repository is out-of-date.
 
 ### Model Questionnaire
 
