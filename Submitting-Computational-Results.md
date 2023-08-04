@@ -70,6 +70,9 @@ import importlib
 importlib.reload(macfp) # use for development (while making changes to macfp.py)
 import matplotlib.pyplot as plt
 
+# Create a directory to store your computational results, such as "Preliminary_Results"
+# The `pltdir` will be created if not already present
+
 macfp.dataplot(config_filename='NIST_Pool_Fires_cmp_config.csv',
                institute='NIST',
                revision='MaCFP-3, Tsukuba, 2023',
