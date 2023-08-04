@@ -56,4 +56,4 @@ You are ready to submit!
 
 ### How to Submit Your Results
 
-Send a pull request to the MaCFP/macfp-db main branch.  The PR will be visually inspected to be sure that a GitHub Actions entry has been added to the respective workflow (see example above).  If this has been done, then the PR should automatically run your plotting scripts.  If this passes, then the PR will be merged and the plots will be compressed and posted to the [SCRIPT_FIGURES](https://github.com/MaCFP/macfp-db/releases/tag/SCRIPT_FIGURES) Releases page.
+Send a [pull request to the MaCFP/macfp-db](https://github.com/MaCFP/macfp-db/pulls) main branch.  The PR will be visually inspected to be sure that a GitHub Actions entry has been added to the respective workflow (see example above).  If this has been done, then the PR should automatically run your plotting scripts.  If this passes, then the PR will be merged and the plots will be compressed and posted to the [SCRIPT_FIGURES](https://github.com/MaCFP/macfp-db/releases/tag/SCRIPT_FIGURES) Releases page.
