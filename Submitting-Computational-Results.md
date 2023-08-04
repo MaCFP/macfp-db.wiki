@@ -66,9 +66,6 @@ import sys
 sys.path.append('../../../../../../macfp-db/Utilities/')
 
 import macfp
-import importlib
-importlib.reload(macfp) # use for development (while making changes to macfp.py)
-import matplotlib.pyplot as plt
 
 # Create a directory to store your computational results, such as "Preliminary_Results"
 # The `pltdir` will be created if not already present
