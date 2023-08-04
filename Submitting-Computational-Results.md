@@ -86,6 +86,10 @@ macfp.dataplot(config_filename='NIST_Pool_Fires_cmp_config.csv',
 
 **New to python?** Not a problem.  Use this as an opportunity to create your first script.  Just cut and paste the above into a simple text file (no Word documents!) and name it something like `<TEST CASE>_plot_cmp.py`, where `<TEST CASE>` is the case you are working on.  In the example above we are working on the `NIST_Pool_Fires` test case.  There should be a separate script for each case: `Waterloo_Methanol`, `FM_Burner`, etc.
 
+### Adding your scripts to GitHub Actions
+
+In an effort to build some long-term maintenance into the repository, we have implemented [GitHub Actions](https://docs.github.com/en/actions), which is the GitHub continuous integration feature.  All you need to do is append your scripts to the current Actions [workflow files](https://github.com/MaCFP/macfp-db/tree/master/.github/workflows).  You can simply cut and paste from the example and rename the obvious path and script names.
+
 ### Checklist
 
 * Poster of model summary and image of mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov))?
