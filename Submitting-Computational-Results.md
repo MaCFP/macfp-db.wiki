@@ -62,7 +62,7 @@ Use the [macfp.py](https://github.com/MaCFP/macfp-db/blob/master/Utilities/macfp
 # Date
 
 import sys
-# sys.path.append('<path to macfp-db>/macfp-db/Utilities/')
+# the path below should be correct if your script is in the location discussed in "File Names and Location"
 sys.path.append('../../../../../../macfp-db/Utilities/')
 
 import macfp
