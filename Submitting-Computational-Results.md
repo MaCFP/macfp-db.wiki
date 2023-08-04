@@ -2,7 +2,7 @@ This page provides instructions for MaCFP participants to submit their computati
 
 ### MaCFP-3 Requirements
 
-**NEW THIS YEAR** ALL PARTICIPANTS MUST:
+**NEW THIS YEAR ALL PARTICIPANTS MUST:**
 
 * Submit results via GitHub Pull Request (PR)
 * Submit a poster with model summary and results
