@@ -4,15 +4,15 @@ This page provides instructions for MaCFP participants to submit their computati
 
 IMPORTANT: Please do *not* submit any specially formatted files.  This includes Word documents (.doc), Excel spreadsheets (.xls), or Matlab (.mat) workbooks.
 
-If you plan to submit a pull request, please make sure you start from an up-to-date version of the repository.  Your work likely cannot be merged into the current repo if your repository is out-of-date.
+Contributions must be made via pull request (move on this below), please make sure you start from an up-to-date version of the repository.  Your work likely cannot be merged into the current repo if your repository is out-of-date.
 
 ### Model Questionnaire
 
-To help make reasonable comparisons between modeling results, we ask modelers to fill out the [modeling questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/model_questionnaire.md) for each case they run.  Please also include the requested information in the presentation (discussed below).  This will be helpful is someone views the presentation after the MaCFP workshop.
+To help make reasonable comparisons between modeling results, we ask modelers to fill out the [modeling questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/model_questionnaire.md) for each case they run.  Please also include the requested information in the poster (discussed below).  This will be helpful is someone views the poster after the MaCFP workshop.
 
-### Model Summary and Setup Presentation
+### Poster Presentation
 
-Please submit a presentation with a summary of your formulation (submodel choices, etc.) and a slide or image that visually describes your mesh setup and boundary conditions.  Please try to keep the presentation to about 10 slides and _do not_ include movies.  Please **do not** include this in your pull request.  Simply email the slide or images to the team leaders for the case.
+Please submit a poster to the [IAFSS Poster Session](https://iafss2023.com/03_callforpaper_papersubmission.php) with a summary of your formulation (submodel choices, etc.) and images that visually describe your mesh setup and boundary conditions.  In addition to the regularly scheduled IAFSS poster session, MaCFP posters should be made available for discussion during the MaCFP-3 workshop (time for discussion will be allotted during the lunch break).
 
 ### File Format
 
@@ -47,7 +47,7 @@ for i in $(grep -IURl --color --exclude={"*.pdf","*.png","*.jpg","*.zip","*.ppt*
 
 ### Checklist
 
-* Slides of model summary and image of mesh and computational domain (email only, no movies)?
+* Poster of model summary and image of mesh and computational domain (email only, no movies)?
 * Institution tagged to all data files?
 * Files are ASCII comma-delimited, two-column with clear header names?
 * Units are the same as Experimental_Data?
@@ -58,4 +58,4 @@ You are ready to submit!
 
 ### How to Submit Your Results
 
-It is best to submit a pull request with your results and configuration files ready to go and tested via the [MaCFP Python module](https://github.com/MaCFP/macfp-db/blob/master/Utilities/macfp.py).  However, the next best option is to simply email your results to [Randy McDermott](mailto:randy.mcdermott@gmail.com).  For simplicity, please collect your files in a single folder with your INSTITUTE name and ZIP the folder to create a single file called `INSTITUTE.zip`. The team will review your submission and may ask for changes if required before the results are merged into the MaCFP database.
+Send a pull request to the MaCFP/macfp-db main branch.  The PR will be visually inspected to be sure that a GitHub Actions entry has been added to the respective workflow (see example above).  If this has been done, then the PR should automatically run your plotting scripts.  If this passes, then the PR will be merged and the plots will be compressed and posted to the [SCRIPT_FIGURES](https://github.com/MaCFP/macfp-db/releases/tag/SCRIPT_FIGURES) Releases page.
