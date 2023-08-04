@@ -31,10 +31,6 @@ An example is provided [here](https://github.com/MaCFP/macfp-db/blob/master/Buoy
 
 You may have multiple Y columns in a single computational data file.  As discussed below, this can be done using a configuration file that must be submitted along with your results (see [Dataplot Inputs Configuration File](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results#dataplot-inputs-configuration-file)).
 
-### Dataplot Inputs Configuration File
-
-Since the experimental and computational filenames may not be perfectly aligned, we ask that you create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with one row for each line plot to be made.  An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Liquid_Pool_Fires/NIST_Pool_Fires/Computational_Results/2023/NIST/NIST_Pool_Fires_cmp_config.csv).  For multiple lines on the same plot, use the same plot filename (last column in the example configuration file).  Further details are provided in [Plotting Scripts](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts).
-
 ### Units
 
 This may seem like a minor issue, but obviously we must plot the results from all groups in the same units.  The units we will use are those given by the `Experimental_Data` files for the given problem.  See, for example, the units spelled out in the [Extinction/UMD_Line_Burner/Experimental_Data](https://github.com/MaCFP/macfp-db/tree/master/Extinction/UMD_Line_Burner/Experimental_Data) readme page.  If there is ambiguity in the units or you otherwise have questions along these lines, please submit an [Issue](https://github.com/MaCFP/macfp-db/issues).
@@ -53,6 +49,12 @@ Line endings are a perennial problem with integrating text files from multiple s
 ```
 for i in $(grep -IURl --color --exclude={"*.pdf","*.png","*.jpg","*.zip","*.ppt*",".DS_Store","*.mat","*.pyc"} --exclude-dir=".git" "^M" .); do echo $i; dos2unix -o $i; done
 ```
+
+### Generating Plots
+
+To manage the large volume of data and plots required for the MaCFP experimental and simulation comparisons, we require a common plotting module that takes as input a comma-delimited (.csv) configuration file.  Each row of the configuration file provides the parameters for a singe "x vs y" line (or scatter) plot. An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Liquid_Pool_Fires/NIST_Pool_Fires/Computational_Results/2023/NIST/NIST_Pool_Fires_cmp_config.csv).  For multiple lines on the same plot, use the same plot filename (last column in the example configuration file).  Further details are provided in [Plotting Scripts](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts).
+
+Use the [macfp.py](https://github.com/MaCFP/macfp-db/blob/master/Utilities/macfp.py) python module to read your configuration file and generate the plots.  An example is provided for you [here](https://github.com/MaCFP/macfp-db/blob/master/Liquid_Pool_Fires/NIST_Pool_Fires/Computational_Results/2023/NIST/NIST_Pool_Fires_plot_cmp.py).  We ask that you store your configuration file and python script together in the `Computational_Results/YEAR/INSTITUTION/` directory.
 
 ### Checklist
 
