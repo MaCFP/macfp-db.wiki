@@ -84,7 +84,9 @@ macfp.dataplot(config_filename='NIST_Pool_Fires_cmp_config.csv',
                plot_list=['all'])
 ```
 
-**New to python?** Not a problem.  Use this as an opportunity to create your first script.  Just cut and paste the above into a simple text file (no Word documents!) and name it something like `<TEST CASE>_plot_cmp.py`, where `<TEST CASE>` is the case you are working on.  In the example above we are working on the `NIST_Pool_Fires` test case.  There should be a separate script for each case: `Waterloo_Methanol`, `FM_Burner`, etc.
+**New to python?** Not a problem.  Use this as an opportunity to create your first script.  Just cut and paste the above into a simple text file (no Word documents!) and name it something like `<TEST CASE>_plot_cmp.py`, where `<TEST CASE>` is the case you are working on, and save it in your `Computational_Results/YEAR/INSTITUTION/` directory.  In the example above we are working on the `NIST_Pool_Fires` test case.  There should be a separate script for each case: `Waterloo_Methanol`, `FM_Burner`, etc.
+
+If you cannot run python locally, this is also not a problem.  In the next section, we discuss how to run the scripts automatically using GitHub Actions.
 
 ### Adding your scripts to GitHub Actions
 
