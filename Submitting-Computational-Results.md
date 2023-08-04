@@ -1,5 +1,16 @@
 This page provides instructions for MaCFP participants to submit their computational results.  Following the guidelines below will help the organizers collect and organize data from a broad community in a timely manner.  We appreciate your help in this effort.
 
+### MaCFP-3 Requirements
+
+**NEW THIS YEAR** ALL PARTICIPANTS MUST:
+
+* Submit results via GitHub Pull Request (PR)
+* Submit a poster with model summary and results
+* Add a python script to generate plots
+* Add a GitHub Actions workflow to automatically run the plotting script and archive the results
+
+Below we will go over how to generate the scripts and Actions entries.
+
 IMPORTANT: Please do *not* submit any specially formatted files.  This includes Word documents (.doc), Excel spreadsheets (.xls), or Matlab (.mat) workbooks.
 
 Contributions must be made via pull request (move on this below), please make sure you start from an up-to-date version of the repository.  Your work likely cannot be merged into the current repo if your repository is out-of-date.
