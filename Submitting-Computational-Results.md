@@ -45,7 +45,7 @@ for i in $(grep -IURl --color --exclude={"*.pdf","*.png","*.jpg","*.zip","*.ppt*
 
 ### Checklist
 
-* Poster of model summary and image of mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov))?
+* Poster of model summary and image of mesh and computational domain (email to: [randall.mcdermott@nist.gov](randall.mcdermott@nist.gov))?
 * Institution tagged to all data files?
 * Files are ASCII comma-delimited, two-column with clear header names?
 * Units are the same as Experimental_Data?
