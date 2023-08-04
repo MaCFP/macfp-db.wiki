@@ -54,7 +54,32 @@ for i in $(grep -IURl --color --exclude={"*.pdf","*.png","*.jpg","*.zip","*.ppt*
 
 To manage the large volume of data and plots required for the MaCFP experimental and simulation comparisons, we require a common plotting module that takes as input a comma-delimited (.csv) configuration file.  Each row of the configuration file provides the parameters for a singe "x vs y" line (or scatter) plot. An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Liquid_Pool_Fires/NIST_Pool_Fires/Computational_Results/2023/NIST/NIST_Pool_Fires_cmp_config.csv).  For multiple lines on the same plot, use the same plot filename (last column in the example configuration file).  Further details are provided in [Plotting Scripts](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts).
 
-Use the [macfp.py](https://github.com/MaCFP/macfp-db/blob/master/Utilities/macfp.py) python module to read your configuration file and generate the plots.  An example is provided for you [here](https://github.com/MaCFP/macfp-db/blob/master/Liquid_Pool_Fires/NIST_Pool_Fires/Computational_Results/2023/NIST/NIST_Pool_Fires_plot_cmp.py).  We ask that you store your configuration file and python script together in the `Computational_Results/YEAR/INSTITUTION/` directory.
+Use the [macfp.py](https://github.com/MaCFP/macfp-db/blob/master/Utilities/macfp.py) python module to read your configuration file and generate the plots.  We ask that you store your configuration file and python script together in the `Computational_Results/YEAR/INSTITUTION/` directory.  An example is provided for you [here](https://github.com/MaCFP/macfp-db/blob/master/Liquid_Pool_Fires/NIST_Pool_Fires/Computational_Results/2023/NIST/NIST_Pool_Fires_plot_cmp.py) and shown below.
+
+```
+#!/usr/bin/env python3
+# Author
+# Date
+
+import sys
+# sys.path.append('<path to macfp-db>/macfp-db/Utilities/')
+sys.path.append('../../../../../../macfp-db/Utilities/')
+
+import macfp
+import importlib
+importlib.reload(macfp) # use for development (while making changes to macfp.py)
+import matplotlib.pyplot as plt
+
+macfp.dataplot(config_filename='NIST_Pool_Fires_cmp_config.csv',
+               institute='NIST',
+               revision='MaCFP-3, Tsukuba, 2023',
+               expdir='../../../Experimental_Data/',
+               cmpdir='./Preliminary_Results/',
+               pltdir='./Preliminary_Results/Plots/',
+               close_figs=True,
+               verbose=True,
+               plot_list=['all'])
+```
 
 ### Checklist
 
