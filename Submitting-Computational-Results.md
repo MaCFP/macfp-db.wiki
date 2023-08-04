@@ -24,7 +24,7 @@ To help make reasonable comparisons between modeling results, we ask modelers to
 All participants who wish to participate in MaCFP-3 by submitting modeling results are asked to submit a one-page poster abstract to the [IAFSS Poster Session](https://iafss2023.com/03_callforpaper_papersubmission.php) with a summary of your formulation (submodel choices, etc.) and images that visually describe your mesh setup and boundary conditions.
 
 ##### Final Poster (Deadline: Oct. 8, 2023)
-Please email your Final Poster (.pdf) of model summary and image of mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov)). In addition to the regularly scheduled IAFSS poster session, MaCFP posters should be made available for discussion during the MaCFP-3 workshop (time for discussion will be allotted during the lunch break). Posters will also be saved and included as a [Github Release](https://github.com/MaCFP/macfp-db/releases) to be viewed after the MaCFP workshop.
+Please email your Final Poster (.pdf) including a written model summary and an image of the mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov)). In addition to the regularly scheduled IAFSS poster session, MaCFP posters should be made available for discussion during the MaCFP-3 workshop (time for discussion will be allotted during the lunch break). Posters will also be saved and included as a [Github Release](https://github.com/MaCFP/macfp-db/releases) to be viewed after the MaCFP workshop.
 
 ### File Format
 
@@ -94,7 +94,7 @@ In an effort to build some long-term maintenance into the repository, we have im
 
 ### Checklist
 
-* Poster of model summary and image of mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov))?
+* Poster including model summary and an image of mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov))?
 * Institution tagged to all data files?
 * Files are ASCII comma-delimited (.csv) with clear header names?
 * Modeling Questionnaire completed and included as README.md file?
