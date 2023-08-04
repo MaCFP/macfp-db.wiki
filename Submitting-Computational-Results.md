@@ -22,7 +22,7 @@ You may have multiple Y columns in a single computational data file.  As discuss
 
 ### Dataplot Inputs Configuration File
 
-Since the experimental and computational filenames may not be perfectly aligned, we ask that you create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with one row for each line plot to be made.  An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/NIST_macfp_config.csv).  For multiple lines on the same plot, use the same plot filename (last column in the example configuration file).  Further details are provided in [Plotting Scripts](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts).
+Since the experimental and computational filenames may not be perfectly aligned, we ask that you create a spreadsheet file to map one to the other.  Create a comma-delimited (.csv) file with one row for each line plot to be made.  An example may be found [here](https://github.com/MaCFP/macfp-db/blob/master/Liquid_Pool_Fires/NIST_Pool_Fires/Computational_Results/2023/NIST/NIST_Pool_Fires_cmp_config.csv).  For multiple lines on the same plot, use the same plot filename (last column in the example configuration file).  Further details are provided in [Plotting Scripts](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts).
 
 ### Units
 
