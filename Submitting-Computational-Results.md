@@ -29,7 +29,7 @@ The results should be organized in simple ASCII comma-delimited files (*.csv fil
 
 An example is provided [here](https://github.com/MaCFP/macfp-db/blob/master/Buoyant_Plumes/Sandia_Helium_Plume/Computational_Results/2021/NIST/Sandia_He_1m_dx10cm_line.csv).
 
-You may have multiple Y columns in a single computational data file.  As discussed below, this can be done using a configuration file that must be submitted along with your results (see [Generating Plots](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results#Generating-Plots)).
+You may have multiple Y columns in a single computational data file.  As discussed below, this can be done using a configuration file that must be submitted along with your results (see [Generating Plots](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results###Generating-Plots)).
 
 ### Units
 
