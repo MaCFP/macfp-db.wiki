@@ -84,6 +84,8 @@ macfp.dataplot(config_filename='NIST_Pool_Fires_cmp_config.csv',
                plot_list=['all'])
 ```
 
+**New to python?** Not a problem.  Use this as an opportunity to create your first script.  Just cut and paste the above into a simple text file (no Word documents!) and name it something like `<TEST CASE>_plot_cmp.py`, where `<TEST CASE>` is the case you are working on.  In the example above we are working on the `NIST_Pool_Fires` test case.  There should be a separate script for each case: `Waterloo_Pool_Fires`, `FM_Burner`, etc.
+
 ### Checklist
 
 * Poster of model summary and image of mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov))?
