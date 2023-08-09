@@ -196,12 +196,12 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _n_yticks_       | Integer  | (optional) [`None`] Number of ticks on y axis |
 | _show_legend_       | String  | (optional) [`None`] boolean: True or [False] |
 | _legend_location_       | String  | (optional) [`None`] Examples: `best`, `upper right`, `upper left`,`outside` (only outside right available; see _figure_right_adjust_) |
-| _legend_fontsize_       | Integer  | (optional) [`16`], `24`, etc. |
 | _legend_framealpha_       | Numeric  | (optional) [`0.8`] Alpha (opposite of transparency) of legend background. Change to 1.0 for no transpency. |
 | _ticklabel_fontsize_       | Integer  | (optional) [`16`], `24`, etc. |
 | _axeslabel_fontsize_       | Integer  | (optional) [`18`], `24`, etc. |
 | _title_fontsize_       | Integer  | (optional) [`18`], `24`, etc. |
 | _subtitle_fontsize_       | Integer  | (optional) [`16`], `24`, etc. |
+| _legend_fontsize_       | Integer  | (optional) [`16`], `24`, etc. |
 | _plot_title_       | String  | (optional) [`None`] Plot title upper left |
 | _plot_subtitle_       | String  | (optional) [`None`] Plot subtitle below title |
 | _institute_label_       | String  | (optional) [`None`] Stamp upper left above axes |
