@@ -1,5 +1,9 @@
 ## Guidelines for Participation in the Third Workshop Organized by the MaCFP Working Group – 22 October 2023, Tsukuba, Japan
 
+** Submissions of computational results are due August 31 **
+
+Please go to this link for instructions on [Submitting Computational Results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results).
+
 ### Introduction
 
 The general objective of the “IAFSS Working Group on Measurement and Computation of Fire Phenomena” (abbreviated as the “MaCFP Working Group”) is to establish a structured effort in the fire research community to make significant and systematic progress in fire modeling, based on a fundamental understanding of fire phenomena. This is to be achieved as a joint effort between experimentalists and modelers, identifying key research topics of interest as well as knowledge gaps, and thereby establishing a common framework for fire modeling research. The MaCFP Working Group is intended as an open, community-wide, international collaboration between fire scientists. It is also intended to be a regular series of workshops. The first MaCFP workshop was held on June 10-11, 2017, as a pre-event to the 12th IAFSS Symposium in Lund, Sweden. The second MaCFP workshop was held on April 22-23, 2021, as a pre-event to the 13th IAFSS Symposium. Details on the content and outcomes of the first and second MaCFP workshops (called MaCFP- 1 and MaCFP-2) can be found on the [MaCFP website](https://iafss.org/macfp/) and [MaCFP repository](https://github.com/MaCFP).
