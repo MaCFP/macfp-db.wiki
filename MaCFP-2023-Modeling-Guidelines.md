@@ -1,6 +1,6 @@
 ## Guidelines for Participation in the Third Workshop Organized by the MaCFP Working Group – 22 October 2023, Tsukuba, Japan
 
-** Submissions of computational results are due August 31 **
+**Submissions of computational results are due August 31**
 
 Please go to this link for instructions on [Submitting Computational Results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results).
 
