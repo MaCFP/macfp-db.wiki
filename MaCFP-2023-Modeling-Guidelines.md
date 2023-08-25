@@ -268,7 +268,7 @@ For questions, please use the following points of contact:
 | NIST-Waterloo-Pool-Fires     | [Tarek Beji](Tarek.Beji@UGent.be), [Ryan Falkenstein-Smith](ryan.falkenstein-smith@nist.gov) | [Anthony Hamins](anthony.hamins@nist.gov), [Beth Weckman](beth.weckman@uwaterloo.ca) |
 | FM-Burner            | [Ning Ren](Ning.Ren@fmglobal.com), [Gang Xiong](Gang.Xiong@fmglobal.com) | [Yi Wang](yi.wang@fmglobal.com) |
 | NIST-Gasification-Apparatus  | [Jason Floyd](Jason.Floyd@ul.org), [Bjarne Husted](bph@dbigroup.dk) | [Isaac Leventon](isaac.leventon@nist.gov) |
-| UMD-SBI                      | [Dushyant Chaudari](Dushyant.Chaudhari@ul.org), [Alexander Snegirev](Alexander.Snegirev@UGent.be) | Stanislav Stoliarov (stolia@umd.edu) |
+| UMD-SBI                      | [Dushyant Chaudari](Dushyant.Chaudhari@ul.org), [Alexander Snegirev](Alexander.Snegirev@UGent.be) | [Stanislav Stoliarov](stolia@umd.edu) |
 | NIST-Parallel-Panel          | [Lukas Arnold](l.arnold@fz-juelich.de), [Kevin McGrattan](kevin.mcgrattan@nist.gov) | [Isaac Leventon](isaac.leventon@nist.gov) |
 
 * For questions on the GitHub MaCFP repository, [Randy McDermott](randall.mcdermott@nist.gov)
