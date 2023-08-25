@@ -76,8 +76,8 @@ NIST-Waterloo-Pool-Fires corresponds to 30 cm, 37 cm, and 100 cm diameter pool a
 3. 30 cm Acetone Liquid Pool Fire [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
 4. 100 cm Methanol Liquid Pool Fire [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
 5. 37 cm Methane Gaseous Pool Fire (34 kW) [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
-6. 37 cm Propane Gaseous Pool Fire (20 kW and 34 kW) [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
-
+6. 37 cm Propane Gaseous Pool Fire (20 kW) [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
+7. 37 cm Propane Gaseous Pool Fire (34 kW) [[NIST](https://github.com/MaCFP/macfp-db/tree/master/Liquid_Pool_Fires/NIST_Pool_Fires)]
 
 
 Evaporating liquid pool fires should be simulated with both prescribed and predicted mass loss rate.
