@@ -1,5 +1,9 @@
 This page provides instructions for MaCFP participants to submit their computational results. August 31, 2023 is the deadline to submit modeling results (pool fires, gaseous burners, fire growth cases). Following the guidelines below will help the organizers collect and organize data from a broad community in a timely manner.  We appreciate your help in this effort.
 
+### Video Tutorial
+
+A video discussing the submission process can be found [here](https://github.com/MaCFP/macfp-db/releases/download/macfp-3.0/MaCFP-Submitting-Computation_Results-25Aug2023.mp4).
+
 ### MaCFP-3 Requirements
 
 **NEW THIS YEAR ALL PARTICIPANTS MUST:**
