@@ -263,15 +263,13 @@ A Google Discussion Group for the MaCFP Working Group can be accessed [here](htt
 
 For questions, please use the following points of contact:
 
-* For questions on NIST-Waterloo-Pool-Fires, Anthony Hamins (anthony.hamins@nist.gov)
-
-* For questions on FM-Burner, Yi Wang (yi.wang@fmglobal.com)
-
-* For questions on NIST-Gasification-Apparatus, Isaac Leventon (isaac.leventon@nist.gov)
-
-* For questions on UMD-SBI, Stanislav Stoliarov (stolia@umd.edu)
-
-* For questions NIST-Parallel-Panel, Isaac Leventon (isaac.leventon@nist.gov)
+| MaCFP-3 Session/Case     | Session Co-Chairs       | Technical Point of Contact|
+|:------------------------:|:-----------------------:|:-------------------------:|
+| NIST-Waterloo-Pool-Fires     | Tarek Beji (Tarek.Beji@UGent.be), Ryan Falkenstein-Smith (ryan.falkenstein-smith@nist.gov) | Anthony Hamins (anthony.hamins@nist.gov), Beth Weckman (beth.weckman@uwaterloo.ca) |
+| FM-Burner            | Ning Ren (Ning.Ren@fmglobal.com), Gang Xiong (Gang.Xiong@fmglobal.com) | Yi Wang (yi.wang@fmglobal.com) |
+| NIST-Gasification-Apparatus  | Jason Floyd (Jason.Floyd@ul.org), Bjarne Husted (bph@dbigroup.dk) | Isaac Leventon (isaac.leventon@nist.gov) |
+| UMD-SBI                      | Dushyant Chaudari (Dushyant.Chaudhari@ul.or)>, Alexander Snegirev (Alexander.Snegirev@UGent.be) | Stanislav Stoliarov (stolia@umd.edu) |
+| NIST-Parallel-Panel          | Lukas Arnold (l.arnold@fz-juelich.de), Kevin McGrattan (kevin.mcgrattan@nist.gov) | Isaac Leventon (isaac.leventon@nist.gov) |
 
 * For questions on the GitHub MaCFP repository, Randy McDermott (randall.mcdermott@nist.gov)
 
