@@ -6,7 +6,7 @@ Please go to this link for instructions on [Submitting Computational Results](ht
 
 ### Submissions of posters are due August 31
 
-In coordination with submission of computation results, please email a PDF of your poster to the respective [session co-chairs and technical points of contact](https://github.com/MaCFP/macfp-db/wiki/MaCFP-2023-Modeling-Guidelines#contact-information) (see below) with cc to Arnaud, Bart, Isaac, and Randy.  Bring your poster to the MaCFP-3 workshop and plan to arrive early to set up your poster prior to the meeting.
+In coordination with submission of computation results, please email your poster to the respective [session co-chairs and technical points of contact](https://github.com/MaCFP/macfp-db/wiki/MaCFP-2023-Modeling-Guidelines#contact-information) (see below) with cc to Arnaud, Bart, Isaac, and Randy.  Please include a PDF and the raw images (e.g., via Power Point) so the co-chairs may pull from your poster do develop their discussion talks.  Bring your poster to the MaCFP-3 workshop and plan to arrive early to set up your poster prior to the meeting.
 
 ### Introduction
 
