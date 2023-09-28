@@ -116,6 +116,7 @@ Note: you may **comment** out a line of the configuration file using a hashtag `
 | Exp_Data_Row | (optional) [`Exp_Header_Row+1`] Integer value of the row used for start of experimental data values. |
 | Exp_x_Col_Name | (**required**) Column header for experimental independent data (x axis). |
 | Exp_y_Col_Name | (**required**) Column header for experimental dependent data (y axis). |
+| Exp_y_Error_Col_Name | (optional) Column header for experimental data vertical (y axis) uncertainty bands |
 | Exp_Data_Markevery | (optional) [`1`] If greater than 1, skip data to make plots more legible. |
 | Exp_Error_Absolute | (optional) [`0.`] Absolute data uncertainty range, drawn as transparent band; may be combined with Exp_Error_Relative. `Error_Bound = y_data*(1+/-Exp_Error_Relative)+/-Exp_Error_Absolute`. |
 | Exp_Error_Relative | (optional) [`0.`] Relative data uncertainty range, drawn as transparent band; may be combined with Exp_Error_Absolute. `Error_Bound = y_data*(1+/-Exp_Error_Relative)+/-Exp_Error_Absolute`. |
@@ -179,6 +180,7 @@ This function is a lower level function that uses [Matplotlib Pyplot](https://ma
 | _data_label_       | String  | (optional) [`None`] Label for data in legend. |
 | _y_error_absolute_ | Numeric | (optional) [`0.`] Absolute error |
 | _y_error_relative_ | Numeric | (optional) [`0.`] Relative error, may be used in place of absolute error |
+| _y_error_vector_ | Numeric | (optional) [`0.`] y data error, must be same size as _y_data_ |
 | _x_label_       | String  | (optional) [`None`] Label for x axis  |
 | _y_label_       | String  | (optional) [`None`] Label for y axis |
 | _marker_style_       | String  | (optional) [`None`] Examples: `o`, `*`, `+`, `>`, `<`, `^`, `v`, `.`, `s` (square), [etc.](https://matplotlib.org/3.3.3/api/markers_api.html#module-matplotlib.markers)  |
