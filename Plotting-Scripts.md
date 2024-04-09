@@ -4,14 +4,14 @@ A set of functions has been developed to simplify the generation of plots, which
 
 ## Installing Python
 
-The first thing you will need is a functioning version of Python with Matplotlib.  Therefore, unless you otherwise have a preference, I recommend downloading and installing [Anaconda Python 3](https://www.anaconda.com/distribution/).
+The first thing you will need is a functioning version of Python with Matplotlib.  Therefore, unless you otherwise have a preference, I recommend using [pip to manager your Python distribution](https://github.com/firemodels/fds/wiki/Python-Setting-Up-Your-Environment).
 
 Once installed you should have a working version of Python.  Confirm this by opening a [command shell](https://github.com/MaCFP/macfp-db/wiki/Command-Shell) and typing:
 ```
-$ python3 --version
+$ python --version
 Python 3.7.4
 ```
-Note that you may need to add or modify the path in your startup script (Linux, macOS).  Usually, Anaconda does this for you, but if there happens to be a conflict you may need to add `PATH=/Users/<username>/opt/anaconda3/bin:$PATH`.
+Note that you may need to add or modify the path in your startup script (Linux, macOS).
 
 ## Running Python Scripts
 
