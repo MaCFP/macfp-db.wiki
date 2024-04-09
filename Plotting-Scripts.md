@@ -4,7 +4,7 @@ A set of functions has been developed to simplify the generation of plots, which
 
 ## Installing Python
 
-The first thing you will need is a functioning version of Python with Matplotlib.  Therefore, unless you otherwise have a preference, I recommend using [pip to manager your Python distribution](https://github.com/firemodels/fds/wiki/Python-Setting-Up-Your-Environment).
+The first thing you will need is a functioning version of Python with Matplotlib.  Therefore, unless you otherwise have a preference, I recommend using [pip to manage your Python distribution](https://github.com/firemodels/fds/wiki/Python-Setting-Up-Your-Environment).
 
 Once installed you should have a working version of Python.  Confirm this by opening a [command shell](https://github.com/MaCFP/macfp-db/wiki/Command-Shell) and typing:
 ```
