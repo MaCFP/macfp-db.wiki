@@ -24,9 +24,9 @@ As previously announced, the third MaCFP workshop will feature comparisons of ex
 
 * [NIST-Gasification-Apparatus](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data): bench-scale thermal degradation experiments conducted in the NIST gasification apparatus, providing validation data for PMMA pyrolysis models;
 
-* [PMMA-Corner-Wall](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI/Documentation): Flame spread experiments in a 1.46 m corner wall configuration studied at the University of Maryland with MaCFP PMMA (based on the Single Burning Item (SBI) Test, EN13823);
+* [PMMA-Corner-Wall](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/PMMA_Corner_Wall/Documentation): Flame spread experiments in a 1.46 m corner wall configuration studied at the University of Maryland with MaCFP PMMA (based on the Single Burning Item (SBI) Test, EN13823);
 
-* [PMMA-Parallel-Panel](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel/Documentation): Flame spread experiments in a 2.44 m parallel panel configuration studied at NIST with MaCFP PMMA (based on the FM4910 Parallel Panel Test).
+* [PMMA-Parallel-Panel](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/PMMA_Parallel_Panel/Documentation): Flame spread experiments in a 2.44 m parallel panel configuration studied at NIST with MaCFP PMMA (based on the FM4910 Parallel Panel Test).
 
 The [MaCFP repository](https://github.com/MaCFP) hosted on GitHub contains all available experimental data corresponding to these different configurations. Note that the repository is continuously updated, and users are expected to consult the repository regularly on possible additions and/or corrections. These data are available to computational groups for model validation. For MaCFP-3, Python-based post-processing tools are available [here](https://github.com/MaCFP/macfp-db/wiki/Plotting-Scripts). However, contributors need only to submit comma-delimited (\*.csv) files with their computational results together with another comma-delimited configuration file listing the plots to be made (see [Submitting Computation Results](https://github.com/MaCFP/macfp-db/wiki/Submitting-Computational-Results)). An example is provided in the wiki. Please contact [Randy McDermott](mailto:randall.mcdermott@nist.gov) if you have any questions regarding submission of results or post-processing.
 
@@ -34,13 +34,13 @@ MaCFP-3 will present detailed comparisons between experimental data and computat
 
 Interested modeling groups should inform the Gas Phase and Condensed Phase Phenomena subgroups of their plans to participate in MaCFP-3 by contacting the following Co-Chairs:
 
-* Morgan Bruns, mbruns@stmarytx.edu (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panel)
+* Morgan Bruns, mbruns@stmarytx.edu (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, PMMA-Corner-Wall, PMMA-Parallel-Panel)
 
-* Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, UMD-SBI, NIST-Parallel-Panel)
+* Isaac Leventon, isaac.leventon@nist.gov (Co-Chair of the Condensed Phase Phenomena subgroup) (NIST-Gasification-Apparatus, PMMA-Corner-Wall, PMMA-Parallel-Panel-Panel)
 
-* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Waterloo-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel)
+* Bart Merci, Bart.Merci@ugent.be (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Waterloo-Pool-Fires, FM-Burner, PMMA-Corner-Wall, PMMA-Parallel-Panel)
 
-* Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Waterloo-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel)
+* Arnaud Trouvé, atrouve@umd.edu (Co-Chair of the Gas Phase Phenomena subgroup) (NIST-Waterloo-Pool-Fires, FM-Burner, PMMA-Corner-Wall, PMMA-Parallel-Panel)
 
 Approximately 6 weeks before the Workshop (i.e., by the end of August 2023), participating modeling groups will be asked to submit an electronic copy of their computational results organized in simple comma-delimited ASCII files. All results will be uploaded on the MaCFP GitHub repository and detailed comparisons between experimental data and computational results will be compiled by the MaCFP organizers in collaboration with experimentalists and modelers.
 
@@ -51,13 +51,13 @@ We present below guidelines for submission of computational data by participatin
 All participants who wish to participate in MaCFP-3 by submitting modeling results are asked to prepare a poster summarizing their work for display at the Workshop. One-page poster abstracts should be electronically submitted by June 30, 2023: [Submit MaCFP Poster Abstract](https://iafss2023.com/03_callforpaper_papersubmission.php).
 
 * **June 1**: Deadline to submit modeling results for the MaCFP PMMA pyrolysis modeling validation exercise. Details summarized below and on the [link: MaCFP Github Repository Release]
-* **June 20**: MaCFP-3 Virtual Seminar (Tuesday, 12:00 pm EST): “Presentation of pyrolysis models (i.e., material property sets) for use in the MaCFP-3 Workshop (UMD-SBI and NIST-Parallel-Panel Tests)”. [Register here](https://nist-secure.webex.com/weblink/register/r8e8b28e459315d227587a23b235b66e4) to receive a confirmation email message that contains the meeting password and instructions for joining the meeting
+* **June 20**: MaCFP-3 Virtual Seminar (Tuesday, 12:00 pm EST): “Presentation of pyrolysis models (i.e., material property sets) for use in the MaCFP-3 Workshop (PMMA-Corner-Wall and PMMA-Parallel-Panel Tests)”. [Register here](https://nist-secure.webex.com/weblink/register/r8e8b28e459315d227587a23b235b66e4) to receive a confirmation email message that contains the meeting password and instructions for joining the meeting
 * **June 30**: Poster abstract submission deadline (abstract of modeling submissions for the MaCFP-3 Workshop).  Please note that poster submission is mandatory for participation in MaCFP-3.  Posters will be available for discussion at the Sunday workshop and also during the regularly scheduled IAFSS poster session.  **When submitting your poster abstract, please look for and check the box indicating you are submitting a MaCFP poster**.  This will ensure space at the IAFSS poster session and help the poster chairs select appropriate reviewers.
 * **August 31**: Deadline to submit modeling results (pool fires, gaseous burners, fire growth cases). Late results may be included on final posters, but we cannot guarantee that these results will be directly included in the discussion talks.
 
 ### General Guidelines
 
-We ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., NIST-Waterloo-Pool-Fires, FM-Burner, UMD-SBI, NIST-Parallel-Panel) comply with the following series of requirements:
+We ask that in MaCFP-3 submitted computational results for any gas phase or coupled simulations (i.e., NIST-Waterloo-Pool-Fires, FM-Burner, PMMA-Corner-Wall, PMMA-Parallel-Panel) comply with the following series of requirements:
 
 * We ask that for each simulated target experiment, the submission includes a grid convergence study in which the effect of changing spatial resolution in the flow and combustion solver (as opposed to the radiation solver, discussed next) is quantified;
 
@@ -135,7 +135,7 @@ Plots of interest include (for ethylene only):
 
 * Plots showing the mean and rms soot volume fraction as a function of radial position r, for different elevations z (for comparisons, use the experimental soot data corresponding to Laser Induced Incandescence – LII – measurements);
 
-* Plots showing the probability density function (PDF) of soot volume fraction for different radial positions r and elevations z (for comparisons, use the experimental soot data corre- sponding to Laser Induced Incandescence – LII – measurements);
+* Plots showing the probability density function (PDF) of soot volume fraction for different radial positions r and elevations z (for comparisons, use the experimental soot data corresponding to Laser Induced Incandescence – LII – measurements);
 
 * A plot showing the time variations of the heat release rate;
 
@@ -199,9 +199,9 @@ Final submissions (Github pull request) of each new pyrolysis model (i.e., mater
    | ε      | [-]                                              | Emissivity              |
 
 
-### Additional Guidelines for UMD-SBI
+### Additional Guidelines for PMMA-Corner-Wall
 
-UMD-SBI (Single Burning Item) corresponds to a flame spread experiment corresponding to two (50 cm × 146 cm) PMMA plates in a comer wall configuration currently studied at the University of Maryland (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI)). The PMMA material is the same material studied in NIST-Gasification-Apparatus. UMD-SBI includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates. The PMMA material is the same material studied in MaCFP-2 and in the NIST-Gasification-Apparatus and NIST-Parallel-Panel cases. Groups interested in simulating UMD-SBI are invited to prepare simulations using two pyrolysis models (i.e., two sets of material properties): the "most average" and "most accurate" models (as defined by the condensed-phase subgroup). These property sets are available on the condensed-phase repository, [matl-db](https://github.com/macfp/matl-db/tree/master/PMMA/Material_Properties); further information on how these property sets are identified is available in the [Guidelines for NIST-Gasification-Apparatus](https://github.com/MaCFP/macfp-db/wiki/MaCFP-2023-Modeling-Guidelines#additional-guidelines-for-nist-gasification-apparatus) section. 
+PMMA-Corner-Wall corresponds to a flame spread experiment corresponding to two (50 cm × 146 cm) PMMA plates in a comer wall configuration studied at the University of Maryland (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/UMD_SBI)); these experiments were based on the EN 13823 Single Burning Item (SBI) Test Standard. The PMMA material is the same material studied in NIST-Gasification-Apparatus. UMD-SBI includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates. The PMMA material is the same material studied in MaCFP-2 and in the NIST-Gasification-Apparatus and PMMA-Parallel-Panel cases. Groups interested in simulating PMMA-Corner-Wall are invited to prepare simulations using two pyrolysis models (i.e., two sets of material properties): the "most average" and "most accurate" models (as defined by the condensed-phase subgroup). These property sets are available on the condensed-phase repository, [matl-db](https://github.com/macfp/matl-db/tree/master/PMMA/Material_Properties); further information on how these property sets are identified is available in the [Guidelines for NIST-Gasification-Apparatus](https://github.com/MaCFP/macfp-db/wiki/MaCFP-2023-Modeling-Guidelines#additional-guidelines-for-nist-gasification-apparatus) section. 
 
 Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
 
@@ -224,11 +224,11 @@ Plots of interest include:
 * Plots showing the variations of the mean and rms vertical flow velocity along the direction normal to one of the two PMMA plates, at horizontal distances (measured from the vertical corner) x = 5 and 22 cm, at vertical elevations y = 30 and 90 cm, and at times t = 105, 145 and 185 s.
 
 
-### Additional Guidelines for NIST-Parallel-Panel
+### Additional Guidelines for PMMA-Parallel-Panel
 
-NIST-Parallel-Panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm) currently studied at NIST (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/NIST_Parallel_Panel)). The PMMA material is the same material studied in MaCFP-2 and in the NIST-Gasification-Apparatus and UMD-SBI cases. NIST-Parallel-Panel includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates.
+PMMA-Parallel-Panel corresponds to a flame spread experiment corresponding to two (61 cm × 244 cm) MaCFP-PMMA plates in a parallel panel configuration (featuring a separation distance of 30 cm). Experiments were performed at NIST with MaCFP PMMA, based on the FM4910 Parallel Panel Test (see documentation [here](https://github.com/MaCFP/macfp-db/tree/master/Fire_Growth/PMMA_Parallel_Panel)). The PMMA material is the same material studied in MaCFP-2 and in the NIST-Gasification-Apparatus and UMD-SBI cases. PMMA-Parallel-Panel includes heat flux measurements performed both on one of the two PMMA plates and at a distance from the two plates.
 
-Groups interested in simulating NIST-Parallel-Panel are invited to prepare simulations using two pyrolysis models (i.e., two sets of material properties): the "most average" and "most accurate" models (as defined by the condensed-phase subgroup). These property sets are available on the condensed-phase repository, [matl-db](https://github.com/macfp/matl-db/tree/master/PMMA/Material_Properties); further information on how these property sets are identified is available in the [Guidelines for NIST-Gasification-Apparatus](https://github.com/MaCFP/macfp-db/wiki/MaCFP-2023-Modeling-Guidelines#additional-guidelines-for-nist-gasification-apparatus) section. 
+Groups interested in simulating PMMA-Parallel-Panel are invited to prepare simulations using two pyrolysis models (i.e., two sets of material properties): the "most average" and "most accurate" models (as defined by the condensed-phase subgroup). These property sets are available on the condensed-phase repository, [matl-db](https://github.com/macfp/matl-db/tree/master/PMMA/Material_Properties); further information on how these property sets are identified is available in the [Guidelines for NIST-Gasification-Apparatus](https://github.com/MaCFP/macfp-db/wiki/MaCFP-2023-Modeling-Guidelines#additional-guidelines-for-nist-gasification-apparatus) section. 
 
 Suggested grid resolution: ∆x from 0.25 cm to 1 cm.
 
@@ -273,10 +273,10 @@ For questions, please use the following points of contact:
 | NIST-Waterloo-Pool-Fires     | [Tarek Beji](Tarek.Beji@UGent.be), [Ryan Falkenstein-Smith](ryan.falkenstein-smith@nist.gov) | [Anthony Hamins](anthony.hamins@nist.gov), [Beth Weckman](beth.weckman@uwaterloo.ca) |
 | FM-Burner            | [Ning Ren](Ning.Ren@fmglobal.com), [Gang Xiong](Gang.Xiong@fmglobal.com) | [Yi Wang](yi.wang@fmglobal.com) |
 | NIST-Gasification-Apparatus  | [Jason Floyd](Jason.Floyd@ul.org), [Bjarne Husted](bph@dbigroup.dk) | [Isaac Leventon](isaac.leventon@nist.gov) |
-| UMD-SBI                      | [Dushyant Chaudari](Dushyant.Chaudhari@ul.org), [Alexander Snegirev](Alexander.Snegirev@UGent.be) | [Stanislav Stoliarov](stolia@umd.edu) |
-| NIST-Parallel-Panel          | [Lukas Arnold](l.arnold@fz-juelich.de), [Kevin McGrattan](kevin.mcgrattan@nist.gov) | [Isaac Leventon](isaac.leventon@nist.gov) |
+| PMMA-Corner-Wall                      | [Dushyant Chaudari](Dushyant.Chaudhari@ul.org), [Alexander Snegirev](Alexander.Snegirev@UGent.be) | [Stanislav Stoliarov](stolia@umd.edu) |
+| PMMA-Parallel-Panel          | [Lukas Arnold](l.arnold@fz-juelich.de), [Kevin McGrattan](kevin.mcgrattan@nist.gov) | [Isaac Leventon](isaac.leventon@nist.gov) |
 
-* For questions on the GitHub MaCFP repository, [Randy McDermott](randall.mcdermott@nist.gov)
+* For questions on the GitHub MaCFP repository, [Randy McDermott](randall.mcdermott@nist.gov) and [Isaac Leventon](isaac.leventon@nist.gov) 
 
 * For general questions, [Bart Merci](bart.merci@ugent.be) and [Arnaud Trouvé](atrouve@umd.edu)
 
