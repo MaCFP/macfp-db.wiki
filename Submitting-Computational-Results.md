@@ -99,7 +99,7 @@ In an effort to build some long-term maintenance into the repository, we have im
 
 ### Checklist
 
-* Poster including model summary and an image of mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov))?
+* Poster including model summary and an image of mesh and computational domain?
 * Institution tagged to all data files?
 * Files are ASCII comma-delimited (.csv) with clear header names?
 * Modeling Questionnaire completed and included as README.md file?
