@@ -1,4 +1,3 @@
-# Fire Phenomena
 This page provides an overview of key fire dynamics phenomena of interest to the MaCFP Working Group as well as a list of Benchmark Experiments (i.e., fire modeling target cases) currently in the MaCFP repository that address these phenomena. 
 
 Target phenomena are grouped into Condensed-Phase, Gas-Phase, or Couple Condensed- & Gas-Phase categories; for each phenomena of interest, direct links are provided to relevant Benchmark Experiments in the MaCFP Repo.
