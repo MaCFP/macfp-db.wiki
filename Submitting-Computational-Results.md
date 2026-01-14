@@ -1,11 +1,11 @@
-This page provides instructions for MaCFP participants to submit their computational results. August 31, 2023 is the deadline to submit modeling results (pool fires, gaseous burners, fire growth cases); late results may be included on individual participant posters, but we cannot guarantee that these results will be directly included in the discussion talks. 
+This page provides instructions for MaCFP participants to submit their computational results. May 1, 2026 is the deadline to submit modeling results (FM Burner, JIS Facade, Corner Wall, Parallel Panel); late results may be included on individual participant posters, but we cannot guarantee that these results will be directly included in the discussion talks. 
 Following the guidelines below will help the organizers collect and organize data from a broad community in a timely manner.  We appreciate your help in this effort.
 
 ### Video Tutorial
 
-A video discussing the submission process can be found [here](https://github.com/MaCFP/macfp-db/releases/download/macfp-3.0/MaCFP-Submitting-Computation_Results-25Aug2023.mp4).
+A video discussing the submission process (from MaCFP 3) can be found [here](https://github.com/MaCFP/macfp-db/releases/download/macfp-3.0/MaCFP-Submitting-Computation_Results-25Aug2023.mp4).
 
-### MaCFP-3 Requirements
+### MaCFP-4 Requirements
 
 **NEW THIS YEAR ALL PARTICIPANTS MUST:**
 
@@ -25,10 +25,10 @@ Contributions must be made via pull request (more on this below), please make su
 To help make reasonable comparisons between modeling results, we ask modelers to fill out the [modeling questionnaire](https://github.com/MaCFP/macfp-db/blob/master/Utilities/model_questionnaire.md) for each case they run. This questionnaire should be completed and included as a README.md file as part of your pull request. Please also include the requested information in the poster (discussed below).  This will be helpful if someone views the poster after the MaCFP workshop.
 
 ### Poster Presentation
-##### Poster Abstracts (Deadline: July 14, 2023)
-All participants who wish to participate in MaCFP-3 by submitting modeling results are asked to submit a one-page poster abstract to the [IAFSS Poster Session](https://iafss2023.com/03_callforpaper_papersubmission.php) with a summary of your formulation (submodel choices, etc.) and images that visually describe your mesh setup and boundary conditions.
+##### Poster Abstracts (Deadline: January 30, 2026)
+All participants who wish to participate in MaCFP-4 by submitting modeling results are asked to submit a one-page poster abstract to the [IAFSS Poster Session](https://iafss2023.com/03_callforpaper_papersubmission.php) with a summary of your formulation (submodel choices, etc.) and images that visually describe your mesh setup and boundary conditions.
 
-##### Final Poster (Deadline: Oct. 8, 2023)
+##### Final Poster (Deadline: May 1, 2026)
 Please email your Final Poster (.pdf) including a written model summary and an image of the mesh and computational domain (email to: [randall.mcdermott@nist.gov](mailto:randall.mcdermott@nist.gov)). In addition to the regularly scheduled IAFSS poster session, MaCFP posters should be made available for discussion during the MaCFP-3 workshop (time for discussion will be allotted during the lunch break). Posters will also be saved and included as a [Github Release](https://github.com/MaCFP/macfp-db/releases) to be viewed after the MaCFP workshop.
 
 ### File Format
